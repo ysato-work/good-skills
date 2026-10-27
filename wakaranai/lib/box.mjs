@@ -1,6 +1,8 @@
 // 図を組む。日本語と絵文字の桁数を数えて、罫線の右端をそろえる。
 // 幅の判定は取り込んだ get-east-asian-width に任せる（lib/east-asian-width/、MIT）。
-import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {readFileSync, readlinkSync} from 'node:fs';
+import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {eastAsianWidthType} from './east-asian-width/index.js';
 
@@ -13,9 +15,16 @@ export const STYLES = {
 	double: {tl: '╔', tm: '╦', tr: '╗', ml: '╠', mm: '╬', mr: '╣', bl: '╚', bm: '╩', br: '╝', bandTl: '╔', bandTr: '╗', h: '═', v: '║', band: '═', branch: '╠═ ', last: '╚═ ', cont: '║  '},
 };
 
+const COMBINING_OR_DEFAULT_IGNORABLE = /[\p{M}\p{Default_Ignorable_Code_Point}]/u;
+
 // 幅が確定しない字を「決まらない」として返すか、1 桁と決め打ちするか。
 export function characterWidth(character, mode = 'strict') {
-	const type = eastAsianWidthType(character.codePointAt(0));
+	const codePoint = character.codePointAt(0);
+	if (codePoint === 0x3164 || codePoint === 0xFFA0) {
+		return undefined;
+	}
+
+	const type = eastAsianWidthType(codePoint);
 	if (type === 'wide' || type === 'fullwidth') {
 		return 2;
 	}
@@ -27,8 +36,10 @@ export function characterWidth(character, mode = 'strict') {
 	// Ambiguous は、端末が 1 桁と 2 桁のどちらで描くかを決めてよい字である。
 	// Unicode の TR11 は、文脈が確かめられないなら 1 桁として扱えと言っている。
 	// Neutral は、それでも幅を数える手立てが無い。異体字セレクタを付けるかどうかで変わるためである。
+	// 異体字セレクタと結合文字は、1 桁にも 0 桁にも決め打ちせず弾く。SKILL.md の「どちらのモードでも弾かれる」に合わせる。
+	// Default_Ignorable の正規表現をこの枝より前へ出さないのは、U+115F が Wide で、実測で確かめたところ 2 桁だったためである。
 	if (mode === 'ambiguous' && type === 'ambiguous') {
-		return 1;
+		return COMBINING_OR_DEFAULT_IGNORABLE.test(character) ? undefined : 1;
 	}
 
 	return undefined;
@@ -48,8 +59,66 @@ export function displayWidth(text, mode = 'strict') {
 	return total;
 }
 
+// 左右に半角 2 桁ずつの余白を見込む目安。Claude Code の実際の余白は未検証。
+const MIN_MARGIN = 4;
+
+export function marginLine(columns, width) {
+	if (columns === undefined) {
+		return '余白: 分かりません（端末の横幅が取れませんでした）';
+	}
+
+	const margin = columns - width;
+	return `余白: ${margin}（端末の横幅 ${columns}、図の最大の横幅 ${width}。${margin >= MIN_MARGIN ? '収まる' : '収まらない'}）`;
+}
+
+const TERMINAL_PATH = /^\/dev\/(pts\/\d+|tty\w*)$/;
+
+const sttySize = terminal => execFileSync('stty', ['-F', terminal, 'size'], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']});
+
+function terminalOf(procRoot, pid) {
+	for (const descriptor of [0, 1, 2]) {
+		try {
+			const target = readlinkSync(join(procRoot, String(pid), 'fd', String(descriptor)));
+			if (TERMINAL_PATH.test(target)) {
+				return target;
+			}
+		} catch { /* 1 つの fd が読めなくても、残りの fd に端末があるかもしれないので止めない */ }
+	}
+
+	return undefined;
+}
+
+function parentOf(procRoot, pid) {
+	const stat = readFileSync(join(procRoot, String(pid), 'stat'), 'utf8');
+	// 名前の欄には空白も括弧も入る（実測で確かめた）ので、最後の ')' の後ろから数える。
+	return Number(stat.slice(stat.lastIndexOf(')') + 2).split(' ')[1]);
+}
+
+// Linux で、非対話で起動した claude から呼ばれる Bash は端末につながっていない。COLUMNS は空、`stty size` は失敗し、
+// `tput cols` は実際の横幅でなく既定の 80 を返すので使えない（ここまで実測で確かめた）。
+// 親の行程を /proc でたどって端末を探す。対話で起動した claude と macOS は未検証。
+export function terminalColumns({procRoot = '/proc', stty = sttySize, pid = process.pid} = {}) {
+	const visited = new Set();
+	try {
+		for (let current = pid; current > 1 && !visited.has(current); current = parentOf(procRoot, current)) {
+			visited.add(current);
+			const terminal = terminalOf(procRoot, current);
+			if (terminal !== undefined) {
+				const columns = Number(stty(terminal).trim().split(/\s+/)[1]);
+				return Number.isInteger(columns) && columns > 0 ? columns : undefined;
+			}
+		}
+	} catch {
+		// 取れないときは「分かりません」を返す。ここで止めると、図そのものが出なくなる。
+	}
+
+	return undefined;
+}
+
 // 箱の中に引く横線の目印。行の文字列として持ち回り、枠を組むときに線に置き換える。
 const RULE = '\u0001';
+
+const branchesOf = node => node.below ?? node.children ?? [];
 
 function createRenderer(mode, defaultLine) {
 	const width = text => {
@@ -140,7 +209,7 @@ function createRenderer(mode, defaultLine) {
 
 	function renderIndentTree(node, head, childPrefix, style, lines) {
 		lines.push(head + node.label);
-		const children = node.children ?? [];
+		const children = branchesOf(node);
 		children.forEach((child, index) => {
 			const last = index === children.length - 1;
 			renderIndentTree(child, childPrefix + (last ? style.last : style.branch), childPrefix + (last ? '   ' : style.cont), style, lines);
@@ -191,13 +260,17 @@ function createRenderer(mode, defaultLine) {
 			return position;
 		});
 		const centers = laid.map((item, index) => positions[index] + item.center);
+		const average = centers.length === 0 ? 0 : Math.round((centers[0] + centers.at(-1)) / 2);
+		// 柱が子の中心の隣の列に落ちると、分岐の段で柱の字と子の字が並んで線が二重に見える。
+		// 常に真ん中の子へ寄せないのは、親の箱が大きく動いて設計書と SKILL.md の見本の見た目が変わるため。
+		const stem = centers.find(center => Math.abs(center - average) <= 1) ?? average;
 
 		return {
 			laid,
 			positions,
 			centers,
 			width: laid.length === 0 ? 0 : edge - GAP,
-			stem: centers.length === 0 ? 0 : Math.round((centers[0] + centers.at(-1)) / 2),
+			stem,
 		};
 	}
 
@@ -213,14 +286,14 @@ function createRenderer(mode, defaultLine) {
 			}
 		}
 
-		for (const child of node.below ?? node.children ?? []) {
+		for (const child of branchesOf(node)) {
 			if (child.above !== undefined) {
 				throw new Error('木を入れ子にすると、線がつながりません。above や below を持つ木は、ほかの木の中に入れず、図のいちばん上に置いてください。');
 			}
 		}
 
 		const up = layOut(node.above ?? [], style);
-		const down = layOut(node.below ?? node.children ?? [], style);
+		const down = layOut(branchesOf(node), style);
 		const own = frame([node.label], style);
 		const ownWidth = width(own[0]);
 		const ownCenter = Math.floor((ownWidth - 1) / 2);
@@ -296,12 +369,11 @@ function createRenderer(mode, defaultLine) {
 
 		const centers = [];
 		let edge = 0;
-		const positions = widths.map(one => {
+		for (const one of widths) {
 			const position = edge;
 			centers.push(position + Math.floor((one - 1) / 2));
 			edge += one + width(gap);
-			return position;
-		});
+		}
 		const total = edge - width(gap);
 
 		// 矢印は、図の上下の辺には出さない。ブロックの縦の真ん中の行にだけ出す。
@@ -437,7 +509,7 @@ function collectTexts(block, texts) {
 	}
 
 	if ('tree' in block) {
-		const walk = node => [node.label, ...(node.above ?? []).flatMap(walk), ...(node.below ?? node.children ?? []).flatMap(walk)];
+		const walk = node => [node.label, ...(node.above ?? []).flatMap(walk), ...branchesOf(node).flatMap(walk)];
 		texts.push(...walk(block.tree));
 	}
 
@@ -476,9 +548,18 @@ function findTerminalDependentCharacters(block, mode, found) {
 const isText = value => typeof value === 'string';
 const isTexts = value => Array.isArray(value) && value.every(isText);
 
-function checkTree(node) {
+function checkTree(node, indent) {
 	if (node === null || typeof node !== 'object' || Array.isArray(node) || !isText(node.label)) {
 		throw new Error('tree の節は {"label": "親"} の形にしてください。枝の要素 ({"label": "子"}) も同じ形です。');
+	}
+
+	// 両方を許すと、branchesOf が below を優先して children を黙って捨てる。合流させず止めるのは、書いたものが図から消える穴を作らないため。
+	if (node.below !== undefined && node.children !== undefined) {
+		throw new Error('1 つの節に below と children の両方は書けません。children は below と同じ意味なので、どちらか一方にしてください。');
+	}
+
+	if (indent && node.above !== undefined) {
+		throw new Error('above は字下げの木では使えません。箱つきの木 ("style": "box") を使ってください。');
 	}
 
 	for (const key of ['above', 'below', 'children']) {
@@ -490,7 +571,7 @@ function checkTree(node) {
 			throw new Error(`tree の枝 (${key}) は [...] の並びにしてください。`);
 		}
 
-		node[key].forEach(child => checkTree(child));
+		node[key].forEach(child => { checkTree(child, indent); });
 	}
 }
 
@@ -528,7 +609,7 @@ export function checkShape(block, inRow = false) {
 	}
 
 	if ('tree' in block) {
-		checkTree(block.tree);
+		checkTree(block.tree, block.style === 'indent');
 	}
 
 	if ('loop' in block) {
@@ -569,6 +650,18 @@ function main() {
 		console.error(`モードの指定が分かりません: ${mode}`);
 		process.exitCode = 1;
 		return;
+	}
+
+	const columnsArgument = args.find(argument => argument.startsWith('--columns='));
+	let columns;
+	if (columnsArgument) {
+		const value = columnsArgument.slice('--columns='.length);
+		columns = Number(value);
+		if (!/^\d+$/.test(value) || !Number.isSafeInteger(columns) || columns < 1) {
+			console.error(`--columns には 1 以上の整数を書いてください: ${value}`);
+			process.exitCode = 1;
+			return;
+		}
 	}
 
 	const path = args.find(argument => !argument.startsWith('--'));
@@ -620,7 +713,10 @@ function main() {
 	}
 
 	try {
-		console.log(renderDocument(document, {mode}).join('\n'));
+		const lines = renderDocument(document, {mode});
+		console.log(lines.join('\n'));
+		const width = Math.max(0, ...lines.map(line => displayWidth(line, mode)));
+		console.error(marginLine(columns ?? terminalColumns(), width));
 	} catch (error) {
 		console.error(error.message);
 		process.exitCode = 1;

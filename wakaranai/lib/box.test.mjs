@@ -146,6 +146,85 @@ test('strict では、字下げの木の枝も ASCII になる', () => {
 	assert.deepEqual(lines, ['社長', '+-- 開発部長', '+-- 経理部長']);
 });
 
+const renderIndentDocument = tree => renderDocument({blocks: [{tree, style: 'indent'}], line: 'light'}, {mode: 'ambiguous'});
+
+test('字下げの木で、below に書いた枝が出る', () => {
+	const lines = renderIndentDocument({label: '親', below: [{label: '子1'}, {label: '子2'}]});
+	assert.deepEqual(lines, ['親', '├─ 子1', '└─ 子2']);
+});
+
+test('strict では、字下げの木の below の枝も ASCII になる', () => {
+	const lines = renderDocument({blocks: [{
+		tree: {label: '社長', below: [{label: '開発部長'}, {label: '経理部長'}]},
+		style: 'indent',
+	}]}, {mode: 'strict'});
+	assert.deepEqual(lines, ['社長', '+-- 開発部長', '+-- 経理部長']);
+});
+
+test('字下げの木では、枝を children に書いても below に書いても同じ出力になる', () => {
+	const render = key => renderIndentDocument({label: '社長', [key]: [{label: '開発部長'}, {label: '経理部長'}]});
+	assert.deepEqual(render('children'), ['社長', '├─ 開発部長', '└─ 経理部長']);
+	assert.deepEqual(render('below'), render('children'));
+});
+
+for (const [rootKey, childKey] of [['children', 'below'], ['below', 'children']]) {
+	test(`字下げの木で、根が ${rootKey} で子が ${childKey} でも孫まで出る`, () => {
+		const lines = renderIndentDocument({label: '社長', [rootKey]: [
+			{label: '開発部長', [childKey]: [{label: '佐藤'}, {label: '鈴木'}]},
+			{label: '経理部長'},
+		]});
+		assert.deepEqual(lines, [
+			'社長',
+			'├─ 開発部長',
+			'│  ├─ 佐藤',
+			'│  └─ 鈴木',
+			'└─ 経理部長',
+		]);
+	});
+}
+
+test('字下げの木で、最後の枝の下の below も children と同じ出力になる', () => {
+	const render = key => renderIndentDocument({label: '社長', [key]: [
+		{label: '開発部長'},
+		{label: '経理部長', [key]: [{label: '田中'}, {label: '高橋'}]},
+	]});
+	assert.deepEqual(render('children'), ['社長', '├─ 開発部長', '└─ 経理部長', '   ├─ 田中', '   └─ 高橋']);
+	assert.deepEqual(render('below'), render('children'));
+});
+
+test('字下げの木の根に above を書くと、黙って捨てずに止まる', () => {
+	assert.throws(
+		() => renderIndentDocument({label: '親', above: [{label: '兄'}], children: [{label: '子'}]}),
+		/above は字下げの木では使えません/,
+	);
+});
+
+test('字下げの木の孫の節に above を書いても止まる', () => {
+	assert.throws(
+		() => renderIndentDocument({label: '親', below: [{label: '子', above: [{label: '兄'}]}]}),
+		/above は字下げの木では使えません/,
+	);
+});
+
+test('字下げの木では、空の above も止まる', () => {
+	assert.throws(() => renderIndentDocument({label: '親', above: []}), /above は字下げの木では使えません/);
+});
+
+test('1 つの節に below と children の両方を書くと止まる。字下げでも箱つきでも', () => {
+	const tree = {label: '親', below: [{label: '子1'}], children: [{label: '子2'}]};
+	assert.throws(() => renderIndentDocument(tree), /below と children の両方/);
+	assert.throws(() => renderBoxTree(tree), /below と children の両方/);
+	assert.throws(
+		() => renderIndentDocument({label: '親', below: [{label: '子', below: [], children: []}]}),
+		/below と children の両方/,
+	);
+});
+
+test('箱つきの木の above は、これまでどおり組める', () => {
+	const lines = renderBoxTree({label: '親', above: [{label: '兄'}], below: [{label: '子'}]});
+	assert.equal(lines.some(line => line.includes('兄')), true);
+});
+
 test('箱つきの木が組める。親の柱と子の取っ手の列が合う', () => {
 	const lines = renderDocument({blocks: [{
 		tree: {label: '社長', children: [
@@ -217,6 +296,192 @@ test('children は below と同じ。上の枝だけでも組める', () => {
 	assert.equal(onlyAbove.some(text => text.includes('子')), true);
 	assert.equal(onlyAbove.some(text => text.includes('親')), true);
 });
+
+const columnsOf = (line, char) => {
+	const chars = [...line];
+	return chars.flatMap((one, index) => (one === char ? [displayWidth(chars.slice(0, index).join(''), 'ambiguous')] : []));
+};
+const renderBoxTree = tree => renderDocument({blocks: [{tree, style: 'box'}]}, {mode: 'ambiguous'});
+const leaves = (...labels) => labels.map(label => ({label}));
+const doubledJunction = /┼[┬┴]|[┬┴]┼/;
+const fruitsLabel = '🔖 Fruits果物分類区分';
+const fruitBranches = leaves('0:果物一覧 → ✅ 箱詰&出荷処理', '1:対象不可 → 💤 処理不要', '2:対象除外 → 💤 処理不要');
+const slantedBranches = leaves('a', 'bbbbbbbb', 'c');
+const straightBranches = leaves('x', 'y', 'z');
+const fiveBranches = leaves('a', 'bbbb', 'cc', 'dddd', 'e');
+
+const assertSameWidth = lines => {
+	assert.equal(new Set(lines.map(text => displayWidth(text, 'ambiguous'))).size, 1, lines.join('\n'));
+};
+
+const assertNoDoubledJunction = lines => {
+	assert.equal(lines.some(text => doubledJunction.test(text)), false, `接続記号が二重に並んでいる\n${lines.join('\n')}`);
+};
+
+const assertStemsJoin = (lines, expectations) => {
+	const shown = lines.join('\n');
+	assertSameWidth(lines);
+	assertNoDoubledJunction(lines);
+	const rows = lines.flatMap((text, row) => (text.includes('┼') ? [row] : []));
+	assert.equal(rows.length, expectations.length, shown);
+	const stems = rows.map((row, index) => {
+		const found = columnsOf(lines[row], '┼');
+		assert.equal(found.length, 1, shown);
+		const [stem] = found;
+		const {direction, aligned} = expectations[index];
+		const [childRow, childChar, parentRow, parentChar] = direction === 'up' ? [row - 2, '┬', row + 2, '┴'] : [row + 2, '┴', row - 2, '┬'];
+		assert.equal(columnsOf(lines[parentRow], parentChar).includes(stem), true, `親の取っ手が柱と別の列\n${shown}`);
+		if (aligned) {
+			assert.equal(columnsOf(lines[childRow], childChar).includes(stem), true, `真ん中の子の取っ手が柱と別の列\n${shown}`);
+		}
+
+		return stem;
+	});
+	assert.equal(new Set(stems).size, 1, `上下の柱が別の列\n${shown}`);
+};
+
+const down = {direction: 'down', aligned: true};
+const up = {direction: 'up', aligned: true};
+const stemCases = [
+	['下に 3 つ。柱が真ん中の子の 1 列左', {label: fruitsLabel, below: fruitBranches}, [down]],
+	['下に 3 つ。柱が真ん中の子の 1 列右', {label: '親', below: slantedBranches}, [down]],
+	['上に 3 つ。柱が真ん中の子の 1 列左', {label: fruitsLabel, above: fruitBranches}, [up]],
+	['上に 3 つ。柱が真ん中の子の 1 列右', {label: '親', above: slantedBranches}, [up]],
+	['上下に同じ 3 つ。柱が 1 列左', {label: fruitsLabel, above: fruitBranches, below: fruitBranches}, [up, down]],
+	['上は柱がずれる幅、下は幅がそろう', {label: '親', above: slantedBranches, below: straightBranches}, [up, down]],
+	['上は幅がそろい、下は柱がずれる幅', {label: '親', above: straightBranches, below: slantedBranches}, [up, down]],
+	['上下とも柱がずれる幅', {label: '親', above: slantedBranches, below: slantedBranches}, [up, down]],
+	['下に 5 つ。柱が 3 番目の子の 1 列右', {label: '親', below: fiveBranches}, [down]],
+	['上に 5 つ。柱が 3 番目の子の 1 列右', {label: '親', above: fiveBranches}, [up]],
+	[
+		'上は柱がずれる幅、下は柱の 1 列以内に子の中心が無い。上下の柱は同じ列にそろう',
+		{label: '親', above: slantedBranches, below: leaves('x', 'yyyyyyyy', 'zzzzzzzzzzzz')},
+		[up, {direction: 'down', aligned: false}],
+	],
+];
+
+for (const [name, tree, expectations] of stemCases) {
+	test(`箱つきの木で、柱が親の線につながり、二重の接続記号が出ない: ${name}`, () => {
+		assertStemsJoin(renderBoxTree(tree), expectations);
+	});
+}
+
+for (const direction of ['below', 'above']) {
+	test(`strict でも、柱がずれる幅の ${direction} の分岐の段に + が 2 つ並ばない`, () => {
+		const lines = renderDocument({blocks: [{tree: {label: 'oya', [direction]: slantedBranches}, style: 'box'}]}, {mode: 'strict'});
+		assert.equal(lines.some(text => text.includes('++')), false, lines.join('\n'));
+		assertSameWidth(lines);
+	});
+}
+
+const unchangedCases = [
+	['幅が不ぞろいでも、柱が真ん中の子の中心に重なる 3 つは変わらない', {label: '親', below: leaves('abc', 'defg', 'hi')}, [
+		'           ┌────┐',
+		'           │ 親 │',
+		'           └─┬──┘',
+		'             │',
+		'   ┌─────────┼─────────┐',
+		'   │         │         │',
+		'┌──┴──┐   ┌──┴───┐   ┌─┴──┐',
+		'│ abc │   │ defg │   │ hi │',
+		'└─────┘   └──────┘   └────┘',
+	]],
+	['子が 5 つで柱が 3 番目の子の中心に重なるときは変わらない', {label: '親', below: leaves('a', 'bb', 'ccccc', 'dd', 'e')}, [
+		'                   ┌────┐',
+		'                   │ 親 │',
+		'                   └─┬──┘',
+		'                     │',
+		'  ┌───────┬──────────┼─────────┬────────┐',
+		'  │       │          │         │        │',
+		'┌─┴─┐   ┌─┴──┐   ┌───┴───┐   ┌─┴──┐   ┌─┴─┐',
+		'│ a │   │ bb │   │ ccccc │   │ dd │   │ e │',
+		'└───┘   └────┘   └───────┘   └────┘   └───┘',
+	]],
+	['子が 2 つで幅が違うときは変わらない', {label: '親', below: leaves('aaaaaaaaaa', 'b')}, [
+		'           ┌────┐',
+		'           │ 親 │',
+		'           └─┬──┘',
+		'             │',
+		'      ┌──────┼─────┐',
+		'      │            │',
+		'┌─────┴──────┐   ┌─┴─┐',
+		'│ aaaaaaaaaa │   │ b │',
+		'└────────────┘   └───┘',
+	]],
+	['子が 1 つのときは変わらない', {label: '親', below: leaves('aaaaaaaaaaaa')}, [
+		'     ┌────┐',
+		'     │ 親 │',
+		'     └─┬──┘',
+		'       │',
+		'┌──────┴───────┐',
+		'│ aaaaaaaaaaaa │',
+		'└──────────────┘',
+	]],
+	['柱が真ん中の子の中心から 2 列左に離れるときは直さない', {label: '親', below: leaves('aaaaaaaa', 'b', 'c')}, [
+		'             ┌────┐',
+		'             │ 親 │',
+		'             └─┬──┘',
+		'               │',
+		'     ┌─────────┼─┬───────┐',
+		'     │           │       │',
+		'┌────┴─────┐   ┌─┴─┐   ┌─┴─┐',
+		'│ aaaaaaaa │   │ b │   │ c │',
+		'└──────────┘   └───┘   └───┘',
+	]],
+	['柱が真ん中の子の中心から 2 列右に離れるときは直さない', {label: '親', below: leaves('a', 'b', 'cccccccc')}, [
+		'          ┌────┐',
+		'          │ 親 │',
+		'          └─┬──┘',
+		'            │',
+		'  ┌───────┬─┼────────┐',
+		'  │       │          │',
+		'┌─┴─┐   ┌─┴─┐   ┌────┴─────┐',
+		'│ a │   │ b │   │ cccccccc │',
+		'└───┘   └───┘   └──────────┘',
+	]],
+	['幅 26/26/31 の並びで 2 列離れるときも直さない', {label: fruitsLabel, below: [...fruitBranches].reverse()}, [
+		'                                  ┌───────────────────────┐',
+		'                                  │ 🔖 Fruits果物分類区分 │',
+		'                                  └───────────┬───────────┘',
+		'                                              │',
+		'             ┌──────────────────────────────┬─┼───────────────────────────────┐',
+		'             │                              │                                 │',
+		'┌────────────┴─────────────┐   ┌────────────┴─────────────┐   ┌───────────────┴───────────────┐',
+		'│ 2:対象除外 → 💤 処理不要 │   │ 1:対象不可 → 💤 処理不要 │   │ 0:果物一覧 → ✅ 箱詰&出荷処理 │',
+		'└──────────────────────────┘   └──────────────────────────┘   └───────────────────────────────┘',
+	]],
+	['上の枝でも、2 列離れるときは直さない', {label: fruitsLabel, above: [...fruitBranches].reverse()}, [
+		'┌──────────────────────────┐   ┌──────────────────────────┐   ┌───────────────────────────────┐',
+		'│ 2:対象除外 → 💤 処理不要 │   │ 1:対象不可 → 💤 処理不要 │   │ 0:果物一覧 → ✅ 箱詰&出荷処理 │',
+		'└────────────┬─────────────┘   └────────────┬─────────────┘   └───────────────┬───────────────┘',
+		'             │                              │                                 │',
+		'             └──────────────────────────────┴─┼───────────────────────────────┘',
+		'                                              │',
+		'                                  ┌───────────┴───────────┐',
+		'                                  │ 🔖 Fruits果物分類区分 │',
+		'                                  └───────────────────────┘',
+	]],
+	['子が 4 つで、どの子の中心も柱の 1 列以内に無いときは直さない', {label: '親', below: leaves('a', 'bbbb', 'cccccc', 'd')}, [
+		'                ┌────┐',
+		'                │ 親 │',
+		'                └─┬──┘',
+		'                  │',
+		'  ┌────────┬──────┼────┬──────────┐',
+		'  │        │           │          │',
+		'┌─┴─┐   ┌──┴───┐   ┌───┴────┐   ┌─┴─┐',
+		'│ a │   │ bbbb │   │ cccccc │   │ d │',
+		'└───┘   └──────┘   └────────┘   └───┘',
+	]],
+];
+
+for (const [name, tree, expected] of unchangedCases) {
+	test(`箱つきの木で、${name}`, () => {
+		const lines = renderBoxTree(tree);
+		assert.deepEqual(lines.map(text => text.trimEnd()), expected);
+		assertSameWidth(lines);
+		assertNoDoubledJunction(lines);
+	});
+}
 
 test('囲んだまとまりの下に、戻り線が引ける', () => {
 	const lines = renderDocument({blocks: [{
@@ -512,3 +777,159 @@ test('深い入れ子の奥の row の部品に不正な値があっても、描
 	assert.throws(() => renderDocument({blocks: [{box: [{row: [{lines: ['a'], align: 'bottom'}]}]}]}), /"top".*"middle"/, 'box の中の row');
 	assert.throws(() => renderDocument({blocks: [{loop: {blocks: [{row: [{lines: ['a'], align: 'bottom'}]}, part('b')], back: 1}}]}), /"top".*"middle"/, 'loop の中の row');
 });
+
+test('異体字セレクタは、どのモードでも、範囲の端まで、幅が決まらない字として弾く', () => {
+	for (const point of [0xFE00, 0xFE0E, 0xFE0F, 0xE0100, 0xE01EF]) {
+		const char = String.fromCodePoint(point);
+		for (const mode of [undefined, 'strict', 'ambiguous']) {
+			assert.equal(characterWidth(char, mode), undefined, `U+${point.toString(16).toUpperCase()} ${mode}`);
+		}
+	}
+});
+
+test('異体字セレクタの範囲のすぐ外の字は巻き込まれない', () => {
+	for (const mode of [undefined, 'ambiguous']) {
+		assert.equal(characterWidth('\u{FE10}', mode), 2, `U+FE10 は Wide ${mode}`);
+	}
+});
+
+test('異体字セレクタが入った文字列は、土台が何でも、どちらのモードでも止まる', () => {
+	for (const text of ['1\u{FE0F} あ', '1\u{FE0F}', '#\u{FE0F}', '①\u{FE0F}', 'あ\u{FE0F}', 'a\u{E0100}b', '\u{FE0F}', '1\u{FE0F}\u{20E3}']) {
+		for (const mode of [undefined, 'strict', 'ambiguous']) {
+			assert.throws(() => displayWidth(text, mode), /端末によって幅が変わる字/, `${Array.from(text, char => 'U+' + char.codePointAt(0).toString(16).toUpperCase()).join(' ')} ${mode}`);
+		}
+	}
+});
+
+test('図に異体字セレクタが入っていれば、ambiguous でも strict でも図を組まずに止まる', () => {
+	const doc = {blocks: [{bar: '1\u{FE0F} あ'}, {bar: '1 あ'}]};
+	assert.throws(() => renderDocument(doc, {mode: 'ambiguous'}), /端末によって幅が変わる字/);
+	assert.throws(() => renderDocument(doc, {mode: 'strict'}), /端末によって幅が変わる字/);
+});
+
+test('異体字セレクタの無い図は、ambiguous でも strict でも組めて右端がそろう', () => {
+	for (const mode of ['ambiguous', 'strict']) {
+		const lines = renderDocument({blocks: [{bar: '1 あ'}, {bar: '1 あ'}]}, {mode}).filter(text => text !== '');
+		assert.equal(lines.length, 6, mode);
+		assert.equal(new Set(lines.map(text => displayWidth(text, mode))).size, 1, mode);
+	}
+});
+
+test('U+0300〜U+036F の結合用アクセント記号は、どのモードでも、幅が決まらない字として弾く', () => {
+	for (const point of [0x0300, 0x0301, 0x036F]) {
+		const char = String.fromCodePoint(point);
+		for (const mode of [undefined, 'strict', 'ambiguous']) {
+			assert.equal(characterWidth(char, mode), undefined, `U+${point.toString(16).toUpperCase()} ${mode}`);
+		}
+	}
+});
+
+test('幅が Wide の結合文字は、strict でも ambiguous でも 2 のまま', () => {
+	for (const point of [0x3099, 0x302A]) {
+		const char = String.fromCodePoint(point);
+		for (const mode of ['strict', 'ambiguous']) {
+			assert.equal(characterWidth(char, mode), 2, `U+${point.toString(16).toUpperCase()} ${mode}`);
+		}
+	}
+});
+
+test('é（1 字）は、ambiguous では 1 のまま、既定と strict では今までどおり弾く', () => {
+	assert.equal(characterWidth('\u{E9}', 'ambiguous'), 1);
+	for (const mode of [undefined, 'strict']) {
+		assert.equal(characterWidth('\u{E9}', mode), undefined, `${mode}`);
+	}
+});
+
+test('結合用アクセント記号が入った文字列は、土台が無くても、どのモードでも止まる', () => {
+	for (const text of ['e\u{301} あ', '\u{300}']) {
+		for (const mode of [undefined, 'strict', 'ambiguous']) {
+			assert.throws(() => displayWidth(text, mode), /端末によって幅が変わる字/, `${Array.from(text, char => 'U+' + char.codePointAt(0).toString(16).toUpperCase()).join(' ')} ${mode}`);
+		}
+	}
+});
+
+test('U+00AD は、引数なしでも strict でも ambiguous でも幅が決まらない', () => {
+	for (const mode of [undefined, 'strict', 'ambiguous']) {
+		assert.equal(characterWidth('\u{AD}', mode), undefined, `${mode}`);
+	}
+});
+
+test('U+00AD を含む文字列は、引数なしでも strict でも ambiguous でも幅を数える前に止まる', () => {
+	for (const mode of [undefined, 'strict', 'ambiguous']) {
+		assert.throws(() => displayWidth('a\u{AD}b', mode), /端末によって幅が変わる字/, `${mode}`);
+	}
+});
+
+test('U+00AD を含む図は、ambiguous でも strict でも組まずに止まる', () => {
+	const doc = {blocks: [{bar: 'a\u{AD}b'}]};
+	for (const mode of ['ambiguous', 'strict']) {
+		assert.throws(() => renderDocument(doc, {mode}), /端末によって幅が変わる字/, mode);
+	}
+});
+
+test('U+00AD の無い図は、ambiguous でも空行を除いた各行の右端がそろう', () => {
+	const lines = renderDocument({blocks: [{bar: 'ab'}, {bar: 'ab'}]}, {mode: 'ambiguous'}).filter(text => text !== '');
+	assertSameWidth(lines);
+});
+
+test('U+3164 と U+FFA0 は、引数なしでも strict でも ambiguous でも幅が決まらない', () => {
+	for (const char of ['\u{3164}', '\u{FFA0}']) {
+		assert.equal(characterWidth(char), undefined);
+		assert.equal(characterWidth(char, 'strict'), undefined);
+		assert.equal(characterWidth(char, 'ambiguous'), undefined);
+	}
+});
+
+test('U+1100 と U+3000 は 2、U+FF61 と U+FF71 は 1 のまま', () => {
+	for (const [char, width] of [['\u{1100}', 2], ['\u{3000}', 2], ['\u{FF61}', 1], ['\u{FF71}', 1]]) {
+		assert.equal(characterWidth(char), width);
+		assert.equal(characterWidth(char, 'strict'), width);
+		assert.equal(characterWidth(char, 'ambiguous'), width);
+	}
+});
+
+test('U+3164 と U+FFA0 を含む文字列は、引数なしでも strict でも ambiguous でも幅を数える前に止まる', () => {
+	for (const text of ['a\u{3164}b', 'a\u{FFA0}b']) {
+		assert.throws(() => displayWidth(text), /端末によって幅が変わる字/);
+		assert.throws(() => displayWidth(text, 'strict'), /端末によって幅が変わる字/);
+		assert.throws(() => displayWidth(text, 'ambiguous'), /端末によって幅が変わる字/);
+	}
+});
+
+test('U+3164 と U+FFA0 を含む図は、ambiguous でも strict でも組まずに止まる', () => {
+	for (const bar of ['a\u{3164}b', 'a\u{FFA0}b']) {
+		const doc = {blocks: [{bar}]};
+		for (const mode of ['ambiguous', 'strict']) {
+			assert.throws(() => renderDocument(doc, {mode}), /端末によって幅が変わる字/, mode);
+		}
+	}
+});
+
+test('U+3164 も U+FFA0 も無い図は、ambiguous でも空行を除いた各行の右端がそろう', () => {
+	const lines = renderDocument({blocks: [{bar: 'a\u{1100}b'}, {bar: 'a\u{1100}b'}]}, {mode: 'ambiguous'}).filter(text => text !== '');
+	assertSameWidth(lines);
+});
+
+test('曖昧幅の通常の字と罫線は、ambiguous でも 1 のまま', () => {
+	assert.equal(characterWidth('\u{AE}', 'ambiguous'), 1);
+	assert.equal(characterWidth('\u{2500}', 'ambiguous'), 1);
+	assert.equal(characterWidth('\u{E9}', 'ambiguous'), 1);
+});
+
+test('U+00AC は、引数なしでも ambiguous でも 1 のまま', () => {
+	assert.equal(characterWidth('\u{AC}'), 1);
+	assert.equal(characterWidth('\u{AC}', 'ambiguous'), 1);
+});
+
+test('wide の字は、どちらのモードでも 2 のまま', () => {
+	assert.equal(characterWidth('\u{115F}', 'ambiguous'), 2);
+	assert.equal(characterWidth('\u{115F}', 'strict'), 2);
+	assert.equal(characterWidth('\u{3099}', 'ambiguous'), 2);
+	assert.equal(characterWidth('\u{3099}', 'strict'), 2);
+});
+
+test('結合文字の U+0301 は、どちらのモードでも幅が決まらない', () => {
+	assert.equal(characterWidth('\u{301}', 'ambiguous'), undefined);
+	assert.equal(characterWidth('\u{301}', 'strict'), undefined);
+});
+
