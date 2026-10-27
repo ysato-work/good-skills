@@ -8,6 +8,7 @@
 - 取り込んだ版: v1.7.0
 - ライセンス: MIT
 - 置き場所: `lib/east-asian-width/`
+- 更新手順: `lib/east-asian-width/UPSTREAM.md`
 
 MIT License
 
