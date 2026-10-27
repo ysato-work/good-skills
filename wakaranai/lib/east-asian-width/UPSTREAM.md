@@ -5,7 +5,7 @@
 - タグオブジェクトの SHA: e933d5682686f87c1b52daec4f13033f1c7efc9b
 - タグが指す commit: 4d326374582406bdd9b430f992423a8c63dbadda
 - 取り込んだ日: 2026-10-13
-- 取り込んだ理由: 依存としては宣言しない。設計書 `docs/superpowers/specs/2026-10-13-wakaranaiにaaスキルを追加-design.md` の「幅の表は get-east-asian-width を取り込み、依存としては宣言しない」
+- 取り込んだ理由: 幅の表は get-east-asian-width を取り込み、依存としては宣言しない方針のため
 - Unicode の版: 未記載。v1.7.0 の readme は「latest Unicode data」とだけ書いてあり、`lookup-data.js` の先頭にも版は無い
 - 手を加えた点: `package.json` はこの階層の .js を ESM として読ませるためだけのファイル。依存は無い
 
