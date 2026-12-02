@@ -1,0 +1,9 @@
+{
+  "name": "ai-news-plugin",
+  "description": "AIニュース台本127回分（2026年7月〜12月）から蒸留した知識ベースプラグイン。AIの使い方の相談役スキル ai-usage-advisor と、台本に登場したツール・モデル・サービス・機能 約2,850件のカタログスキル ai-tools-catalog の2スキルを収録。",
+  "version": "0.1.0",
+  "author": {
+    "name": "kiai",
+    "email": "t@ultra-kiai.work"
+  }
+}

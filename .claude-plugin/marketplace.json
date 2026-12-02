@@ -18,6 +18,10 @@
     {
       "name": "pull-request",
       "source": "./pull-request"
+    },
+    {
+      "name": "ai-news-plugin",
+      "source": "./ai-news-plugin"
     }
   ]
 }
