@@ -10,21 +10,37 @@ import { pathToFileURL } from "node:url";
  * 複数のセッションが同時に立っているとき、最新が自分の記録とは限らず、
  * 別のセッションの記録を自分のものとして読むことになるため。
  */
-export function resolveTranscriptPath({ cwd, home, explicit, sessionId, env = process.env } = {}) {
+/**
+ * @param {any} cwd
+ */
+export function resolveTranscriptPath({
+  cwd,
+  home,
+  explicit,
+  sessionId,
+  env = process.env,
+} = {}) {
   if (explicit) return explicit;
   const id = sessionId ?? env?.CLAUDE_CODE_SESSION_ID;
   if (!id) {
     throw new Error("no session id: set CLAUDE_CODE_SESSION_ID or pass --file");
   }
   const dirName = (cwd ?? process.cwd()).replace(/\//g, "-");
-  const path = join(home ?? homedir(), ".claude", "projects", dirName, `${id}.jsonl`);
+  const path = join(
+    home ?? homedir(),
+    ".claude",
+    "projects",
+    dirName,
+    `${id}.jsonl`,
+  );
   let stat;
   try {
     stat = statSync(path);
   } catch {
     throw new Error(`no transcript for session ${id}: ${path}`);
   }
-  if (!stat.isFile()) throw new Error(`no transcript for session ${id}: ${path}`);
+  if (!stat.isFile())
+    throw new Error(`no transcript for session ${id}: ${path}`);
   return path;
 }
 
@@ -35,7 +51,10 @@ function textOf(message) {
   const c = message?.content;
   if (typeof c === "string") return c;
   if (Array.isArray(c)) {
-    return c.filter((x) => x?.type === "text").map((x) => x.text ?? "").join("");
+    return c
+      .filter((x) => x?.type === "text")
+      .map((x) => x.text ?? "")
+      .join("");
   }
   return "";
 }
@@ -68,7 +87,14 @@ export function readEntries(filePath) {
  * 絞り込んだうえで、末尾から offset 件飛ばした手前の limit 件を返す。
  * 呼び出し側が続きの有無を当てずっぽうで判断しなくて済むよう、件数の内訳も返す。
  */
-export function selectEntries(entries, { role = "human", match, limit = 5, offset = 0, since, until } = {}) {
+/**
+ * @param {any} entries
+ * @param {any} role
+ */
+export function selectEntries(
+  entries,
+  { role = "human", match, limit = 5, offset = 0, since, until } = {},
+) {
   let r = entries;
   if (role !== "all") r = r.filter((e) => e.role === role);
   if (since) r = r.filter((e) => e.timestamp >= since);
@@ -80,7 +106,13 @@ export function selectEntries(entries, { role = "human", match, limit = 5, offse
   const total = r.length;
   const end = Math.max(0, total - offset);
   const start = limit > 0 ? Math.max(0, end - limit) : 0;
-  return { entries: r.slice(start, end), total, offset, limit, hasMore: start > 0 };
+  return {
+    entries: r.slice(start, end),
+    total,
+    offset,
+    limit,
+    hasMore: start > 0,
+  };
 }
 
 const ROLES = ["human", "assistant", "all"];
@@ -108,7 +140,8 @@ export function parseArgs(argv) {
     else if (a === "--file") o.file = requireValue("--file", ++i);
     else throw new Error(`unknown option: ${a}`);
   }
-  if (!ROLES.includes(o.role)) throw new Error(`--role must be one of ${ROLES.join(", ")}`);
+  if (!ROLES.includes(o.role))
+    throw new Error(`--role must be one of ${ROLES.join(", ")}`);
   if (!Number.isFinite(o.limit)) throw new Error("--limit must be a number");
   if (!Number.isFinite(o.offset) || o.offset < 0) {
     throw new Error("--offset must be a number of 0 or more");
@@ -132,14 +165,23 @@ export function formatJson(transcript, page) {
   return JSON.stringify({ transcript, ...page }, null, 2);
 }
 
+/**
+ * @param {any} argv
+ * @param {any} cwd
+ */
 export function run(argv, { cwd, home, env } = {}) {
   const o = parseArgs(argv);
   const path = resolveTranscriptPath({ cwd, home, env, explicit: o.file });
   const page = selectEntries(readEntries(path), o);
-  return o.json ? formatJson(path, page) : formatText(path, page, { full: o.full });
+  return o.json
+    ? formatJson(path, page)
+    : formatText(path, page, { full: o.full });
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
   try {
     console.log(run(process.argv.slice(2)));
   } catch (err) {

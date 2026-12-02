@@ -1,0 +1,5 @@
+{
+  "type": "module",
+  "private": true,
+  "description": "取り込んだ @cfworker/json-schema 4.1.1。この階層の .js を ESM として読ませるためだけの package.json。依存はない。"
+}
