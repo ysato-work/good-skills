@@ -37,3 +37,11 @@ SOFTWARE.
 | スキル | 取り込んだもの |
 |---|---|
 | `aa` | get-east-asian-width v1.7.0 の本体（`index.js` / `lookup.js` / `lookup-data.js` / `utilities.js`）。文字の表示幅を Unicode の区分から求めるために使っている |
+
+## @cfworker/json-schema
+
+- 出典: https://github.com/cfworker/cfworker （`packages/json-schema`）
+- 取り込んだ版: 4.1.1
+- ライセンス: MIT（ライセンス文は `lib/json-schema/` 内の同梱ファイルにある）
+- 置き場所: `lib/json-schema/`
+- 更新手順: `lib/json-schema/UPSTREAM.md`

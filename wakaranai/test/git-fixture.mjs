@@ -7,7 +7,7 @@ export function gitAvailable() {
 export function requireGit() {
   if (!gitAvailable()) {
     const error = new Error("git が無い");
-    error.code = "GIT_MISSING";
+    /** @type {any} */ (error).code = "GIT_MISSING";
     throw error;
   }
 }

@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "blocks": { "type": "array", "items": { "$ref": "#/$defs/block" } },
+    "line": { "$ref": "#/$defs/line" }
+  },
+  "unevaluatedProperties": false,
+  "$defs": {
+    "line": { "enum": ["ascii", "light", "heavy", "double"] },
+    "align": { "enum": ["top", "middle"] },
+    "texts": { "type": "array", "items": { "type": "string" } },
+    "inner": {
+      "type": "array",
+      "items": {
+        "oneOf": [{ "$ref": "#/$defs/block" }, { "$ref": "#/$defs/rule" }]
+      }
+    },
+    "parts": {
+      "oneOf": [
+        {
+          "properties": { "lines": { "$ref": "#/$defs/texts" } },
+          "required": ["lines"]
+        },
+        { "properties": { "bar": { "type": "string" } }, "required": ["bar"] },
+        {
+          "properties": { "box": { "$ref": "#/$defs/inner" } },
+          "required": ["box"]
+        },
+        {
+          "properties": {
+            "row": { "type": "array", "items": { "$ref": "#/$defs/rowItem" } },
+            "gap": { "type": "integer", "minimum": 0 }
+          },
+          "required": ["row"]
+        },
+        {
+          "properties": { "stack": { "$ref": "#/$defs/inner" } },
+          "required": ["stack"]
+        },
+        {
+          "properties": {
+            "table": {
+              "type": "object",
+              "properties": {
+                "head": { "$ref": "#/$defs/texts" },
+                "rows": {
+                  "type": "array",
+                  "items": { "$ref": "#/$defs/texts" }
+                }
+              },
+              "required": ["head", "rows"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["table"]
+        },
+        {
+          "properties": {
+            "tree": { "$ref": "#/$defs/indentNode" },
+            "style": { "const": "indent" }
+          },
+          "required": ["tree", "style"]
+        },
+        {
+          "properties": {
+            "tree": { "$ref": "#/$defs/boxRoot" },
+            "style": { "const": "box" }
+          },
+          "required": ["tree", "style"]
+        },
+        {
+          "properties": {
+            "loop": {
+              "type": "object",
+              "properties": {
+                "blocks": {
+                  "type": "array",
+                  "items": { "$ref": "#/$defs/block" },
+                  "minItems": 1
+                },
+                "back": { "type": "integer", "minimum": 1 },
+                "label": { "type": "string" }
+              },
+              "required": ["blocks", "back"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["loop"]
+        }
+      ]
+    },
+    "block": {
+      "$ref": "#/$defs/parts",
+      "properties": { "line": { "$ref": "#/$defs/line" } },
+      "unevaluatedProperties": false
+    },
+    "rowItem": {
+      "$ref": "#/$defs/parts",
+      "properties": {
+        "line": { "$ref": "#/$defs/line" },
+        "align": { "$ref": "#/$defs/align" }
+      },
+      "unevaluatedProperties": false
+    },
+    "rule": {
+      "properties": {
+        "rule": { "const": true },
+        "line": { "$ref": "#/$defs/line" }
+      },
+      "required": ["rule"],
+      "additionalProperties": false
+    },
+    "indentNode": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/indentNode" }
+        },
+        "below": { "type": "array", "items": { "$ref": "#/$defs/indentNode" } }
+      },
+      "required": ["label"],
+      "additionalProperties": false,
+      "not": { "type": "object", "required": ["children", "below"] }
+    },
+    "boxChildNode": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/boxChildNode" }
+        },
+        "below": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/boxChildNode" }
+        }
+      },
+      "required": ["label"],
+      "additionalProperties": false,
+      "not": { "type": "object", "required": ["children", "below"] }
+    },
+    "boxRoot": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "above": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": { "label": { "type": "string" } },
+            "required": ["label"],
+            "additionalProperties": false
+          }
+        },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/boxChildNode" }
+        },
+        "below": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/boxChildNode" }
+        }
+      },
+      "required": ["label"],
+      "additionalProperties": false,
+      "not": { "type": "object", "required": ["children", "below"] }
+    }
+  }
+}

@@ -1,9 +1,23 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, utimesSync, rmSync } from "node:fs";
+import {
+  mkdtempSync,
+  mkdirSync,
+  writeFileSync,
+  utimesSync,
+  rmSync,
+} from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
-import { resolveTranscriptPath, readEntries, selectEntries, parseArgs, formatText, formatJson, run } from "./transcript.mjs";
+import {
+  resolveTranscriptPath,
+  readEntries,
+  selectEntries,
+  parseArgs,
+  formatText,
+  formatJson,
+  run,
+} from "./transcript.mjs";
 
 function makeHome() {
   const home = mkdtempSync(join(tmpdir(), "kimoi-test-"));
@@ -63,7 +77,11 @@ test("サブディレクトリに同じ名前があっても直下のものを�
     writeFileSync(top, "");
 
     assert.equal(
-      resolveTranscriptPath({ cwd: "/home/user/my-project", home, sessionId: id }),
+      resolveTranscriptPath({
+        cwd: "/home/user/my-project",
+        home,
+        sessionId: id,
+      }),
       top,
     );
   } finally {
@@ -82,7 +100,12 @@ test("セッション ID のファイルが無ければエラーを投げる", (
   const { home } = makeHome();
   try {
     assert.throws(
-      () => resolveTranscriptPath({ cwd: "/home/user/my-project", home, sessionId: "dddddddd" }),
+      () =>
+        resolveTranscriptPath({
+          cwd: "/home/user/my-project",
+          home,
+          sessionId: "dddddddd",
+        }),
       /no transcript for session dddddddd/,
     );
   } finally {
@@ -95,7 +118,8 @@ test("セッション ID もファイル指定も無ければ、推測で選ば�
   try {
     writeFileSync(join(dir, "eeeeeeee.jsonl"), "");
     assert.throws(
-      () => resolveTranscriptPath({ cwd: "/home/user/my-project", home, env: {} }),
+      () =>
+        resolveTranscriptPath({ cwd: "/home/user/my-project", home, env: {} }),
       /CLAUDE_CODE_SESSION_ID/,
     );
   } finally {
@@ -105,36 +129,90 @@ test("セッション ID もファイル指定も無ければ、推測で選ば�
 
 const FIXTURE = [
   // 人間の発話（content が文字列）
-  { type: "user", timestamp: "2026-09-14T10:00:00.000Z", message: { content: "これは人間の発話" } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:00:00.000Z",
+    message: { content: "これは人間の発話" },
+  },
   // 人間の発話（content が配列）
-  { type: "user", timestamp: "2026-09-14T10:01:00.000Z", message: { content: [{ type: "text", text: "配列の発話" }] } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:01:00.000Z",
+    message: { content: [{ type: "text", text: "配列の発話" }] },
+  },
   // 注入された内容（isMeta）
-  { type: "user", isMeta: true, timestamp: "2026-09-14T10:02:00.000Z", message: { content: "スキルの注入本文" } },
+  {
+    type: "user",
+    isMeta: true,
+    timestamp: "2026-09-14T10:02:00.000Z",
+    message: { content: "スキルの注入本文" },
+  },
   // コンパクト要約（人間の発話ではない）
-  { type: "user", isCompactSummary: true, isVisibleInTranscriptOnly: true, timestamp: "2026-09-14T10:02:30.000Z", message: { content: "This session is being continued from a previous conversation" } },
+  {
+    type: "user",
+    isCompactSummary: true,
+    isVisibleInTranscriptOnly: true,
+    timestamp: "2026-09-14T10:02:30.000Z",
+    message: {
+      content: "This session is being continued from a previous conversation",
+    },
+  },
   // タスク完了通知
-  { type: "user", timestamp: "2026-09-14T10:03:00.000Z", message: { content: "<task-notification>\n終わった\n</task-notification>" } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:03:00.000Z",
+    message: { content: "<task-notification>\n終わった\n</task-notification>" },
+  },
   // system-reminder
-  { type: "user", timestamp: "2026-09-14T10:04:00.000Z", message: { content: "  <system-reminder>気をつけて</system-reminder>" } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:04:00.000Z",
+    message: { content: "  <system-reminder>気をつけて</system-reminder>" },
+  },
   // スラッシュコマンドの出力
-  { type: "user", timestamp: "2026-09-14T10:05:00.000Z", message: { content: "<local-command-stdout>結果</local-command-stdout>" } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:05:00.000Z",
+    message: { content: "<local-command-stdout>結果</local-command-stdout>" },
+  },
   // ツール実行結果
-  { type: "user", timestamp: "2026-09-14T10:06:00.000Z", message: { content: [{ type: "tool_result", content: "ツールの出力" }] } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:06:00.000Z",
+    message: { content: [{ type: "tool_result", content: "ツールの出力" }] },
+  },
   // assistant の発話（thinking は混ぜない）
-  { type: "assistant", timestamp: "2026-09-14T10:07:00.000Z", message: { content: [{ type: "thinking", thinking: "内心" }, { type: "text", text: "AI の発話" }] } },
+  {
+    type: "assistant",
+    timestamp: "2026-09-14T10:07:00.000Z",
+    message: {
+      content: [
+        { type: "thinking", thinking: "内心" },
+        { type: "text", text: "AI の発話" },
+      ],
+    },
+  },
   // 空白だけ
-  { type: "user", timestamp: "2026-09-14T10:08:00.000Z", message: { content: "   " } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:08:00.000Z",
+    message: { content: "   " },
+  },
   // スラッシュコマンドの起動（人間がやったこと。後ろに本人の言葉が続く）
-  { type: "user", timestamp: "2026-09-14T10:09:00.000Z", message: { content: "<command-name>/recap</command-name>\n手前の話に戻る" } },
+  {
+    type: "user",
+    timestamp: "2026-09-14T10:09:00.000Z",
+    message: { content: "<command-name>/recap</command-name>\n手前の話に戻る" },
+  },
 ];
 
 function writeFixture() {
   const home = mkdtempSync(join(tmpdir(), "kimoi-fix-"));
   const file = join(home, "session.jsonl");
   const lines = FIXTURE.map((o) => JSON.stringify(o));
-  lines.splice(3, 0, "");          // 空行
-  lines.splice(5, 0, "{ 壊れた JSON");  // パースできない行
-  writeFileSync(file, lines.join("\n") + "\n");
+  lines.splice(3, 0, ""); // 空行
+  lines.splice(5, 0, "{ 壊れた JSON"); // パースできない行
+  writeFileSync(file, `${lines.join("\n")}\n`);
   return { home, file };
 }
 
@@ -177,34 +255,69 @@ test("空行と壊れた行を飛ばして落ちない", () => {
 
 const SAMPLE = [
   { role: "human", timestamp: "2026-09-14T10:00:00.000Z", text: "土台の話" },
-  { role: "assistant", timestamp: "2026-09-14T10:01:00.000Z", text: "三つ目の話" },
-  { role: "human", timestamp: "2026-09-14T10:02:00.000Z", text: "キモいという話" },
-  { role: "human", timestamp: "2026-09-14T10:03:00.000Z", text: "土台をもう一度" },
-  { role: "assistant", timestamp: "2026-09-14T10:04:00.000Z", text: "最後の AI 発話" },
+  {
+    role: "assistant",
+    timestamp: "2026-09-14T10:01:00.000Z",
+    text: "三つ目の話",
+  },
+  {
+    role: "human",
+    timestamp: "2026-09-14T10:02:00.000Z",
+    text: "キモいという話",
+  },
+  {
+    role: "human",
+    timestamp: "2026-09-14T10:03:00.000Z",
+    text: "土台をもう一度",
+  },
+  {
+    role: "assistant",
+    timestamp: "2026-09-14T10:04:00.000Z",
+    text: "最後の AI 発話",
+  },
 ];
 
 test("既定では人間の発話だけを返す", () => {
   const r = selectEntries(SAMPLE, {});
-  assert.deepEqual(r.entries.map((e) => e.text), ["土台の話", "キモいという話", "土台をもう一度"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["土台の話", "キモいという話", "土台をもう一度"],
+  );
 });
 
 test("role で assistant に絞り、limit 1 で直前の発話が取れる", () => {
   const r = selectEntries(SAMPLE, { role: "assistant", limit: 1 });
-  assert.deepEqual(r.entries.map((e) => e.text), ["最後の AI 発話"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["最後の AI 発話"],
+  );
 });
 
 test("role all は両方返す", () => {
-  assert.equal(selectEntries(SAMPLE, { role: "all", limit: 0 }).entries.length, 5);
+  assert.equal(
+    selectEntries(SAMPLE, { role: "all", limit: 0 }).entries.length,
+    5,
+  );
 });
 
 test("match は大文字小文字を区別しない正規表現で絞る", () => {
-  const r = selectEntries(SAMPLE, { role: "all", limit: 0, match: "土台|ai 発話" });
-  assert.deepEqual(r.entries.map((e) => e.text), ["土台の話", "土台をもう一度", "最後の AI 発話"]);
+  const r = selectEntries(SAMPLE, {
+    role: "all",
+    limit: 0,
+    match: "土台|ai 発話",
+  });
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["土台の話", "土台をもう一度", "最後の AI 発話"],
+  );
 });
 
 test("limit は末尾から取る", () => {
   const r = selectEntries(SAMPLE, { limit: 2 });
-  assert.deepEqual(r.entries.map((e) => e.text), ["キモいという話", "土台をもう一度"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["キモいという話", "土台をもう一度"],
+  );
 });
 
 test("limit 0 は全部返す", () => {
@@ -213,7 +326,10 @@ test("limit 0 は全部返す", () => {
 
 test("offset は末尾から飛ばして、その手前を返す", () => {
   const r = selectEntries(SAMPLE, { limit: 2, offset: 2 });
-  assert.deepEqual(r.entries.map((e) => e.text), ["土台の話"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["土台の話"],
+  );
 });
 
 test("件数の内訳と続きの有無を返す", () => {
@@ -238,7 +354,10 @@ test("offset が総数を超えたら空を返し、続きは無しになる", (
 
 test("limit 0 と offset を併せると、飛ばした残り全部を返す", () => {
   const r = selectEntries(SAMPLE, { limit: 0, offset: 1 });
-  assert.deepEqual(r.entries.map((e) => e.text), ["土台の話", "キモいという話"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["土台の話", "キモいという話"],
+  );
   assert.equal(r.hasMore, false);
 });
 
@@ -249,24 +368,40 @@ test("since と until で時刻の範囲を絞る", () => {
     since: "2026-09-14T10:01:00.000Z",
     until: "2026-09-14T10:03:00.000Z",
   });
-  assert.deepEqual(r.entries.map((e) => e.text), ["三つ目の話", "キモいという話", "土台をもう一度"]);
+  assert.deepEqual(
+    r.entries.map((e) => e.text),
+    ["三つ目の話", "キモいという話", "土台をもう一度"],
+  );
 });
 
 test("parseArgs の既定値", () => {
-  assert.deepEqual(parseArgs([]), { role: "human", limit: 5, offset: 0, json: false, full: false });
+  assert.deepEqual(parseArgs([]), {
+    role: "human",
+    limit: 5,
+    offset: 0,
+    json: false,
+    full: false,
+  });
 });
 
 test("parseArgs が全オプションを読む", () => {
   const o = parseArgs([
-    "--role", "all",
-    "--match", "土台",
-    "--limit", "3",
-    "--offset", "6",
-    "--since", "2026-09-14T10:00:00.000Z",
-    "--until", "2026-09-14T11:00:00.000Z",
+    "--role",
+    "all",
+    "--match",
+    "土台",
+    "--limit",
+    "3",
+    "--offset",
+    "6",
+    "--since",
+    "2026-09-14T10:00:00.000Z",
+    "--until",
+    "2026-09-14T11:00:00.000Z",
     "--json",
     "--full",
-    "--file", "/tmp/x.jsonl",
+    "--file",
+    "/tmp/x.jsonl",
   ]);
   assert.deepEqual(o, {
     role: "all",
@@ -304,10 +439,22 @@ test("parseArgs は値がない場合にエラーを投げる", () => {
 });
 
 test("parseArgs は値の代わりにフラグが来ると拒む", () => {
-  assert.throws(() => parseArgs(["--match", "--json"]), /--match requires a value/);
-  assert.throws(() => parseArgs(["--file", "--role", "human"]), /--file requires a value/);
-  assert.throws(() => parseArgs(["--limit", "--full"]), /--limit requires a value/);
-  assert.throws(() => parseArgs(["--since", "--until", "2026-09-14T10:00:00.000Z"]), /--since requires a value/);
+  assert.throws(
+    () => parseArgs(["--match", "--json"]),
+    /--match requires a value/,
+  );
+  assert.throws(
+    () => parseArgs(["--file", "--role", "human"]),
+    /--file requires a value/,
+  );
+  assert.throws(
+    () => parseArgs(["--limit", "--full"]),
+    /--limit requires a value/,
+  );
+  assert.throws(
+    () => parseArgs(["--since", "--until", "2026-09-14T10:00:00.000Z"]),
+    /--since requires a value/,
+  );
 });
 
 function page(entries, extra = {}) {
@@ -327,7 +474,11 @@ test("formatText の 1 行目は読んだファイルのパス", () => {
 });
 
 test("formatText の 2 行目に件数と続きの有無を出す", () => {
-  const out = formatText("/tmp/session.jsonl", page(SAMPLE.slice(0, 1), { total: 9, offset: 3, limit: 1, hasMore: true }), {});
+  const out = formatText(
+    "/tmp/session.jsonl",
+    page(SAMPLE.slice(0, 1), { total: 9, offset: 3, limit: 1, hasMore: true }),
+    {},
+  );
   const line = out.split("\n")[1];
   assert.match(line, /全 9 件/);
   assert.match(line, /offset 3/);
@@ -338,20 +489,45 @@ test("formatText の 2 行目に件数と続きの有無を出す", () => {
 });
 
 test("formatText は既定で本文を潰して切る", () => {
-  const long = [{ role: "human", timestamp: "2026-09-14T10:00:00.000Z", text: "あ\nい" + "う".repeat(200) }];
+  const long = [
+    {
+      role: "human",
+      timestamp: "2026-09-14T10:00:00.000Z",
+      text: `あ\nい${"う".repeat(200)}`,
+    },
+  ];
   const line = formatText("/tmp/x.jsonl", page(long), {}).split("\n")[2];
   assert.equal(line.includes("\n"), false);
-  assert.equal(line, "2026-09-14T10:00:00.000Z  human  " + ("あ い" + "う".repeat(200)).slice(0, 120));
+  assert.equal(
+    line,
+    "2026-09-14T10:00:00.000Z  human  " +
+      `あ い${"う".repeat(200)}`.slice(0, 120),
+  );
 });
 
 test("formatText の full は本文をそのまま出す", () => {
-  const long = [{ role: "human", timestamp: "2026-09-14T10:00:00.000Z", text: "あ\nい" }];
+  const long = [
+    { role: "human", timestamp: "2026-09-14T10:00:00.000Z", text: "あ\nい" },
+  ];
   const out = formatText("/tmp/x.jsonl", page(long), { full: true });
-  assert.equal(out.split("\n").slice(2).join("\n"), "2026-09-14T10:00:00.000Z  human  あ\nい");
+  assert.equal(
+    out.split("\n").slice(2).join("\n"),
+    "2026-09-14T10:00:00.000Z  human  あ\nい",
+  );
 });
 
 test("formatJson は読んだファイルと本文の全文を含む", () => {
-  const parsed = JSON.parse(formatJson("/tmp/session.jsonl", page(SAMPLE.slice(0, 1), { total: 9, offset: 3, limit: 1, hasMore: true })));
+  const parsed = JSON.parse(
+    formatJson(
+      "/tmp/session.jsonl",
+      page(SAMPLE.slice(0, 1), {
+        total: 9,
+        offset: 3,
+        limit: 1,
+        hasMore: true,
+      }),
+    ),
+  );
   assert.equal(parsed.transcript, "/tmp/session.jsonl");
   assert.deepEqual(parsed.entries, [SAMPLE[0]]);
   assert.equal(parsed.total, 9);
@@ -364,11 +540,14 @@ test("run は --file のファイルを読み、JSON にパスと本文を入れ
   try {
     const parsed = JSON.parse(run(["--file", file, "--json", "--limit", "0"]));
     assert.equal(parsed.transcript, file);
-    assert.deepEqual(parsed.entries.map((e) => e.text), [
-      "これは人間の発話",
-      "配列の発話",
-      "<command-name>/recap</command-name>\n手前の話に戻る",
-    ]);
+    assert.deepEqual(
+      parsed.entries.map((e) => e.text),
+      [
+        "これは人間の発話",
+        "配列の発話",
+        "<command-name>/recap</command-name>\n手前の話に戻る",
+      ],
+    );
   } finally {
     rmSync(home, { recursive: true, force: true });
   }
@@ -377,9 +556,14 @@ test("run は --file のファイルを読み、JSON にパスと本文を入れ
 test("run は --role all --limit 0 で人間と assistant の両方を返す（selectEntries に o をそのまま渡す）", () => {
   const { home, file } = writeFixture();
   try {
-    const parsed = JSON.parse(run(["--file", file, "--json", "--role", "all", "--limit", "0"]));
+    const parsed = JSON.parse(
+      run(["--file", file, "--json", "--role", "all", "--limit", "0"]),
+    );
     assert.equal(parsed.entries.length, 4);
-    assert.equal(parsed.entries.filter((e) => e.role === "assistant").length, 1);
+    assert.equal(
+      parsed.entries.filter((e) => e.role === "assistant").length,
+      1,
+    );
   } finally {
     rmSync(home, { recursive: true, force: true });
   }
@@ -388,10 +572,28 @@ test("run は --role all --limit 0 で人間と assistant の両方を返す（s
 test("run はテキスト形式が既定で、--full を付けると本文を切らずに返す", () => {
   const { home, file } = writeFixture();
   try {
-    const textOut = run(["--file", file, "--role", "assistant", "--limit", "0"]);
+    const textOut = run([
+      "--file",
+      file,
+      "--role",
+      "assistant",
+      "--limit",
+      "0",
+    ]);
     assert.equal(textOut.split("\n")[0], `# transcript: ${file}`);
-    const fullOut = run(["--file", file, "--role", "assistant", "--limit", "0", "--full"]);
-    assert.equal(fullOut.split("\n").at(-1), "2026-09-14T10:07:00.000Z  assistant  AI の発話");
+    const fullOut = run([
+      "--file",
+      file,
+      "--role",
+      "assistant",
+      "--limit",
+      "0",
+      "--full",
+    ]);
+    assert.equal(
+      fullOut.split("\n").at(-1),
+      "2026-09-14T10:07:00.000Z  assistant  AI の発話",
+    );
   } finally {
     rmSync(home, { recursive: true, force: true });
   }
@@ -403,7 +605,9 @@ test("run は --offset で続きを取れ、続きの有無を返す", () => {
     const first = JSON.parse(run(["--file", file, "--json", "--limit", "2"]));
     assert.equal(first.total, 3);
     assert.equal(first.hasMore, true);
-    const next = JSON.parse(run(["--file", file, "--json", "--limit", "2", "--offset", "2"]));
+    const next = JSON.parse(
+      run(["--file", file, "--json", "--limit", "2", "--offset", "2"]),
+    );
     assert.equal(next.hasMore, false);
     assert.equal(next.entries.length, 1);
     assert.equal(
