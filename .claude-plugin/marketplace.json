@@ -18,10 +18,6 @@
     {
       "name": "pull-request",
       "source": "./pull-request"
-    },
-    {
-      "name": "ai-usage-advisor",
-      "source": "./ai-usage-advisor"
     }
   ]
 }
