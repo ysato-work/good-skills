@@ -20,8 +20,8 @@
       "source": "./pull-request"
     },
     {
-      "name": "ai-usage-advisor",
-      "source": "./ai-usage-advisor"
+      "name": "ai-news-plugin",
+      "source": "./ai-news-plugin"
     }
   ]
 }

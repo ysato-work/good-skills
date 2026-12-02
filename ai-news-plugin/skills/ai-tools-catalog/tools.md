@@ -1,0 +1,2877 @@
+# 全ツール索引
+
+台本127回に登場したツール・モデル・サービス・機能の全件索引。延べ5,776件の言及を名寄せして2,849件に集約した。
+各項目: 名前（作り手）— 正体の一言 ／ 登場した章。別名表記があるものは「別名」として併記した。
+
+## コーディングエージェント（179件）
+
+- **Claude Code**（Anthropic）— Anthropicのコーディングエージェント ／ ch001, ch002, ch003, ch004, ch009, ch013, ch022, ch023, ch024, ch025, ch027, ch028, ch029, ch030, ch032, ch033, ch034, ch037, ch038, ch039, ch040, ch041, ch042, ch043, ch044, ch045, ch046, ch047, ch050, ch053, ch056, ch058, ch060, ch061, ch062, ch068, ch070, ch072, ch073, ch074, ch075, ch076, ch078, ch079, ch080, ch081, ch083, ch084, ch087, ch089, ch090, ch091, ch092, ch093, ch094, ch095, ch096, ch098, ch099, ch100, ch101, ch102, ch103, ch104, ch105, ch107, ch108, ch109, ch111, ch112, ch114, ch115, ch116, ch117, ch118, ch119, ch120, ch121, ch122, ch123, ch124, ch125, ch126, ch127
+- **Codex**（OpenAI）— OpenAIのコーディングエージェント ／ ch001, ch003, ch004, ch006, ch015, ch023, ch025, ch030, ch038, ch039, ch041, ch044, ch045, ch050, ch051, ch052, ch054, ch055, ch056, ch058, ch059, ch061, ch066, ch067, ch068, ch069, ch073, ch074, ch075, ch076, ch080, ch081, ch083, ch084, ch087, ch091, ch092, ch094, ch095, ch098, ch099, ch100, ch101, ch103, ch105, ch107, ch108, ch109, ch111, ch112, ch113, ch114, ch115, ch116, ch117, ch119, ch120, ch121, ch122, ch125, ch126, ch127 ／ 別名: OpenAI Codex
+- **GitHub Copilot**（GitHub）— GitHubのコーディング支援 ／ ch001, ch017, ch018, ch023, ch025, ch034, ch039, ch041, ch045, ch046, ch052, ch071, ch072, ch075, ch076, ch078, ch080, ch093, ch101, ch108, ch109, ch110, ch114, ch117, ch118, ch121, ch122
+- **OpenCode**（Anomaly）— オープンソースのエージェント ／ ch003, ch029, ch030, ch033, ch034, ch043, ch053, ch061, ch075, ch086, ch090, ch091, ch092, ch093, ch094, ch100, ch101, ch107, ch113, ch114, ch118, ch119, ch122, ch123, ch124, ch126, ch127 ／ 別名: opencode
+- **Antigravity**（Google）— Googleのエージェント型開発環境 ／ ch005, ch027, ch041, ch046, ch077, ch078, ch084, ch087, ch091, ch092, ch104, ch105, ch106, ch111, ch113, ch115, ch116, ch117, ch122, ch125, ch127 ／ 別名: Google Antigravity
+- **Kiro**（AWS）— AWSのAI開発環境 ／ ch023, ch041, ch092, ch097, ch100, ch102, ch106, ch107, ch113, ch114, ch116, ch117, ch119, ch121, ch124, ch125, ch126, ch127
+- **OpenClaw**（不明）— エージェント ／ ch025, ch030, ch031, ch033, ch043, ch057, ch060, ch061, ch062, ch078, ch079, ch112, ch127
+- **Copilot**（Microsoft）— GitHubのコーディング支援 ／ ch007, ch020, ch041, ch061, ch069, ch070, ch081, ch084, ch089, ch107, ch113
+- **DeepSeek Harness**（DeepSeek）— DeepSeekのエージェント基盤 ／ ch029, ch030, ch032, ch041, ch043, ch050, ch071, ch083, ch096, ch099, ch102
+- **Hermes**（Nous Research）— オープンソースのAIエージェント ／ ch033, ch038, ch043, ch044, ch045, ch078, ch079, ch101, ch109, ch112, ch127 ／ 別名: Hermes Agent
+- **Codex CLI**（OpenAI）— OpenAIのCLIツール ／ ch025, ch037, ch042, ch043, ch053, ch062, ch068, ch069, ch115, ch123
+- **Copilot CLI**（GitHub）— Copilotのコマンドライン版 ／ ch052, ch053, ch062, ch069, ch070, ch074, ch092, ch094, ch095, ch102 ／ 別名: GitHub Copilot CLI
+- **Devin**（Cognition）— コーディング支援サービス ／ ch008, ch034, ch040, ch041, ch055, ch066, ch078, ch088, ch100
+- **Grok Build**（xAI）— コーディングエージェント ／ ch001, ch002, ch022, ch032, ch044, ch105, ch112, ch127 ／ 別名: Grok-Build
+- **Gemini CLI**（Google）— Googleのコーディングエージェント ／ ch037, ch043, ch084, ch091, ch118, ch123
+- **Lovable**（Lovable）— アプリ構築サービス ／ ch008, ch036, ch074, ch105, ch108, ch114
+- **Copilot Fusion**（GitHub）— モデル選択を自動化する仕組み ／ ch091, ch092, ch094, ch098, ch119
+- **Junie**（JetBrains）— JetBrains製コーディングエージェント ／ ch050, ch059, ch091, ch101, ch106
+- **Dynamic Workflows**（GitHub）— 手順をコードで固定する機能 ／ ch070, ch071, ch075, ch077
+- **Kiro CLI**（AWS）— Kiroの単体CLI版 ／ ch040, ch047, ch094, ch120
+- **Kiro Crew**（AWS）— 複数コーディングエージェント基盤 ／ ch040, ch047, ch096, ch100
+- **Pi**（不明）— ハーネスの一つ ／ ch041, ch043, ch045, ch127 ／ 別名: pi
+- **Replit**（Replit）— コーディング基盤 ／ ch054, ch076, ch100, ch105
+- **AlphaEvolve**（Google）— コードを進化的に最適化するサービス ／ ch003, ch038, ch114
+- **Artifacts**（Kiro Crew）— Kiro Crewの消えない成果物の置き場 ／ ch047, ch070, ch104
+- **Claude Agent**（Anthropic）— Anthropicのエージェント ／ ch091, ch092, ch093
+- **Cline**（不明）— OSSのコーディングエージェント ／ ch041, ch116, ch117
+- **CrewAI**（不明）— 複数エージェントを組むフレームワーク ／ ch041, ch045, ch126
+- **Junie Local**（JetBrains）— Mac内で動くローカル版Junie ／ ch041, ch091, ch092
+- **Muse Code**（Meta）— コーディング向け製品 ／ ch064, ch076, ch104
+- **OpenHands**（不明）— 記録と再生ができるエージェント ／ ch041, ch043, ch058
+- **Orchestrator**（Google）— Antigravityの分業の選択肢 ／ ch106, ch122, ch123
+- **mini-swe-agent**（不明）— 約100行の極小エージェント ／ ch041, ch043, ch045 ／ 別名: Mini-SWE Agent、Mini-SWE-Agent
+- **Agentic Workflows**（GitHub）— 判断が要る雑務の自動化基盤 ／ ch095, ch101
+- **Aider**（不明）— コーディングエージェント ／ ch041, ch043
+- **Air**（JetBrains）— JetBrainsのエージェント型開発環境 ／ ch078, ch106
+- **Autoモード**（Anthropic）— モデル自動切替の機能 ／ ch022, ch024
+- **Claude Ship**（Anthropic）— PRをマージまで運ぶエージェント群 ／ ch119, ch120
+- **CodeBuddy**（Tencent）— Tencentのコーディング支援 ／ ch099, ch101
+- **Copilot Code**（Microsoft）— Microsoftのコーディングエージェント ／ ch063, ch113
+- **Copilot SDK**（GitHub）— Copilot組み込みキット ／ ch070, ch091
+- **Dreaming**（GitHub）— Copilotの記憶更新機能 ／ ch101, ch111
+- **GitHub Copilotアプリ**（GitHub）— アプリ版Copilot ／ ch070, ch082 ／ 別名: GitHub Copilot アプリ
+- **Hope**（Anton Razzhigaev）— Ouroborosの長期運用実験 ／ ch025, ch042
+- **Kimi Code**（不明）— Kimi系のコーディングハーネス ／ ch043, ch074
+- **Mods**（Anthropic）— Claude Codeの拡張 ／ ch107, ch108 ／ 別名: mods
+- **Ouroboros**（Anton Razzhigaev）— 自己書き換えするエージェント ／ ch025, ch042
+- **Project HydraFusion**（GitHub）— Copilotのマルチモデル実行機能 ／ ch045, ch053
+- **Qwen Code**（不明）— Qwen系コーディングエージェント ／ ch044, ch091
+- **QwenWork**（Alibaba）— PC操作エージェント ／ ch046, ch110
+- **SWE-agent**（不明）— モデル向けUIを持つエージェント ／ ch041, ch058
+- **Stitch Loop**（Google Labs）— Webサービス監視・改善エージェント ／ ch113, ch115
+- **Terminus 2**（不明）— Terminal-Benchを解く器 ／ ch043, ch100
+- **bugbot**（Cursor）— 差分を読むレビュー用ボット ／ ch039, ch090 ／ 別名: Bugbot
+- **herd**（不明）— 複数エージェントを協調させるスキル ／ ch121, ch122
+- **ジーピーティー・エンジニア**（不明）— Lovableの前身のオープンソース ／ ch036, ch108 ／ 別名: GPT Engineer
+- **/fleet**（GitHub）— 並列調整のコマンド ／ ch070
+- **/security-review**（GitHub）— セキュリティレビューのコマンド ／ ch074
+- **ALE Agent**（不明）— 競技プログラミング向けエージェント ／ ch045
+- **AMD Skills**（AMD）— エージェント向け公式技能パッケージ ／ ch039
+- **ARCTIC**（不明）— AIコードレビューの仕組み ／ ch030
+- **AWS Continuum for code vulnerabilities**（AWS）— 脆弱性の発見から修正提案の窓口 ／ ch096
+- **Agent Merge**（GitHub）— Copilotのマージ支援機能 ／ ch101
+- **Agent Runners**（Netlify）— エージェントにプロジェクトを作らせる仕組み ／ ch078
+- **AgentSelfEdit**（Debashish Ghosal）— プロンプト自己改善のサイドカー ／ ch042
+- **Agentic autofix**（GitHub）— アラートを直すエージェント機能 ／ ch080
+- **Antigravity App**（Google）— Antigravityのデスクトップアプリ ／ ch123
+- **Antigravity CLI**（Google）— Antigravityのターミナル版 ／ ch125
+- **Apps**（Kiro Crew）— 部品を束ねて小さなアプリを作る仕組み ／ ch047
+- **AutoGPT**（不明）— AIエージェント ／ ch113
+- **Bolt**（不明）— アプリ作成の道具 ／ ch105
+- **ByteAsk**（ByteAsk）— 大規模リポジトリ向け製品 ／ ch109
+- **CLAUDE.md／AGENTS.md**（不明）— 書き方を渡す指示ファイル ／ ch103
+- **CLI-Dispatch**（不明）— 仕事を他AIへ回すプラグイン ／ ch075
+- **Catching JiTTests**（Meta）— 変更専用テストを生成する仕組み ／ ch093
+- **Claude Approvals**（Anthropic）— PRの承認担当エージェント ／ ch119
+- **Claude Code 2.1.311**（Anthropic）— Claude Codeの修正リリース ／ ch090
+- **Claude Code Action**（Anthropic）— GitHub上で動くClaudeの仕組み ／ ch096
+- **Claude Code Projects**（Anthropic）— 並行作業の機能 ／ ch075
+- **Claw Code**（不明）— GitHub公開の別プロジェクト ／ ch043
+- **Code Quality**（GitHub）— GitHubのコード品質確認 ／ ch101
+- **Code Review**（Anthropic）— レビュー機能 ／ ch119
+- **Code Review（Claude Code）**（Anthropic）— PRをClaudeが下読みする機能 ／ ch081
+- **Codex Cloud**（OpenAI）— クラウド版のエージェント ／ ch105
+- **Codex Security**（OpenAI）— Codexの新機能 ／ ch066
+- **CommandCode**（不明）— AI開発基盤 ／ ch094
+- **Conductor**（不明）— 複数エージェントを並べるMacアプリ ／ ch108
+- **Copilot Code Review Max**（GitHub）— 高度なコードレビュー機能 ／ ch097
+- **Copilot Projects**（GitHub）— 作業を一か所にまとめる機能 ／ ch094
+- **Copilotのローカルサンドボックス**（GitHub）— ツールを方針内に閉じ込める機能 ／ ch074
+- **Copilotアプリ**（GitHub）— アプリ版Copilot ／ ch069
+- **Cursor CLI**（Anysphere）— CursorのCLI ／ ch118
+- **Darwin Gödel Machine**（不明）— 自己改善エージェントの先行研究 ／ ch042
+- **DeerFlow**（不明）— ハーネスの一つ ／ ch041
+- **Easy Lens CLI**（Snapchat）— ARレンズ制作のCLI ／ ch114
+- **Eco Mode**（JetBrains）— モデルの工程別使い分け機能 ／ ch091
+- **Elephant-Goldfish Model**（Google）— 設計とレビューを助けるプラグイン ／ ch091
+- **Emergent**（Emergent）— インドのAIコーディング企業 ／ ch001
+- **Enoch**（不明）— 引っ越し論文の参照実装 ／ ch058
+- **EvoX Genesis**（不明）— ソフトウェア永続化の仕組み ／ ch026
+- **Evolving Issue Tracker**（中国人民大学／テンセント）— 問題履歴を持ち続ける部品 ／ ch050
+- **Exo Harness**（不明）— 低コスト側のハーネス ／ ch043
+- **Floatboat**（AOE Tech Labs）— コーディングエージェント用ハーネス製品 ／ ch038
+- **Funes**（Hugging Face）— エージェント向け所有メモリツール ／ ch045
+- **Fusion**（GitHub）— Copilotのモデル選択仕組み ／ ch101
+- **Gateway**（Kiro Crew）— 各窓口とセッションを繋ぐ部品 ／ ch047
+- **GitHub Copilot app**（GitHub）— 課題からマージまで進めるアプリ ／ ch091
+- **GitLab Duo Agent Platform**（GitLab）— GitLab組み込みのAIエージェント ／ ch079
+- **GitNexus**（不明）— コード知識グラフのカーネル ／ ch037
+- **Goose**（不明）— コーディングエージェント ／ ch044
+- **Intelligence-Indeed**（不明）— GUI操作エージェント ／ ch042
+- **Interactiveモード**（OpenAI）— 対話しながら進めるCodexのモード ／ ch080
+- **Junie Lite**（JetBrains）— Airを無料で試す入口 ／ ch100
+- **KCoder**（KunlunMeta）— 本番コーディングエージェント ／ ch048
+- **Kilo Code**（Kilo Code）— オープンソースAIコーディング補助 ／ ch038
+- **Kiro Code**（AWS）— 先行の形 ／ ch107
+- **Kiro Enterprise**（AWS）— Kiroの企業向けプラン ／ ch119
+- **Kiro向け仕様ハードニングプラグイン**（AWS）— 仕様に守りを書き足すプラグイン ／ ch095
+- **Knowledge Library**（Kiro Crew）— Kiro Crewの知識蓄積の仕組み ／ ch047
+- **Legion**（Hugging Face）— 多数のエージェントを運用する基盤 ／ ch124
+- **Memory**（Kiro Crew）— Kiro Crewの記憶の仕組み ／ ch047
+- **MiniMax M2.7**（MiniMax）— 自己進化するコーディングエージェント ／ ch007
+- **Mistral Vibe**（Mistral）— Mistral製コーディングエージェント ／ ch043
+- **Oh My Pi**（不明）— Piとは別のハーネス ／ ch043
+- **Omi CLI**（BuildItOmi）— ターミナルの新エージェント ／ ch117
+- **OpenCode 2.0**（不明）— OpenCodeの新メジャーバージョン ／ ch113
+- **OpenSpec**（不明）— 仕様書ドリブン開発のツール ／ ch041
+- **PR Steward**（Anthropic）— PRの修正担当エージェント ／ ch119
+- **Paradev**（不明）— 並列実行のデスクトップアプリ ／ ch120
+- **Plan Mode**（GitHub）— Copilotの計画モード ／ ch101
+- **Pomona**（Bloomberg）— コード品質を直す社内エージェント ／ ch036
+- **Poolside**（Poolside）— コード生成のスタートアップ ／ ch036
+- **Portal**（Spotify）— 使い捨て環境でエージェントを走らせる仕組み ／ ch046
+- **PreToolUseゲート**（Kiro Crew）— ツール実行直前の関所 ／ ch047
+- **Pydantic AI**（Pydantic開発チーム）— 公式エージェントフレームワーク ／ ch048
+- **Qoder**（Alibaba）— 使う入口 ／ ch110
+- **Reflexion**（不明）— 振り返りを記憶に貯める手法 ／ ch050
+- **SAGE**（LINEヤフー）— セキュリティ業務のエージェント基盤 ／ ch080
+- **Sashiko**（Google）— Linuxカーネル向けAI自動レビュー ／ ch115
+- **Scheduled Tasks**（Kiro Crew）— Kiro Crewの予約実行の仕組み ／ ch047
+- **SkillAdam**（中国人民大学／テンセント）— スキル文書の最適化枠組み ／ ch050
+- **SkillOpt**（不明）— スキル書き換えの先行手法 ／ ch050
+- **Slack Code**（Slack）— Slackの新コーディング機能 ／ ch034
+- **Taste Skill**（不明）— Claude Code向けデザイン用スキル ／ ch091
+- **TestGen-LLM**（Meta）— Metaのテスト自動生成の仕組み ／ ch048
+- **TokenEconomizer**（Microsoft Research）— エージェント費用を抑えるプラグイン ／ ch094
+- **UiPath for Coding Agents**（UiPath）— UiPathのコーディング支援 ／ ch101
+- **Uvin**（Ubie）— 開発専門エージェント ／ ch106
+- **Vercel Agent**（Vercel）— Vercelのエージェント ／ ch034
+- **Volatility-driven Edit Budget**（中国人民大学／テンセント）— 編集量の上限を決める部品 ／ ch050
+- **YOLOモード**（不明）— 人間の許可を求めない実行モード ／ ch033
+- **ZCode**（Z.ai）— Z.aiの開発ツール ／ ch118
+- **agent-desktop**（Vercel Labs）— PCアプリを操作させる道具 ／ ch094
+- **agentmash**（不明）— エージェント間の共有層 ／ ch095
+- **agentnanny**（Sydney Lewis）— Claude Code権限確認の自動承認道具 ／ ch038
+- **coderabbit**（不明）— 差分を読むレビュー用ボット ／ ch039
+- **codex-plugin-cc**（OpenAI）— Claude Code用プラグイン ／ ch068
+- **copilot-swe-agent[bot]**（GitHub）— 割り当て用のエージェント名 ／ ch080
+- **dsh-superagent**（DeepSeek）— 並行作業の研究用プロトタイプ ／ ch096
+- **fx**（Vercel Labs）— Zig製の小型コーディングエージェント ／ ch086
+- **hooks**（Anthropic）— 外部コマンドの仕組み ／ ch108
+- **imece**（不明）— エージェント同士で仕事を分け合うツール ／ ch126
+- **jiuwenswarm**（ファーウェイ）— openJiuwenの公開リポジトリ ／ ch041
+- **live-SWE-agent**（不明）— バグ修正エージェント ／ ch041
+- **openJiuwen**（ファーウェイ）— ファーウェイのコーディング基盤 ／ ch041
+- **opencode-claude-code-plugin**（不明）— OpenCodeで公式CLIを動かす拡張 ／ ch095
+- **portal-ai-plugins**（Spotify）— Portal用プラグインのリポジトリ ／ ch046
+- **regomark**（不明）— ADRを検査するCLI ／ ch098
+- **rocm-doctor**（AMD）— AMD Skillsの診断用スキル ／ ch039
+- **serving-llms-on-epyc**（AMD）— EPYC CPU向け配信用スキル ／ ch039
+- **serving-llms-on-instinct**（AMD）— Instinct向け配信用スキル ／ ch039
+- **swarm**（Google）— エージェントの群れ機能 ／ ch105
+- **yuj**（Sydney Lewis）— ハーネス論文の公開実験コード ／ ch038
+- **アットブイ**（Vercel）— Vercelの社内エージェント ／ ch036
+- **オートモード**（不明）— Claude Codeの安全判定機能 ／ ch038
+- **スウォーム**（Google）— 複数エージェント機能 ／ ch104
+- **スキャニング**（Bloomberg）— Pomonaの箇所探しスキル ／ ch036
+- **プルーフエージェント**（不明）— 検証役の名前 ／ ch107
+- **リペア**（Bloomberg）— Pomonaの修正スキル ／ ch036
+
+## モデル（373件）
+
+- **Claude**（Anthropic）— AnthropicのAIモデル ／ ch002, ch007, ch010, ch021, ch027, ch029, ch032, ch035, ch036, ch038, ch039, ch040, ch041, ch042, ch043, ch044, ch045, ch047, ch048, ch050, ch052, ch053, ch055, ch056, ch061, ch065, ch069, ch070, ch072, ch080, ch082, ch095, ch096, ch097, ch101, ch102, ch104, ch105, ch106, ch107, ch108, ch113, ch121, ch124, ch126
+- **GPT-6 Astra**（OpenAI）— OpenAIのモデル ／ ch045, ch046, ch047, ch050, ch051, ch052, ch053, ch054, ch056, ch058, ch059, ch061, ch063, ch064, ch066, ch067, ch068, ch069, ch070, ch071, ch076, ch078, ch084, ch087, ch090, ch094, ch097, ch098, ch099, ch100, ch102, ch103, ch105, ch108, ch111, ch112, ch114, ch117, ch118 ／ 別名: GPT-6-Astra
+- **Claude Opus 5.5**（Anthropic）— Anthropicのモデル ／ ch058, ch059, ch060, ch061, ch062, ch064, ch065, ch066, ch067, ch068, ch070, ch073, ch074, ch075, ch076, ch077, ch078, ch085, ch086, ch087, ch090, ch091, ch092, ch094, ch097, ch103, ch105, ch110, ch113, ch114, ch117, ch118, ch119, ch120, ch122, ch123 ／ 別名: Opus 5.5、claude-opus-5-5
+- **GPT-5.6 Sol**（OpenAI）— OpenAIのモデル ／ ch002, ch006, ch007, ch008, ch009, ch010, ch012, ch017, ch019, ch021, ch022, ch024, ch028, ch029, ch030, ch034, ch038, ch042, ch043, ch044, ch045, ch050, ch051, ch052, ch058, ch059, ch066, ch081, ch084, ch087, ch093, ch099, ch109, ch117, ch118, ch122 ／ 別名: GPT-5.6-Sol
+- **Gemini**（Google）— GoogleのAIモデル ／ ch002, ch011, ch013, ch020, ch021, ch039, ch041, ch045, ch046, ch052, ch053, ch065, ch066, ch071, ch074, ch084, ch090, ch092, ch093, ch094, ch098, ch102, ch103, ch104, ch105, ch114, ch117, ch125
+- **Kimi K3**（Moonshot AI）— オープンウェイトモデル ／ ch002, ch003, ch004, ch011, ch012, ch013, ch017, ch018, ch019, ch021, ch023, ch024, ch029, ch043, ch061, ch063, ch064, ch070, ch071, ch079, ch082, ch087, ch088, ch097, ch107, ch109, ch112 ／ 別名: K3、Kimi-K3
+- **Fable 5**（Anthropic）— Anthropicのモデル ／ ch002, ch003, ch008, ch009, ch010, ch011, ch012, ch013, ch017, ch018, ch019, ch024, ch025, ch029, ch030, ch036, ch037, ch042, ch043, ch044, ch045, ch058, ch103, ch109, ch111 ／ 別名: Claude Fable 5、Fable5、フェイブル5
+- **Claude Opus 5**（Anthropic）— Anthropicのモデル ／ ch008, ch009, ch010, ch011, ch013, ch015, ch019, ch025, ch028, ch029, ch037, ch042, ch044, ch045, ch053, ch058, ch059, ch060, ch068, ch070, ch072, ch078, ch109, ch110 ／ 別名: Opus 5、Opus5
+- **GPT-6 Luna**（OpenAI）— GPT-6シリーズの最速・最安モデル ／ ch058, ch059, ch060, ch065, ch066, ch067, ch073, ch074, ch082, ch083, ch084, ch090, ch097, ch099, ch100, ch107, ch110, ch112, ch124, ch125 ／ 別名: GPT 6 Luna、gpt-6-luna
+- **Claude Opus 4.8**（Anthropic）— Anthropicのモデル ／ ch008, ch013, ch015, ch017, ch019, ch029, ch032, ch033, ch037, ch038, ch043, ch050, ch055, ch057, ch070, ch095, ch110 ／ 別名: Opus 4.8、Opus-4.8
+- **Claude Fable 5.1**（Anthropic）— モデル ／ ch042, ch043, ch044, ch045, ch046, ch047, ch051, ch053, ch056, ch058, ch059, ch071, ch076, ch077, ch078, ch094 ／ 別名: Fable 5.1
+- **DeepSeek**（DeepSeek）— モデル ／ ch001, ch002, ch010, ch027, ch033, ch036, ch038, ch041, ch045, ch054, ch081, ch101, ch109, ch112, ch123
+- **DeepSeek V4 Flash**（DeepSeek）— DeepSeekの高速モデル ／ ch015, ch017, ch018, ch019, ch021, ch022, ch026, ch033, ch038, ch042, ch044, ch052, ch072, ch102, ch107 ／ 別名: DeepSeek V4-Flash、DeepSeek-V4-Flash
+- **GPT-6.1 Sol**（OpenAI）— OpenAIのモデル ／ ch066, ch067, ch068, ch069, ch071, ch076, ch078, ch084, ch085, ch090, ch094, ch099, ch110, ch114, ch122
+- **Gemini 4 Argon**（Google）— Googleのモデル ／ ch067, ch071, ch072, ch076, ch077, ch078, ch087, ch091, ch103, ch104, ch105, ch106, ch113, ch114
+- **GPT-5.6**（OpenAI）— OpenAIのモデル ／ ch002, ch006, ch008, ch014, ch015, ch017, ch019, ch022, ch023, ch029, ch035, ch060, ch074
+- **Astra**（OpenAI）— OpenAIの新モデル ／ ch016, ch020, ch021, ch022, ch024, ch025, ch031, ch038, ch043, ch044, ch109, ch121
+- **GLM-5.3**（Z.ai）— 中国のオープンウェイトモデル ／ ch036, ch047, ch065, ch067, ch077, ch079, ch092, ch093, ch097, ch101, ch118, ch127 ／ 別名: GLM 5.3、GLM-5-3
+- **GPT-5.5**（OpenAI）— OpenAIのモデル ／ ch008, ch025, ch028, ch033, ch038, ch041, ch042, ch043, ch050, ch055, ch057, ch117
+- **Grok**（xAI）— xAIのモデル ／ ch011, ch032, ch035, ch036, ch037, ch041, ch042, ch045, ch047, ch089, ch114
+- **Claude Sonnet 5**（Anthropic）— Anthropicのモデル ／ ch002, ch006, ch008, ch027, ch029, ch040, ch046, ch055, ch064, ch071 ／ 別名: Sonnet 5
+- **Claude Sonnet 5.5**（Anthropic）— Claudeの中位モデル ／ ch058, ch064, ch065, ch066, ch072, ch073, ch074, ch076, ch077, ch117 ／ 別名: Sonnet 5.5
+- **DeepSeek V4 Pro**（DeepSeek）— DeepSeekの上位モデル ／ ch003, ch004, ch015, ch030, ch043, ch050, ch052, ch072, ch101, ch107 ／ 別名: DeepSeek V4-Pro、DeepSeek v4 Pro
+- **GPT-5**（OpenAI）— OpenAIのモデル ／ ch002, ch041, ch043, ch045, ch048, ch054, ch070, ch101, ch107, ch115
+- **GPT-6 Sol**（OpenAI）— GPT-6シリーズの主力モデル ／ ch058, ch059, ch060, ch065, ch066, ch069, ch074, ch075, ch100, ch101
+- **Gemini 4 Carbon**（Google）— Gemini 4の最上位モデル ／ ch091, ch104, ch105, ch106, ch110, ch111, ch113, ch114, ch115, ch120
+- **DeepSeek V4.1 Flash**（DeepSeek）— DeepSeekの大型モデル ／ ch050, ch052, ch053, ch073, ch084, ch087, ch092, ch101, ch111 ／ 別名: DeepSeek 4.1 Flash、DeepSeek V4.1-Flash、DeepSeek v4.1 Flash、DeepSeek v4.1-Flash
+- **GLM-5.2**（Zhipu AI）— オープンな超大規模MoEモデル ／ ch003, ch004, ch006, ch012, ch018, ch028, ch036, ch072, ch102 ／ 別名: GLM 5.2
+- **GPT-4**（OpenAI）— OpenAIのモデル ／ ch028, ch043, ch044, ch048, ch050, ch051, ch072, ch115, ch118
+- **GPT-4o**（OpenAI）— OpenAIのモデル ／ ch008, ch034, ch045, ch055, ch072, ch082, ch083, ch107, ch126
+- **Qwen**（Alibaba）— Alibabaの大規模言語モデル ／ ch001, ch019, ch026, ch036, ch045, ch054, ch079, ch090, ch101
+- **GLM**（Z.ai）— 別ベンダーのモデル ／ ch023, ch034, ch036, ch044, ch079, ch097, ch101, ch117
+- **Qwen3.8-27B**（Alibaba）— モデル ／ ch018, ch088, ch098, ch102, ch115, ch116, ch120, ch122 ／ 別名: Qwen3.8 27B
+- **Claude Fable 5.2**（Anthropic）— Anthropicのモデル ／ ch103, ch105, ch111, ch115, ch119, ch120, ch125 ／ 別名: Fable 5.2
+- **Claude Mythos Preview**（Anthropic）— Anthropicの非公開モデル ／ ch013, ch031, ch032, ch067, ch077, ch093, ch121
+- **GPT-5.6 Terra**（OpenAI）— モデル ／ ch008, ch019, ch027, ch090, ch093, ch094, ch110
+- **GPT-6.2 Astra**（OpenAI）— 最上位モデル ／ ch112, ch113, ch114, ch115, ch117, ch118, ch120
+- **Gemma 4**（Google）— Googleのオープンウェイト・マルチモーダルモデル群 ／ ch009, ch011, ch012, ch019, ch023, ch110, ch112
+- **Mythos 5**（Anthropic）— 上位モデル ／ ch008, ch009, ch024, ch029, ch043, ch051, ch086 ／ 別名: Claude Mythos 5、Mythos5
+- **Claude Opus 4.6**（Anthropic）— Anthropicのモデル ／ ch003, ch004, ch038, ch098, ch116, ch117
+- **GPT-6**（OpenAI）— OpenAIのモデル ／ ch062, ch064, ch065, ch074, ch083, ch120
+- **GPT-6.2 Sol**（OpenAI）— 低コスト向けモデル ／ ch112, ch113, ch114, ch115, ch117, ch120
+- **GPT-OSS-120B**（OpenAI）— OpenAIの公開重みモデル ／ ch034, ch035, ch050, ch116, ch117, ch118 ／ 別名: GPT-OSS 120B、GPT-OSS-120b、gpt-oss-120b
+- **Grok 4.5**（xAI）— xAIのモデル ／ ch002, ch006, ch028, ch030, ch042, ch048 ／ 別名: Grok-4.5
+- **Grok 4.7**（xAI）— SpaceXAIのモデル ／ ch013, ch060, ch065, ch066, ch107, ch112 ／ 別名: grok-4.7
+- **Haiku 4.5**（Anthropic）— Haikuの前の世代 ／ ch040, ch042, ch073, ch074, ch099, ch109 ／ 別名: Claude Haiku 4.5
+- **Haiku 5.5**（Anthropic）— 予告された新モデル ／ ch058, ch064, ch065, ch073, ch074, ch115 ／ 別名: Claude Haiku 5.5、claude-haiku-5-5
+- **Jev**（TypeSafe AI）— 文章を生成しないモデル ／ ch055, ch057, ch060, ch086, ch105, ch107
+- **Kimi K3.1 Pro**（Moonshot AI）— Moonshotの大型言語モデル ／ ch087, ch092, ch093, ch098, ch107, ch110
+- **Mythos 5.1**（Anthropic）— Anthropicの新モデル・審査制版 ／ ch042, ch043, ch044, ch047, ch058, ch086 ／ 別名: Claude Mythos 5.1
+- **Qwen3.8-Max**（Alibaba）— Alibabaのフラッグシップモデル ／ ch003, ch005, ch017, ch018, ch019, ch110
+- **Claude Haiku**（Anthropic）— 軽量モデル ／ ch035, ch071, ch090, ch104, ch125 ／ 別名: Haiku
+- **Claude Opus**（Anthropic）— Anthropicのモデル ／ ch023, ch048, ch071, ch090, ch099 ／ 別名: Opus
+- **Gemini 3.6 Flash**（Google）— Googleの標準高速モデル ／ ch005, ch006, ch013, ch019, ch027
+- **Gemini 4 Hydrogen**（Google）— Gemini 4の速い日常用モデル ／ ch106, ch109, ch113, ch115, ch120 ／ 別名: Gemini Hydrogen
+- **Gemini 4 Neon**（Google）— CarbonとHydrogenの中間モデル ／ ch113, ch114, ch115, ch120, ch123
+- **Kimi**（Moonshot）— Moonshotの新モデル ／ ch008, ch036, ch077, ch079, ch101
+- **Llama**（Meta）— モデル系統 ／ ch019, ch026, ch052, ch076, ch079 ／ 別名: LLaMA
+- **Muse Wonder**（Meta）— Metaの新しいフロンティアモデル ／ ch076, ch078, ch099, ch102, ch104
+- **Qwen3.8**（Alibaba）— Alibabaのモデル ／ ch038, ch042, ch079, ch107, ch109 ／ 別名: Qwen 3.8
+- **Qwen3.8-Flash-Next**（Alibaba）— 総1250億・実働60億の安価なMoEモデル ／ ch036, ch037, ch089, ch111, ch114
+- **Claude 3.5 Sonnet**（Anthropic）— Anthropicの自社モデル ／ ch040, ch045, ch062, ch072 ／ 別名: Sonnet 3.5
+- **Claude Opus 4.7**（Anthropic）— Anthropicのモデル ／ ch015, ch025, ch041, ch070 ／ 別名: Opus-4.7
+- **Claude Sonnet 4.6**（Anthropic）— Anthropicのモデル ／ ch044, ch046, ch116, ch117 ／ 別名: Claude-4.6-Sonnet
+- **DiffusionGemma**（Google）— 拡散方式で文章を生成するモデル ／ ch018, ch019, ch023, ch112
+- **GPT-4.1**（OpenAI）— OpenAIのモデル ／ ch050, ch055, ch082, ch083
+- **GPT-5.4**（OpenAI）— OpenAIのモデル ／ ch015, ch038, ch044, ch070
+- **GPT-5.6 Luna**（OpenAI）— GPT-5.6の入門用 ／ ch008, ch093, ch122, ch124 ／ 別名: gpt-5.6-luna
+- **GPT-5.6-Cyber**（OpenAI）— OpenAIのセキュリティ向けモデル ／ ch024, ch038, ch045, ch099 ／ 別名: GPT-5.6 Cyber
+- **Gemini 3.1 Pro**（Google）— Googleの上位モデル ／ ch038, ch043, ch044, ch046 ／ 別名: Gemini-3.1-Pro
+- **Gemini 3.5 Flash**（Google）— 従来の高速モデル ／ ch005, ch039, ch041, ch044 ／ 別名: Gemini-3.5-Flash
+- **Gemini 3.5 Flash-Lite**（Google）— さらに軽量な高速モデル ／ ch005, ch006, ch105, ch106
+- **Gemini 3.7 Flash**（Google）— Googleの主力モデル ／ ch027, ch028, ch029, ch050
+- **Gemini 3.8 Flash**（Google）— 粘る作業向けの軽量モデル ／ ch050, ch056, ch091, ch106
+- **Kimi K2**（Moonshot AI）— Kimiの前世代モデル ／ ch012, ch058, ch060, ch087 ／ 別名: Kimi-K2
+- **Kimi K2.5**（Moonshot）— Moonshotのエージェント基盤モデル ／ ch024, ch044, ch071, ch107 ／ 別名: Kimi-K2.5
+- **Luna**（OpenAI）— OpenAIの既存モデルファミリー ／ ch016, ch022, ch068, ch069
+- **Muse Wonder Full**（Meta）— Muse Wonderの上位版 ／ ch076, ch078, ch079, ch104
+- **Qwen3-8B**（不明）— 小型のオープンモデル ／ ch044, ch048, ch051, ch053 ／ 別名: Qwen3 8B
+- **Qwen3.5-4B**（Alibaba）— Alibabaの小型モデル ／ ch042, ch044, ch052, ch099 ／ 別名: Qwen 3.5-4B
+- **Qwen3.5-9B**（Alibaba）— 90億パラメータの公開モデル ／ ch066, ch074, ch098, ch121 ／ 別名: Qwen3.5 9B
+- **Qwen3.6-27B**（アリババクラウド）— 大きめの言語モデル ／ ch002, ch035, ch041, ch083
+- **Qwen3.7-Max**（Alibaba）— Qwenの前世代Maxモデル ／ ch017, ch018, ch019, ch043 ／ 別名: Qwen 3.7 Max
+- **Claude 4 Sonnet**（Anthropic）— Anthropicのモデル ／ ch030, ch045, ch058 ／ 別名: Claude Sonnet 4
+- **Claude-Opus-4.5**（Anthropic）— Anthropicの大型モデル ／ ch060, ch098, ch101 ／ 別名: Claude Opus 4.5、Opus 4.5
+- **DeepSeek V4**（DeepSeek）— DeepSeekの大型モデル ／ ch003, ch009, ch012 ／ 別名: DeepSeek-V4
+- **DeepSeek-R1**（DeepSeek）— 推論特化モデル ／ ch019, ch034, ch035 ／ 別名: DeepSeek R1
+- **GLM-5.3-Flash**（Z.ai）— 総3200億・実働180億の大規模モデル ／ ch036, ch106, ch112 ／ 別名: GLM 5.3 Flash
+- **GPT-2**（OpenAI）— OpenAIの2019年のモデル ／ ch021, ch023, ch038
+- **GPT-6.2**（OpenAI）— OpenAIのモデル ／ ch120, ch121, ch122
+- **Gemini 2.5 Pro**（Google）— Googleの上位モデル ／ ch043, ch045, ch058
+- **Gemini 3.5 Pro**（Google）— 開発中の上位モデル ／ ch005, ch006, ch060
+- **Gemini 4**（Google）— 噂レベルの次世代モデル ／ ch005, ch006, ch060
+- **Gemma**（Google）— モデル系統 ／ ch019, ch052, ch078
+- **Gemma4-31B**（Google）— モデル ／ ch053, ch083, ch116 ／ 別名: Gemma 4 31B
+- **Genie 4**（Google DeepMind）— 世界モデル ／ ch090, ch091, ch114
+- **Grok 4.6**（xAI）— xAIの次世代モデル ／ ch013, ch030, ch059
+- **Kolibri**（Aleph Alpha）— 英語ドイツ語特化モデル ／ ch070, ch071 ／ 別名: Kolibri-1
+- **Mistral Large 4**（Mistral）— 1兆パラメータの公開MoEモデル ／ ch072, ch073, ch092
+- **Muse Spark 1.3**（Meta）— 比較対象に挙がったモデル ／ ch045, ch047, ch076
+- **Muse Spark Open**（Meta）— Metaのオープンウェイトモデル ／ ch079, ch080, ch100
+- **Nemotron**（Nvidia）— ハーネス効果が確認されたモデル ／ ch038, ch051, ch102
+- **Qwen 3.6**（アリババクラウド）— 27億パラメータの小規模モデル ／ ch033, ch041, ch070 ／ 別名: Qwen3.6
+- **Qwen2.5-7B**（Alibaba）— Alibabaの小型モデル ／ ch042, ch045, ch053 ／ 別名: Qwen 2.5 7B
+- **o1**（OpenAI）— OpenAIの推論モデル ／ ch025, ch050, ch066
+- **o3**（OpenAI）— 推論モデル ／ ch054, ch060, ch107
+- **Bonsai 2**（PrismML）— 前の版のモデル ／ ch120, ch122
+- **Claude 3.7 Sonnet**（Anthropic）— Claude Sonnet系の世代モデル ／ ch045, ch100
+- **Claude Sonnet**（Anthropic）— Claudeのモデル名 ／ ch071, ch090
+- **Claude Sonnet 4.5**（Anthropic）— Anthropicのモデル ／ ch041, ch125
+- **Cosmos 3**（NVIDIA）— 映像生成モデル ／ ch120, ch123
+- **DFlash2**（JetBrains）— Junie Localの下書き用モデル ／ ch091, ch092
+- **DeepSeek V4-Flash-0731**（DeepSeek）— DeepSeekの軽量級価格モデル ／ ch016, ch023 ／ 別名: DeepSeek V4 Flash 0731
+- **DeepSeek-V3**（DeepSeek）— MoEを土台とする主要モデル ／ ch012, ch107 ／ 別名: DeepSeek V3
+- **EmbeddingGemma 2**（Google）— Googleの埋め込みモデル ／ ch073, ch076
+- **Ember-1**（Fireworks AI）— トークン効率を高めたモデル ／ ch063, ch064
+- **GEM**（Meta）— Metaの広告レコメンドモデル ／ ch017, ch018
+- **GLM-4.5-Air-Base**（Zhipu）— 公開の基礎モデル ／ ch062, ch064
+- **GPT**（不明）— AIモデルの系列 ／ ch061, ch065
+- **GPT-3**（OpenAI）— OpenAIの大規模モデル ／ ch038, ch040
+- **GPT-6.1 Astra**（OpenAI）— 10月予定だったモデル ／ ch065, ch066
+- **GPT-6.1 Terra**（OpenAI）— 中堅モデル ／ ch090, ch094
+- **Gemini 3.5 Flash Cyber**（Google）— セキュリティ特化の限定モデル ／ ch005, ch006
+- **Gemini Omni**（Google）— Genie 4の見た目・振る舞い担当モデル ／ ch091, ch103
+- **Gemini Robotics 2**（Google DeepMind）— ロボット向けモデル群 ／ ch015, ch016
+- **Gemini Robotics ER 2**（Google DeepMind）— ロボット向けモデル ／ ch015, ch016
+- **Holo4**（H）— エージェント向けモデル ／ ch066, ch067
+- **Hy4**（Tencent）— 視覚と操作を載せたオープンLLM ／ ch099, ch101
+- **Inkling**（Thinking Machines Lab）— 975Bパラメータのモデル ／ ch003, ch109
+- **Inkling 2 Small**（Thinking Machines）— 長い自律作業が伸びたMoE ／ ch099, ch100
+- **LongCat 2.0**（Meituan）— Meituanのモデル ／ ch107, ch109
+- **LongCat-2.5**（Meituan）— マルチモーダルなエージェントモデル ／ ch097, ch109 ／ 別名: LongCat 2.5
+- **Mellum2.1 Instruct**（JetBrains）— 即答型のコーディング向け公開モデル ／ ch121, ch123
+- **MiniMax M3**（MiniMax）— 競合モデル ／ ch016, ch107
+- **Mistral**（Mistral）— モデル系統 ／ ch019, ch049
+- **Mixture-of-Recursions**（不明）— トークン別に深さを変える手法 ／ ch050, ch051
+- **MolmoAct2**（Ai2）— モデル ／ ch056, ch108
+- **Muse Glimmer**（Meta）— Metaのオープンウェイトモデル ／ ch025, ch096
+- **Muse Spark**（Meta）— Metaの最上位モデル ／ ch083, ch099
+- **Mythos**（Anthropic）— Anthropicの非公開内部モデル ／ ch101, ch109
+- **Nanbeige4.2-3B**（不明）— ループ型トランスフォーマーのモデル ／ ch050, ch051
+- **Nemotron 3.5 Super VL**（NVIDIA）— 文章も画像も見る公開モデル ／ ch104, ch127
+- **Nemotron-Labs-Image-30B-A3B**（NVIDIA）— NVIDIAの画像生成AI ／ ch122, ch123
+- **OpenVLA**（不明）— ロボット向けの視覚言語モデル ／ ch048, ch103
+- **Ouro**（ByteDance）— ByteDanceのループ型モデル ／ ch050, ch051
+- **Qwen3**（不明）— 言語モデルの一家 ／ ch003, ch096
+- **Qwen3.5**（Alibaba）— Qwenの従来シリーズ ／ ch017, ch026
+- **Qwen3.6-35B-A3B**（不明）— ハーネス実験の主対象モデル ／ ch038, ch112
+- **SQRL**（Feyn Labs）— DBを覗いてからSQLを書くモデル ／ ch003, ch004
+- **SWE-2**（Cognition）— Cognitionのコーディングモデル ／ ch051, ch100
+- **Sol**（OpenAI）— OpenAIの既存モデルファミリー ／ ch016, ch121
+- **Ternary Bonsai 2.5 27B**（PrismML）— 小さなモデル ／ ch120, ch122
+- **Universal Transformers**（不明）— 初期のループ型アーキテクチャ ／ ch050, ch051
+- **V3.2**（DeepSeek）— DeepSeekの前世代モデル ／ ch022, ch030
+- **Alpamayo 2 Super**（NVIDIA）— NVIDIAの自動運転基盤モデル ／ ch022
+- **AlphaStar**（不明）— AIシステム ／ ch020
+- **AlphaZero**（DeepMind）— 自己対戦で最強になった囲碁・将棋AI ／ ch039
+- **Apodex 1.1**（不明）— 実務特化のエージェントモデル ／ ch035
+- **Apodex 1.1 Mini**（不明）— Apodexの35B版 ／ ch035
+- **Argon High**（Google）— Argonの最大設定 ／ ch078
+- **Atlas**（World Labs）— World Labsの世界モデル ／ ch043
+- **Atlas 2**（不明）— 病理画像の基盤モデル ／ ch011
+- **Atria Dawn**（不明）— 研究向けエージェントモデル ／ ch055
+- **Avocado**（Meta）— Metaの社内モデル ／ ch061
+- **Baize10B**（KunlunMeta）— 事後学習実験に使われたモデル ／ ch048
+- **Baize5B**（KunlunMeta）— 事後学習実験に使われたモデル ／ ch048
+- **BashCoder-R1**（不明）— Bash生成に特化したモデル ／ ch026
+- **Beam**（Reflection）— Reflection初の重み公開モデル ／ ch072
+- **Beam 1.0**（不明）— 比較対象の公開モデル ／ ch100
+- **Bonsai 27B**（PrismML）— 超軽量化された小型モデル ／ ch002
+- **Bonsai-8B**（不明）— 1ビット量子化された8.2Bモデル ／ ch033
+- **Carbon**（Google）— Argon後継候補のコードネーム ／ ch078
+- **Claude 3 Opus**（Anthropic）— Claudeのモデル ／ ch072
+- **Claude 3.7**（Anthropic）— Anthropicのモデル ／ ch067
+- **Claude Mythos 5.2**（Anthropic）— 防護を外した組織向け版 ／ ch103
+- **Claude Opus 4.1**（Anthropic）— Anthropicのモデル ／ ch011
+- **Claude Opus 4.x**（Anthropic）— Claude Opusの旧版 ／ ch073
+- **ColGrep-Agent-2B**（LightOn）— 手元で動くコード探索モデル ／ ch078
+- **Cosmos 3 Nano**（NVIDIA）— Cosmos 3の小さい版 ／ ch120
+- **Decision 1.1**（Microsoft）— モデルを振り分ける役 ／ ch114
+- **Decisions**（OpenAI）— 判定専用のモデル ／ ch090
+- **DeepSeek Flash**（DeepSeek）— DeepSeekのFlashモデル ／ ch020
+- **DeepSeek V4 Pro 0813**（DeepSeek）— DeepSeekのモデル ／ ch029
+- **DeepSeek V4.1 Flash 1017**（DeepSeek）— DeepSeekの言語モデルの更新版 ／ ch082
+- **DeepSeek-16B**（DeepSeek）— 実験対象の大型モデル ／ ch060
+- **DeepSeek-7B**（DeepSeek）— 実験対象モデル ／ ch060
+- **DeepSeek-V3.2**（DeepSeek）— DeepSeekのモデル ／ ch060
+- **DeepSeek-V4-Flash-Base**（DeepSeek）— ベースモデルの比較対象 ／ ch099
+- **DeepSeek-V4-Flash-Vision-Exp**（DeepSeek）— 実験的マルチモーダルモデル ／ ch033
+- **Devstral**（不明）— ハーネス効果が確認されたモデル ／ ch038
+- **DiT**（不明）— 拡散トランスフォーマー ／ ch111
+- **Drex Max v1**（Nace AI）— 判断専用のAIモデル ／ ch095
+- **ELYZA-Thinking-1.0**（ELYZA）— 推論に強い国産モデル ／ ch069
+- **ERNIE-5.5-Flash-Base**（Baidu）— 事後学習前の2800億MoE ／ ch099
+- **ESMFold2**（不明）— タンパク質の専用モデル ／ ch120
+- **Effortダイヤル**（Anthropic）— Opus 5の思考深度を切り替える設定 ／ ch013
+- **Evo 1**（スタンフォード大学の研究チーム）— 大規模ゲノムモデル ／ ch021
+- **Evo 2**（スタンフォード大学の研究チーム）— 大規模ゲノムモデル ／ ch021
+- **FLUX 3 Action**（不明）— ロボット制御モデル ／ ch108
+- **FLUX.2 KLEIN**（不明）— 画像生成モデル ／ ch039
+- **Fable**（Anthropic）— Anthropicのモデル ／ ch023
+- **Flash**（Google）— Gemini系の軽量モデル ／ ch043
+- **Flash-Lite**（Google）— Gemini系の最軽量モデル ／ ch043
+- **Flash系モデル**（Google）— Googleの軽量・低価格モデル系列 ／ ch046
+- **Flint**（Recursive）— Recursive初の言語モデル ／ ch085
+- **GLM-4.5-Air**（Zhipu）— Zhipuの公式仕上げ版 ／ ch064
+- **GLM-4.6**（Zhipu AI）— Zhipu AIのモデル ／ ch060
+- **GLM-5.4**（Z.ai）— Z.aiのコーディング向け主力モデル ／ ch118
+- **GPT 5.6 Soul**（OpenAI）— OpenAIの旧世代モデル ／ ch047
+- **GPT Image 2.5**（不明）— 画像系モデルの新版とみられる発表 ／ ch051
+- **GPT OSS A5B**（OpenAI）— OpenAIのオープンモデル ／ ch071
+- **GPT-3.5**（OpenAI）— OpenAIのモデル ／ ch118
+- **GPT-4 Mini**（OpenAI）— 小型寄りの商用モデル ／ ch044
+- **GPT-4 Nano**（OpenAI）— 小型の商用モデル ／ ch044
+- **GPT-4-Turbo**（OpenAI）— OpenAIのモデル ／ ch072
+- **GPT-4.1 mini**（OpenAI）— OpenAIの小型モデル ／ ch126
+- **GPT-5.1 Chat**（不明）— GPT系のチャットモデル ／ ch011
+- **GPT-5.4-mini**（OpenAI）— OpenAIの小型言語モデル ／ ch050
+- **GPT-5.5 Pro**（OpenAI）— OpenAIの上位言語モデル ／ ch050
+- **GPT-5.5-Cyber**（OpenAI）— 前世代のセキュリティ向けモデル ／ ch024
+- **GPT-5.6 Pro**（不明）— 上位モデル ／ ch016
+- **GPT-5.6 Sol Max**（不明）— GPT系の上位モデル ／ ch011
+- **GPT-6 Astra Cyber**（OpenAI）— セキュリティ特化の新型モデル ／ ch088
+- **GPT-6 Astra Extra High**（OpenAI）— Astraの高性能版 ／ ch055
+- **GPT-6 Cyber**（OpenAI）— セキュリティ研究向けモデル ／ ch099
+- **GPT-OSS**（不明）— MoEを土台とする主要モデル ／ ch012
+- **GR00T**（NVIDIA）— ロボット向け基盤モデル ／ ch103
+- **GWM Robotics**（Runway）— GWM-1の派生 ／ ch056
+- **GWM-1**（Runway）— 汎用世界モデル ／ ch056
+- **Gemini 1.5 Pro**（Google）— Geminiの前世代モデル ／ ch045
+- **Gemini 2.5 Computer Use**（Google）— ブラウザ操作向けモデル ／ ch115
+- **Gemini 2.5 Flash**（Google）— Googleの軽量・安価なモデル ／ ch046
+- **Gemini 3 Deep Think**（Google）— 深く考えるモデル ／ ch107
+- **Gemini 3 Flash**（Google）— GoogleのFlash系モデル ／ ch044
+- **Gemini 3.6**（Google）— Googleのモデル ／ ch115
+- **Gemini Flash**（Google）— Geminiの軽量版系統 ／ ch078
+- **Gemini Flash Lite**（Google）— Googleの軽量モデル ／ ch044
+- **Gemini Pro**（Google）— Geminiの旧最上位系統 ／ ch078
+- **Gemini Ultra**（Google）— Googleのモデル ／ ch008
+- **Gemini-2.5**（不明）— MoEを土台とする主要モデル ／ ch012
+- **Gemma 3**（Google）— Gemmaの前世代モデル ／ ch012
+- **Gemma 3 1B**（Google）— Googleの小型公開モデル ／ ch046
+- **Gemma 3 270M**（Google）— Googleの小型モデル ／ ch098
+- **Gemma 4 A4B**（Google）— Googleのオープンモデル ／ ch071
+- **Gemma 4 E2B**（Google）— Googleのモデル ／ ch118
+- **Genie 3**（Google DeepMind）— ワールドモデル ／ ch114
+- **Granite 4.2**（IBM）— IBMのオープンモデル ／ ch037
+- **Granite Time Series**（IBM）— IBMの時系列モデル群 ／ ch051
+- **HRM**（不明）— 階層的推論モデル ／ ch067
+- **Huginn**（不明）— ループ型の研究モデル ／ ch044
+- **Hy-MT2**（不明）— 翻訳モデル ／ ch107
+- **Hy4 Flash**（テンセント）— Hy4の安価版モデル ／ ch101
+- **Hy4 Preview**（テンセント）— Hy4の前版モデル ／ ch101
+- **Hydrogen-1.0**（Deep Principle）— 科学研究向け公開モデル ／ ch097
+- **IBM Granite**（IBM）— IBMのモデル系列 ／ ch106
+- **Inkling 2 Mini**（Thinking Machines Lab）— ループ型の小型公開モデル ／ ch116
+- **Inkling-Small**（Thinking Machines）— SWE-2 Flashの土台の公開モデル ／ ch100
+- **Instant**（OpenAI）— 速くて軽いモデル ／ ch095
+- **Intern-S1-MO**（不明）— 数学オリンピック級を解くAIエージェント ／ ch019
+- **K2**（Moonshot）— Moonshotの前世代モデル ／ ch024
+- **K2.6**（Kimi）— K3の前モデル ／ ch002
+- **Kimi K3.1 Pro Highspeed**（Moonshot AI）— K3.1 Proの高速版 ／ ch087
+- **LADY**（不明）— 自動運転モデル ／ ch019
+- **LLaMA 3.3 70B**（Meta）— Metaの公開系モデル ／ ch045
+- **Ling 2.0**（不明）— 中国発のMoEモデルシリーズ ／ ch051
+- **Ling-mini-2.0**（不明）— Ling 2.0の最小モデル ／ ch051
+- **Llama 2**（Meta）— Llama 3の前の世代 ／ ch072
+- **Llama 3**（Meta）— 8B・70B・405Bのモデル一家 ／ ch072
+- **Llama 3.1**（Meta）— Metaの公開モデル ／ ch107
+- **Llama 3.1 8B**（Meta）— Metaの小型モデル ／ ch042
+- **Llama 3.3**（Meta）— MetaのAIモデル ／ ch097
+- **Llama 4 Maverick**（Meta）— オープンウェイトモデル ／ ch008
+- **Llama Guard 3**（Meta）— 入出力の危険を判定する専用モデル ／ ch072
+- **Llama-3-70B**（不明）— 700億パラメータのモデル ／ ch064
+- **Llama-4**（不明）— MoEを土台とする主要モデル ／ ch012
+- **Llama-Guard-3-8B**（Meta）— 見張り専用のガードモデル ／ ch060
+- **LongCat Next**（美団）— 研究モデル ／ ch109
+- **Loopie**（不明）— ループ型の研究モデル ／ ch044
+- **MAI**（マイクロソフト）— マイクロソフトの未発表モデル ／ ch034
+- **MAI Code 2**（Microsoft）— コーディング向けモデル ／ ch114
+- **MAI Code 2 Flash**（Microsoft）— 定型作業向けモデル ／ ch114
+- **MAI Cyber**（Microsoft）— セキュリティ向けモデル ／ ch113
+- **MAI Cyber 2 Flash**（Microsoft）— 防御側セキュリティモデル ／ ch114
+- **MAI Image 2.7**（Microsoft）— 画像編集モデル ／ ch114
+- **MAI Realtime 1**（Microsoft）— 音声対話モデル ／ ch114
+- **MAI-Base-2**（Microsoft）— Microsoftの2.8兆パラメータ基盤モデル ／ ch081
+- **Medium 3.5**（Mistral）— Mistralのモデル ／ ch005
+- **Mellum2.1**（JetBrains）— コーディング向け小型オープンモデル ／ ch074
+- **Mellum2.1 Thinking**（JetBrains）— 推論型のMellum2.1 ／ ch121
+- **Mercury 3**（Inception）— 拡散型の文章モデル ／ ch112
+- **MiMo**（不明）— 中国の公開モデル ／ ch092
+- **Microsoft-Decision-1**（Microsoft）— 確率だけを返す判定専用モデル ／ ch076
+- **MiniMax**（MiniMax）— モデル開発元 ／ ch117
+- **MiniMax-M2**（MiniMax）— 効率重視の公開モデル ／ ch015
+- **Mistral 8x7Bモデル**（Mistral）— Mistralの公開モデル ／ ch062
+- **Mistral Large 2**（Mistral）— Mistralの大規模モデル ／ ch045
+- **Mistral Large 3**（Mistral）— 前作の大型モデル ／ ch073
+- **Motif-3**（不明）— オープンモデル ／ ch005
+- **Muse Ember**（Meta）— Metaの小型モデル ／ ch104
+- **Muse Glimmer 30B**（Meta）— 手元で動くエージェント向けモデル ／ ch083
+- **Muse Spark 1.1**（Meta）— Metaの生成モデル ／ ch006
+- **Nanbeige**（不明）— モデル ／ ch116
+- **Nanbeige4.3-33B**（Nanbeige LLM Lab（BOSS直聘））— コーディング用オープンモデル ／ ch089
+- **Nemotron 3 Ultra**（Nvidia）— Nvidiaの大型モデル ／ ch051
+- **Nemotron-3-Super-120B**（NVIDIA）— 重み公開の大型モデル ／ ch055
+- **Ox Alpha**（不明）— 匿名の推論モデル ／ ch034
+- **PLaMo 3 Translate**（PFN）— 翻訳専用の言語モデル ／ ch100
+- **PLaMo 3トランスレート**（Preferred Networks）— 翻訳特化モデル ／ ch107
+- **PatchTST-FM-r2**（IBM）— 時系列基盤モデルの改良版 ／ ch051
+- **Phi-3**（Microsoft）— 小型モデルシリーズ ／ ch059
+- **Phi4-14B-MAS**（不明）— M500で学習したファインチューニングモデル ／ ch034
+- **Pi3X**（不明）— 立体復元の研究モデル ／ ch043
+- **Praxis-1**（Runway）— 動画学習のロボット制御モデル ／ ch108
+- **Qwen 3.6 A3B**（Alibaba）— Alibabaのオープンモデル ／ ch071
+- **Qwen 3.8 A95B**（不明）— Qwen 3.8の言語モデル ／ ch050
+- **Qwen Plus系**（アリババ）— Qwenシリーズの上位モデル群 ／ ch036
+- **Qwen-Next-80A3**（Alibaba）— MoE構造のモデル ／ ch060
+- **Qwen2.5-32B-MAS**（不明）— M500で学習したファインチューニングモデル ／ ch034
+- **Qwen3-0.6B**（Alibaba）— Qwen3の約6億パラメータ小型モデル ／ ch121
+- **Qwen3-4B-Instruct-2507**（不明）— 4B規模の小型モデル ／ ch044
+- **Qwen3-Coder**（Alibaba）— コーディング向けモデル ／ ch060
+- **Qwen3-Max-Thinking**（不明）— 評価対象モデル ／ ch059
+- **Qwen3.5-0.8B**（不明）— 推論ループを起こす小型モデル ／ ch098
+- **Qwen4**（Alibaba）— Qwenシリーズの次世代 ／ ch037
+- **Qwen4-Max**（Alibaba）— 旗艦のAPIモデル ／ ch110
+- **Qwen4-Max-Preview**（Alibaba）— Qwen4の試用版 ／ ch106
+- **R1**（DeepSeek）— DeepSeekの推論モデル ／ ch025
+- **RT-1**（Google）— Googleのロボットモデル ／ ch108
+- **Rerank 5**（Cohere）— 検索結果の並べ替えモデル ／ ch087
+- **Ring 3.1 Flash**（Ant Group）— Ant Groupのモデル ／ ch107
+- **Ripple-65B Preview**（Ricursive Intelligence）— 密な650億のオープンモデル ／ ch100
+- **SAM 2**（不明）— 画像の物体を切り分けるモデル ／ ch098
+- **SWE-1.7**（Cognition）— SWE-2の前世代 ／ ch051
+- **SWE-2 Flash**（Cognition）— 日常の開発を回すコーディングモデル ／ ch100
+- **Salesforce Koa**（Salesforce）— 企業向け言語モデル ／ ch055
+- **Sawara**（Sakana AI）— Sakana AIの自社基盤モデル ／ ch123
+- **ScaleVLA**（galbot）— 5520億パラメータのロボット行動モデル ／ ch111
+- **Seed 2.0 Pro**（不明）— Seed系の上位モデル ／ ch043
+- **Seed Evolving**（不明）— モデル ／ ch112
+- **Shieldstral**（ミストラルAI）— モデレーション用モデル ／ ch018
+- **SmolLM3**（不明）— 30億の小型モデル ／ ch109
+- **Stable Diffusion 3.5 Medium**（不明）— 画像生成モデル ／ ch039
+- **TabFM**（Google）— Googleの表形式データ基盤モデル ／ ch041
+- **TabICL**（不明）— 表データ向け先行モデル ／ ch041
+- **TabPFN**（不明）— 表データ向け先行モデル ／ ch041
+- **Terra**（OpenAI）— OpenAIの既存モデルファミリー ／ ch016
+- **Terra Fast**（OpenAI）— Terraの軽量・高速版 ／ ch090
+- **TerraNova**（不明）— 地球環境と人間社会を扱う基盤モデル ／ ch017
+- **TimesFM-3**（不明）— 時系列予測モデル ／ ch051
+- **ToolACE**（不明）— 微調整済みツール呼出モデル ／ ch044
+- **UD-IQ1_S**（Unsloth）— Unslothの圧縮版モデル ／ ch102
+- **UI-TARS**（不明）— 画面操作系モデル ／ ch052
+- **Underdog Saluki 27B**（不明）— 圧縮された小型モデル ／ ch088
+- **V4 Pro**（DeepSeek）— DeepSeekの新モデル ／ ch028
+- **VGGT-Ω**（不明）— 立体復元の研究モデル ／ ch043
+- **Veo**（Google）— Googleの動画生成AI ／ ch091
+- **Wan2.2**（不明）— 画像生成モデル ／ ch039
+- **XGBoost**（不明）— 表データの機械学習モデル ／ ch041
+- **gemma-4-26B-A4B-it**（Google）— Googleのオープンモデル ／ ch048
+- **gpt-3.5-turbo**（OpenAI）— 古いモデル ／ ch066
+- **gpt-4o-mini**（OpenAI）— OpenAIの小型言語モデル ／ ch049
+- **gpt-4系**（OpenAI）— 古いモデルの系統 ／ ch066
+- **llm-jp-4**（国立情報学研究所）— 国産オープンモデル ／ ch069
+- **muse-special**（OpenAI）— Muse内で使われた別モデル ／ ch061
+- **nvidia/GLM-5.2-NVFP4**（NVIDIA）— 重み公開のオープンウェイトモデル ／ ch061
+- **o3-mini-high**（OpenAI）— OpenAIの推論モデル ／ ch067
+- **tsuzumi**（不明）— 国産AIモデル ／ ch041
+- **xLAM**（不明）— 微調整済みツール呼出モデル ／ ch044
+- **xLAM-2-8B**（Salesforce）— ツール呼び出し特化モデル ／ ch059
+- **π³**（不明）— 立体復元の研究モデル ／ ch043
+- **オックス・アルファ**（Z.ai）— OpenRouterに出ていた匿名モデル ／ ch036
+- **トランスレートジェンマ**（不明）— 翻訳モデル ／ ch107
+- **パイ系列**（Physical Intelligence）— ロボットモデルの系列 ／ ch103
+
+## プロトコル・基盤（668件）
+
+- **MCP**（Anthropic）— ツール接続の共通規格 ／ ch010, ch011, ch012, ch023, ch025, ch026, ch029, ch033, ch035, ch036, ch037, ch038, ch039, ch040, ch041, ch042, ch043, ch044, ch047, ch048, ch049, ch050, ch052, ch053, ch054, ch056, ch057, ch058, ch059, ch061, ch062, ch068, ch069, ch070, ch073, ch075, ch078, ch083, ch085, ch089, ch090, ch091, ch092, ch093, ch101, ch102, ch103, ch104, ch105, ch113, ch114, ch119, ch120, ch121, ch123, ch124, ch125, ch126, ch127
+- **PyTorch**（Meta）— 機械学習フレームワーク ／ ch001, ch039, ch041, ch083, ch088, ch089, ch096, ch098, ch103, ch107, ch114, ch118, ch121, ch122, ch123, ch127
+- **npm**（不明）— パッケージ配布の仕組み ／ ch013, ch020, ch038, ch039, ch049, ch054, ch056, ch061, ch073, ch078, ch081, ch123
+- **React**（不明）— 画面部品の仕組み ／ ch029, ch041, ch050, ch064, ch068, ch073, ch077, ch078, ch079, ch080 ／ 別名: ReAct
+- **TypeScript**（Microsoft）— プログラミング言語 ／ ch001, ch033, ch044, ch053, ch061, ch063, ch064, ch065, ch078, ch081, ch121
+- **Agent Skills**（Google）— Geminiの新仕組み ／ ch033, ch037, ch039, ch050, ch066, ch071, ch072, ch085, ch107, ch108 ／ 別名: Skills、エージェントスキル
+- **CLAUDE.md**（Anthropic）— エージェント向け設定ファイル ／ ch025, ch026, ch028, ch034, ch038, ch043, ch047, ch091, ch093, ch096
+- **Python**（不明）— プログラミング言語 ／ ch035, ch036, ch040, ch055, ch061, ch076, ch091, ch121, ch126, ch127
+- **Gemini API**（Google）— GoogleのモデルAPI ／ ch013, ch055, ch077, ch091, ch096, ch103, ch105, ch113, ch115
+- **Git**（不明）— バージョン管理の仕組み ／ ch035, ch043, ch044, ch047, ch061, ch063, ch077, ch078, ch091 ／ 別名: git
+- **Lean**（不明）— 証明支援系の言語・システム ／ ch045, ch046, ch050, ch057, ch084, ch097, ch099, ch105, ch125
+- **Rust**（不明）— プログラミング言語 ／ ch032, ch033, ch040, ch053, ch063, ch068, ch077, ch121
+- **AGENTS.md**（不明）— エージェントへの指示ファイル ／ ch025, ch041, ch046, ch047, ch054, ch092, ch096
+- **Next.js**（Vercel）— Webフレームワーク ／ ch029, ch068, ch073, ch077, ch078, ch079, ch086
+- **OpenTelemetry**（不明）— テレメトリ収集の標準 ／ ch023, ch040, ch055, ch062, ch079, ch096, ch117
+- **CUDA**（NVIDIA）— GPU計算の基盤技術 ／ ch003, ch039, ch055, ch096, ch118, ch127
+- **LangChain**（LangChain）— エージェント構築の枠組み ／ ch041, ch043, ch057, ch105, ch108, ch126 ／ 別名: langchain
+- **Messages API**（Anthropic）— Claudeの基本API ／ ch079, ch081, ch090, ch096, ch121, ch124
+- **TorchTPU**（Google）— PyTorchをTPUで動かす仕組み ／ ch083, ch084, ch089, ch096, ch103, ch104
+- **Vite**（VoidZero）— ビルドツール ／ ch064, ch077, ch078, ch079, ch080, ch084
+- **Agent SDK**（Anthropic）— Claudeを組み込む開発キット ／ ch017, ch041, ch088, ch089, ch090 ／ 別名: Claude Agent SDK
+- **Agents API**（OpenAI）— エージェント構築API ／ ch052, ch068, ch069, ch089, ch112
+- **Decisions API**（OpenAI）— 候補から一つ選ぶAPI ／ ch066, ch067, ch068, ch069, ch086
+- **FastAPI**（不明）— PythonのWebフレームワーク ／ ch040, ch055, ch057, ch080, ch085
+- **LangGraph**（不明）— エージェント組み立て用土台 ／ ch043, ch048, ch055, ch110, ch126
+- **MLX**（Apple）— Apple silicon向け計算基盤 ／ ch080, ch098, ch116, ch120, ch122 ／ 別名: Apple MLX
+- **Responses API**（OpenAI）— OpenAIのAPI ／ ch015, ch060, ch085, ch114, ch117
+- **Tailscale**（不明）— 仮想ネットワーク ／ ch013, ch053, ch061, ch062, ch075
+- **A2A**（不明）— エージェント同士をつなぐプロトコル ／ ch048, ch057, ch119, ch124
+- **Base**（Coinbase）— ブロックチェーンのL2 ／ ch048, ch049, ch067, ch068
+- **Cedar**（AWS）— 既存のポリシー言語 ／ ch029, ch030, ch104, ch114
+- **IAM**（Google）— Google Cloudの権限の仕組み ／ ch087, ch088, ch106, ch123
+- **JAX**（Google）— 機械学習フレームワーク ／ ch041, ch088, ch096, ch098
+- **LiteLLM**（BerriAI）— モデル呼び出しの共通化 ／ ch059, ch084, ch085, ch113
+- **OpenShell**（NVIDIA）— OSSの見張り役 ／ ch066, ch076, ch086, ch108
+- **PHP**（不明）— プログラミング言語 ／ ch080, ch084, ch093, ch124
+- **RAG**（不明）— 検索を使う生成手法 ／ ch029, ch033, ch043, ch098
+- **RubyGems**（不明）— Rubyのパッケージ配布基盤 ／ ch051, ch053, ch054, ch110
+- **WebAssembly**（不明）— Kitesurf実行の隔離環境 ／ ch033, ch040, ch119, ch123
+- **tree-sitter**（不明）— コード構文を解析する道具 ／ ch032, ch041, ch043, ch059
+- **AWS CDK**（Amazon）— インフラ構成コードの道具 ／ ch050, ch077, ch078
+- **Agent 365**（Microsoft）— Microsoftのエージェント管理 ／ ch087, ch088, ch124 ／ 別名: Microsoft Agent 365
+- **Agent Client Protocol**（不明）— エージェントとIDEの接続規約 ／ ch059, ch091, ch092
+- **Astro**（フレッド・ショット）— Webフレームワーク ／ ch029, ch084, ch122
+- **Azure API Management**（Microsoft）— APIの通り道を管理する仕組み ／ ch087, ch088, ch124
+- **Constitutional AI**（Anthropic）— 訓練時の安全性手法 ／ ch027, ch028, ch038
+- **Cordis**（DeepSeek・北京大学）— DeepSeek Harnessの土台 ／ ch029, ch030, ch032
+- **DPO**（不明）— 訓練時の安全性手法 ／ ch027, ch028, ch035
+- **Django**（不明）— Webフレームワーク ／ ch057, ch080, ch085
+- **Flask**（不明）— PythonのWebフレームワーク ／ ch049, ch057, ch080
+- **GGUF**（不明）— モデルの配布形式 ／ ch015, ch102, ch123
+- **GRPO**（不明）— 強化学習の手法 ／ ch030, ch034, ch035
+- **Go**（Google）— プログラミング言語 ／ ch040, ch063, ch076
+- **JWT**（不明）— 署名付きトークン ／ ch042, ch071, ch072
+- **Jetpack Compose**（Google）— AndroidのUI構築の仕組み ／ ch091, ch092, ch107
+- **LLVM**（不明）— コンパイラ基盤 ／ ch026, ch046, ch047
+- **Linuxカーネル**（不明）— Linuxの中核 ／ ch039, ch078, ch080
+- **NeMo**（NVIDIA）— NVIDIAのAIフレームワーク ／ ch001, ch003, ch104
+- **Nitro**（AWS）— AWSの仮想化基盤 ／ ch050, ch073, ch078
+- **OAuth**（不明）— 認証と認可の仕組み ／ ch039, ch061, ch122
+- **OpenAI API**（OpenAI）— OpenAIのAPI ／ ch045, ch082, ch083
+- **Oxc**（不明）— ツール群の基盤プロジェクト ／ ch064, ch068, ch081
+- **Preparedness Framework**（OpenAI）— OpenAIの安全性評価の枠組み ／ ch021, ch024, ch117
+- **Ruby on Rails**（DHH）— 開発基盤 ／ ch041, ch053, ch054
+- **Scion**（Anthropic）— Anthropic自前のバージョン管理 ／ ch077, ch078, ch079
+- **Svelte**（不明）— UIフレームワーク ／ ch077, ch080, ch084
+- **SynthID**（Google）— Googleの透かし技術 ／ ch027, ch100, ch114
+- **Tailwind CSS**（Tailwind Labs）— CSSフレームワーク ／ ch044, ch053, ch054
+- **Ultrafast**（OpenAI）— GPT-5.6 Solの高速モード ／ ch028, ch075, ch115 ／ 別名: ultrafast
+- **Vue**（不明）— Webの枠組み ／ ch073, ch080, ch084 ／ 別名: Vue.js
+- **WebMCP**（不明）— サイト機能を関数公開する仕組み ／ ch064, ch075, ch110
+- **bubblewrap**（不明）— Linuxの隔離の道具 ／ ch076, ch087, ch114 ／ 別名: Bubblewrap
+- **cf**（Cloudflare）— Cloudflareの新CLI ／ ch064, ch065, ch072
+- **x402**（不明）— HTTP 402を土台にした支払い取り決め ／ ch046, ch048, ch049
+- **1.1.1.1**（Cloudflare）— CloudflareのDNSサービス ／ ch073, ch076
+- **A2UI**（Google）— 画面を返す手順 ／ ch106, ch107
+- **ADK**（Google）— エージェント開発キット ／ ch043, ch087
+- **AES**（不明）— 広く使われる対称暗号化標準 ／ ch013, ch031
+- **AG-IR**（不明）— SIGILの中間表現 ／ ch037, ch066
+- **AWS CLI**（Amazon）— AWS公式のコマンドツール ／ ch063, ch116
+- **AWS MCP Server**（AWS）— AWS管理の窓口サーバー ／ ch070, ch123
+- **Agents SDK**（Cloudflare）— Cloudflareのエージェント開発キット ／ ch079, ch112
+- **Anthropic Python SDK**（Anthropic）— AnthropicのPython向けSDK ／ ch034, ch035
+- **Argus**（不明）— 汎用のエージェント実行基盤 ／ ch020, ch026
+- **Aurora DSQL MCPサーバー**（AWS）— DSQLに接続するMCPサーバー ／ ch126, ch127
+- **Auto**（GitHub）— 従来のモデル選択 ／ ch069, ch102
+- **AutoGen**（不明）— エージェント構築の枠組み ／ ch041, ch043
+- **Automatic Key Exchange**（Cloudflare）— TLS鍵合意の自動最適化機能 ／ ch049, ch050
+- **Cache Components**（Vercel）— 部品単位でキャッシュする仕組み ／ ch073, ch079
+- **Chat Completions**（OpenAI）— OpenAIのAPI形式 ／ ch017, ch060
+- **CodeQL**（GitHub）— GitHubの解析エンジン ／ ch080, ch084
+- **DNS**（不明）— ドメイン名の住所録 ／ ch062, ch065
+- **DNSSEC**（不明）— DNSの署名検証の仕組み ／ ch073, ch076
+- **DSpark**（不明）— 投機的デコーディングの仕組み ／ ch029, ch048
+- **DeepStream**（NVIDIA）— 映像解析のビジョンAI基盤 ／ ch003, ch004
+- **Dogwood**（AWS）— AWSのポリシー言語 ／ ch029, ch030
+- **EARS**（不明）— 要件の書き方を型にはめる記法 ／ ch041, ch057
+- **Elicitation**（Anthropic）— MCPの機能 ／ ch120, ch121
+- **Express**（不明）— Webサーバーのフレームワーク ／ ch078, ch113
+- **GitHub App**（GitHub）— GitHub操作用のアプリ仕組み ／ ch071, ch091
+- **GraphRAG**（不明）— グラフ構造を使う検索方式 ／ ch029, ch119
+- **HAWK**（不明）— 耐量子の署名方式候補 ／ ch013, ch031
+- **HCA**（DeepSeek）— 圧縮型スパースアテンション ／ ch022, ch099
+- **Harness**（DeepSeek）— DeepSeekのエージェント基盤 ／ ch028, ch034
+- **HelloRetryRequest**（不明）— TLSの再交渉要求応答 ／ ch049, ch050
+- **Interactions API**（Google）— GeminiのAPI ／ ch077, ch105
+- **Jinja2**（不明）— ウェブページ雛形づくりの部品 ／ ch061, ch123
+- **KSK-2024**（不明）— DNSルートの新しい鍵署名鍵 ／ ch073, ch076
+- **Kimi Delta Attention**（Moonshot AI）— Kimi K3の独自の注意機構 ／ ch012, ch024
+- **LEDGER**（Ledger）— エージェント作業の監査基盤 ／ ch032, ch076 ／ 別名: Ledger
+- **LeakCanary**（不明）— メモリリーク検出ライブラリ ／ ch091, ch092
+- **Lean 4**（不明）— 定理証明支援系 ／ ch059, ch121
+- **MCP Apps**（Google）— 会話に画面を出す仕組み ／ ch107, ch123
+- **MCP Gateway**（Uber）— MCPサーバーの一元管理の仕組み ／ ch096, ch097
+- **MCP Tasks**（Anthropic）— MCPの長時間ジョブ機能 ／ ch088, ch089
+- **ML Drift**（Google）— WebGPU利用のライブラリ ／ ch001, ch088
+- **Mathlib**（不明）— Leanの共有定理ライブラリ ／ ch045, ch046
+- **Mermaid**（不明）— 図の記法 ／ ch055, ch081
+- **Microsoft Agent Framework**（Microsoft）— エージェント開発フレームワーク ／ ch010, ch113 ／ 別名: agent-framework
+- **Multi-View 3D Tracking（MV3DT）**（NVIDIA）— 複数カメラの3D追跡機能 ／ ch003, ch004 ／ 別名: Multi-View 3D Tracking
+- **OIDC**（不明）— 認証の国際標準規格 ／ ch040, ch063
+- **OpenTUI**（不明）— ターミナル画面の部品ライブラリ ／ ch090, ch093
+- **P-256**（不明）— 米国標準系の鍵合意アルゴリズム ／ ch049, ch050
+- **P-384**（不明）— 米国標準系の鍵合意アルゴリズム ／ ch049, ch050
+- **P-521**（不明）— 米国標準系の鍵合意アルゴリズム ／ ch049, ch050
+- **PEFT**（Hugging Face）— LoRA対応ライブラリ ／ ch003, ch065
+- **Prettier**（不明）— 定番の整形ツール ／ ch079, ch114
+- **Prove2Me**（不明）— 形式化の協調プラットフォーム ／ ch045, ch046
+- **RLHF**（不明）— 訓練時の安全性手法 ／ ch027, ch028
+- **RLVR**（不明）— 検証可能な報酬による強化学習 ／ ch023, ch045
+- **RWKV6**（不明）— モデルアーキテクチャのカーネル ／ ch020, ch026
+- **React Server Components**（不明）— 部品をサーバーで動かす仕組み ／ ch078, ch079
+- **SHA256**（不明）— ハッシュアルゴリズム ／ ch036, ch061 ／ 別名: SHA-256
+- **SIGIL**（不明）— スキルをプログラムに変換する研究 ／ ch037, ch066
+- **SKILL.md**（不明）— 手順書を渡すスキル形式 ／ ch043, ch066
+- **SMELT**（不明）— ループ型の学習効率の研究 ／ ch050, ch051
+- **Seccomp**（不明）— Linuxの封じ込め仕組み ／ ch056, ch061 ／ 別名: seccomp
+- **Sign in with ChatGPT**（OpenAI）— アカウント連携の仕組み ／ ch066, ch067
+- **Skills over MCP**（Anthropic）— MCPの新機能 ／ ch120, ch121
+- **Strands**（AWS）— エージェント用ハーネス ／ ch065, ch074
+- **SvelteKit**（不明）— Web開発の枠組み ／ ch072, ch077
+- **TLS**（不明）— 通信を暗号化する仕組み ／ ch049, ch050
+- **Tasks**（Anthropic）— MCPの機能 ／ ch120, ch121
+- **Thunderbolt 5**（不明）— 高速接続の規格 ／ ch038, ch080
+- **Triton**（不明）— カーネル記述言語 ／ ch055, ch105
+- **Trusted Publishing**（npm）— 決まったリポジトリからだけ公開を許す仕組み ／ ch078, ch085
+- **Wrangler**（Cloudflare）— 従来のCloudflare CLI ／ ch064, ch065
+- **X25519**（不明）— 定番の鍵合意アルゴリズム ／ ch049, ch050
+- **X25519MLKEM768**（不明）— ポスト量子ハイブリッド鍵合意 ／ ch049, ch050
+- **binutils**（不明）— バイナリを扱う小道具の詰め合わせ ／ ch047, ch121
+- **gRPC**（不明）— 通信方式 ／ ch017, ch072
+- **ggml**（ggml-org）— 推論計算の土台ライブラリ ／ ch102, ch108
+- **git worktree**（不明）— Gitの作業ツリー分離機能 ／ ch034, ch080 ／ 別名: Git worktree
+- **grep**（不明）— テキスト検索ユーティリティ ／ ch047, ch078
+- **pnpm**（不明）— パッケージ導入の仕組み ／ ch061, ch083
+- **xAgent**（不明）— 独立したエージェントハーネス ／ ch029, ch052 ／ 別名: XAgent
+- **ハーネスアダプター**（Hugging Face）— 枠組みに合わせる追加学習の手法 ／ ch115, ch116
+- **.NET／Aspire／Azure向けエージェントスキル**（マイクロソフト）— MS公式のエージェントスキル群 ／ ch001
+- **3Dガウススプラッティング**（不明）— 点群で空間を表現する技術 ／ ch031
+- **@opencode/ai**（不明）— OpenCode機能の呼び出し入口 ／ ch092
+- **@subql/cli**（不明）— SubQLのCLI部品 ／ ch073
+- **@subql/common**（不明）— Web3向け索引ライブラリの共通部品 ／ ch073
+- **@subql/node-core**（不明）— SubQLの部品 ／ ch073
+- **@x402/verifier**（不明）— x402検証用npmパッケージ ／ ch049
+- **A-Mem**（不明）— OSSの記憶ライブラリ ／ ch065
+- **ACME**（不明）— 証明書の自動発行の標準 ／ ch065
+- **ACP**（不明）— クライアントとエージェントをつなぐ規格 ／ ch047
+- **ADLC**（不明）— エージェント駆動の開発型 ／ ch043
+- **AES-256-GCM**（不明）— Grok攻撃で使われた暗号方式 ／ ch035
+- **AG-UI**（不明）— 画面とエージェント接続規格 ／ ch050
+- **AI SDK**（Vercel）— モデル応答のSDK ／ ch080
+- **AIP**（不明）— エージェントスキルをグラフ化する仕様 ／ ch046
+- **AIRL**（不明）— 敵対的逆強化学習の手法 ／ ch034
+- **AIRL-S**（不明）— AIRLとGRPOを組み合わせた枠組み ／ ch034
+- **AIforce**（Salesforce）— 統合を繋ぐハーネス ／ ch044
+- **AIエージェント標準**（OpenAIを含む5社）— 業界共通のエージェント標準 ／ ch024
+- **AKV**（清華大学など）— KVキャッシュ管理の仕組み ／ ch090
+- **AP2**（Google）— Googleの事前承認型決済方式 ／ ch041
+- **APPA**（Archestra）— 権限ポリシー代数の理論 ／ ch070
+- **AVIF**（不明）— 高圧縮な画像形式 ／ ch076
+- **AWS Agent Registry**（AWS）— エージェントやMCPの名簿 ／ ch117
+- **AWS SDK**（Amazon）— AWS公式の開発キット ／ ch063
+- **Adam**（不明）— 学習用最適化アルゴリズム ／ ch050
+- **AddressSanitizer**（不明）— メモリ検査ツール ／ ch077
+- **Agensh**（Microsoft Research）— 司令塔なしの多エージェント基盤 ／ ch088
+- **Agent Client Protocol（ACP）**（不明）— 共通の接続規格 ／ ch116
+- **Agent Development Kit for Kotlin**（Google）— エージェント構築フレームワーク ／ ch057
+- **Agent Development Kit（ADK）Kotlin版**（Google）— エージェント構築の部品集 ／ ch056
+- **Agent Gateway**（Google）— 認証を代行する関所 ／ ch117
+- **Agent Host Protocol（AHP）**（GitHub）— セッション継続のオープン規格 ／ ch113
+- **Agent Identity**（Google）— エージェントの身分証明 ／ ch117
+- **Agent Identity JWT**（Google）— 固定の鍵を持たせない認証 ／ ch099
+- **Agent Kit**（OpenAI）— 医療操作のキット ／ ch112
+- **Agent Lightning**（Microsoft Research Asia）— エージェント強化学習の枠組み ／ ch073
+- **Agent Plugins 1.0.0**（AWS・マイクロソフト・OpenAI・Anysphere・Vercel）— エージェント間プラグインの標準規格 ／ ch023
+- **Agent Registry**（Google）— 承認済みエージェントの名簿 ／ ch117
+- **Agent Router**（不明）— API差を吸収するルーター ／ ch054
+- **Agent Script**（Salesforce）— Salesforceの宣言的言語 ／ ch055
+- **Agent Skills API**（不明）— エージェントスキルを扱うAPI ／ ch034
+- **Agent Swarm**（Moonshot）— 並列エージェント編成の枠組み ／ ch024
+- **Agent Trajectory Schema**（不明）— 行動軌跡の記録形式 ／ ch027
+- **Agent2Agent**（不明）— エージェント間通信規格 ／ ch054
+- **AgentCore Gateway**（AWS）— 道具呼び出しの境目 ／ ch104
+- **AgentOPSD**（清華大学の研究者ら）— エージェントRLの信用割当て手法 ／ ch023
+- **AgentOS**（不明）— Apodexの状態管理の仕組み ／ ch035
+- **AgentRun**（不明）— ワークフロー専用言語 ／ ch060
+- **AgentVerse**（不明）— マルチエージェント検証フレームワーク ／ ch034
+- **Agentic Resource Discovery**（Googleと業界各社）— エージェント向けリソース発見仕様 ／ ch001
+- **AirLLM**（不明）— 大規模モデルを小型GPUで動かすツール ／ ch017
+- **AlphaProof Code**（Google DeepMind）— 証明するAIの枠組み ／ ch105
+- **Angular**（不明）— 画面の仕組み ／ ch080
+- **Ante**（不明）— 公開ベンチマークハーネス ／ ch023
+- **Anthropicプロトコル**（Anthropic）— AnthropicのAPI形式 ／ ch017
+- **Aperture**（Tailscale）— TailscaleのAIゲートウェイ ／ ch053
+- **App Intents**（Apple）— アプリ連携の仕組み ／ ch099
+- **App Router**（Vercel）— Next.jsの新しい画面構成 ／ ch079
+- **Approve for me**（AWS）— Kiroの自動承認機能 ／ ch116
+- **Armor**（OpenRouter）— ツール呼び出しを実行前に判定する分類器 ／ ch081
+- **Ascend-950DT**（Huawei）— HuaweiのAI演算チップ ／ ch045
+- **Assisted-byタグ**（不明）— AIの助けを示す印 ／ ch078
+- **Async Svelte**（不明）— 非同期処理を自然に書ける開発中の機能 ／ ch077
+- **Authorization Revocation for Long-Running AI Agents**（Accentrustほか）— 権限取り消し手順の論文 ／ ch057
+- **Auto Ontology**（NVIDIA）— データの意味を教える層を作る道具 ／ ch097
+- **AutoDesign**（不明）— 仕組みを改良する二重ループ ／ ch035
+- **AutoMagicCalib**（NVIDIA）— カメラ校正の自動化機能 ／ ch004
+- **Automatic Fallbacks**（Anthropic）— 自動振り替え機能 ／ ch009
+- **BDH**（Pathway）— ポスト・トランスフォーマー型 ／ ch023
+- **BaseRT**（不明）— LLM推論の高速化手法 ／ ch007
+- **Benchproofer**（不明）— 検証つき問題の自動生成パイプライン ／ ch057
+- **Beyond Zero**（Google）— BeyondCorpの後継の認可の仕組み ／ ch047
+- **BeyondCorp**（Google）— ゼロトラストの走りになった仕組み ／ ch047
+- **Blazor**（Microsoft）— C#のWeb画面技術 ／ ch080
+- **Boa**（不明）— JS実行の部品 ／ ch110
+- **Boardfly**（Google）— TPU同士の低遅延網 ／ ch104
+- **BootLoops**（不明）— 科学計算用ハーネス ／ ch070
+- **Byte Latent Transformer**（不明）— バイト単位処理のTransformer ／ ch022
+- **C#**（不明）— プログラミング言語 ／ ch053
+- **C++**（不明）— プログラミング言語 ／ ch053
+- **C-DPPO**（KunlunMeta）— 認証付き発散PPOの学習手法 ／ ch048
+- **C2PA**（不明）— 出自証明の業界標準 ／ ch027
+- **CALM**（FINOS）— 構成をコードで書く仕組み ／ ch059
+- **CDP**（Google）— ブラウザ操作の通り道 ／ ch110
+- **CEOエージェント**（不明）— 協調推論全体を指揮する役割 ／ ch034
+- **CGI.pm**（不明）— PerlのCGI処理部品 ／ ch045
+- **CODEOWNERS**（GitHub）— 担当者を決める仕組み ／ ch119
+- **CPython**（不明）— 標準のPython処理系 ／ ch080
+- **CREATE2**（不明）— アドレスを決定論的に決める方式 ／ ch049
+- **CSA**（DeepSeek）— 圧縮型スパースアテンション ／ ch022
+- **CSI**（不明）— 外部ストレージ接続の標準仕様 ／ ch072
+- **CSP**（不明）— サイトの通信先を制限する仕組み ／ ch124
+- **CUDA Tile IR**（不明）— 共通の中間表現 ／ ch055
+- **CVA**（不明）— 認可を暗号で検証する研究枠組み ／ ch061
+- **CacheStorage**（不明）— ページ間データ管理の仕組み ／ ch092
+- **Capsicum**（不明）— FreeBSDの封じ込め仕組み ／ ch056
+- **Chrome DevTools Protocol**（不明）— Kitesurfが対応するプロトコル ／ ch033
+- **Circom**（不明）— 証明回路を書く専用言語 ／ ch061
+- **Clang**（LLVMプロジェクト）— LLVM傘下のCコンパイラ ／ ch047
+- **Claude SDK**（Anthropic）— Claudeを呼ぶ公式ライブラリ ／ ch079
+- **Claude向けGoogle Workspaceコネクタ**（Anthropic）— ClaudeのWorkspace接続部品 ／ ch122
+- **ClayBuddy**（不明）— ハーネス改造を提案する論文 ／ ch037
+- **Coasty**（Coasty）— コンピュータ操作エージェント向けAPI ／ ch001
+- **Code Mode**（Anthropic）— Claude Codeの実験機能 ／ ch116
+- **CogniFold**（不明）— 常時起動する記憶の仕組み ／ ch020
+- **Committer must match pusher**（GitHub）— push者を確かめるGitHubの新ルール ／ ch078
+- **CompactifAI**（マルチバース・コンピューティング）— LLMを最大95%小さくする圧縮技術 ／ ch018
+- **Connect**（Vercel）— 資格情報のSDK ／ ch080
+- **Connected Apps Platform**（Google）— アプリとGeminiをつなぐ仕組み ／ ch092
+- **Connections**（AWS）— AgentCoreの接続設定の自動化機能 ／ ch127
+- **ContextGem**（不明）— 文書データ抽出のPython基盤 ／ ch091
+- **Continuity Kernel**（不明）— 長期エージェントの状態管理 ／ ch028
+- **Continuous Memory**（Entire）— セッションをリポジトリに同期 ／ ch089
+- **Contracts**（不明）— 仕様を挟むテスト生成方式 ／ ch035
+- **Control Room**（OpenAI）— OpenAIの監視機能 ／ ch112
+- **Conversation Management API**（Google）— 会話を管理するAPI ／ ch123
+- **CopilotKit**（不明）— 開発に加わった道具 ／ ch107
+- **Credo**（ブラウン大学）— ハーネスを設計図に戻す研究 ／ ch041
+- **CuPy**（不明）— GPU用ライブラリ ／ ch118
+- **CubicQuant**（不明）— 量子化フォーマット ／ ch024
+- **Custom Connector**（Meta）— 外部サービスを自分で定義する接続 ／ ch092
+- **DFlash**（不明）— 並列ドラフトの投機的デコーディング手法 ／ ch048
+- **DID**（不明）— 分散型識別子 ／ ch048
+- **DPACT**（不明）— セキュリティ整理フレームワーク ／ ch057
+- **DPPO**（不明）— 従来の学習手法 ／ ch048
+- **DSLX**（不明）— Rust着想の設計言語 ／ ch054
+- **DeepSeek Harness minimal mode**（DeepSeek）— DeepSeek自社の評価ハーネス ／ ch023
+- **Diverse Double-Compiling**（不明）— 二重コンパイルによる検証手法 ／ ch047
+- **Docker Sandbox Kit Spec**（Dockerほか）— エージェント権限の公開仕様 ／ ch060
+- **Dockerfile**（不明）— コンテナの作り方を書くファイル ／ ch080
+- **EAGLE-3**（不明）— 専用ドラフト網の投機的デコーディング手法 ／ ch048
+- **EBTE**（Accentrustほか）— 説明を事実と照合する実行制御 ／ ch057
+- **EIP-712**（不明）— 署名の書式 ／ ch048
+- **ELF**（不明）— Linuxの実行ファイル形式 ／ ch047
+- **ESLint**（不明）— 定番のリンター ／ ch064
+- **EVM**（不明）— スマートコントラクト実行環境 ／ ch049
+- **Enterprise-Managed Authorization**（AWS）— エージェント認可を認証基盤で一元管理 ／ ch123
+- **Entra ID**（Microsoft）— Microsoftの認証基盤 ／ ch113
+- **Ethereum**（不明）— 暗号資産・スマートコントラクトの基盤 ／ ch081
+- **Evaluation as Exit Codes**（不明）— 行動の成否判定の仕組み ／ ch027
+- **EventTarget**（W3C）— Web標準のイベント受け取り仕組み ／ ch083
+- **Evidence Chain**（不明）— 検証可能な証拠の連鎖 ／ ch027
+- **FARMA**（不明）— エージェントへの攻撃手法 ／ ch024
+- **FHIR**（不明）— 医療データの規格 ／ ch034
+- **FIDES**（Microsoft）— AI審査型の防御手法 ／ ch070
+- **FIPS**（不明）— 米国の暗号標準 ／ ch049
+- **FP8量子化**（不明）— 8ビット化による圧縮手法 ／ ch022
+- **FREGモデル**（不明）— Valhallaの知識整理モデル ／ ch031
+- **FROID**（不明）— 宣言的表現を復元するDB研究 ／ ch041
+- **Fast Mode**（OpenAI）— 従来の高速モード ／ ch028
+- **FastHTML**（不明）— Pythonのフレームワーク ／ ch080
+- **FastMCP**（不明）— MCPサーバー構築の枠組み ／ ch113
+- **FedCM**（不明）— サイト横断ログインの機能 ／ ch092
+- **Files API**（不明）— ファイル管理用のAPI ／ ch034
+- **Flue**（フレッド・ショット）— エージェント開発フレームワーク ／ ch029
+- **Forge**（Cloudflare）— SDKや文書の生成基盤 ／ ch065
+- **Foundation Models**（Apple）— iOS 27の端末内LLMの仕組み ／ ch126
+- **Foundry**（Palantir）— Palantirのデータ基盤 ／ ch051
+- **Fractal-64**（不明）— llama-modchip独自の重み形式 ／ ch102
+- **GEPA**（不明）— プロンプト自動最適化 ／ ch056
+- **GEP（Gene Evolution Protocol）**（不明）— 経験メモを進化させる仕組み ／ ch055
+- **GRASP**（不明）— スキルライブラリの回帰審査の仕組み ／ ch034
+- **GateKeep402**（不明）— x402向けの支払い関門 ／ ch046
+- **Gemini Decisions API**（Google）— 判定専用のAPI ／ ch105
+- **Gemma 4 MTP**（Google）— Gemma 4専用の投機的デコーディング手法 ／ ch048
+- **Gherkin**（不明）— 振る舞いを例文で書く記法 ／ ch041
+- **Git LFS**（不明）— 大きなファイル向けGit拡張 ／ ch063
+- **GnuTLS**（不明）— 暗号ライブラリ ／ ch014
+- **Google Workspace MCPサーバー**（Google）— Workspace向け公式MCPサーバー ／ ch122
+- **GraceKV**（不明）— KVキャッシュ圧縮手法 ／ ch024
+- **Groth16**（不明）— zk-SNARKの代表的構成 ／ ch061
+- **Guardian Core**（不明）— 実行境界の実験的仕組み ／ ch046
+- **Guix**（GNU）— GNUのパッケージ管理システム ／ ch047
+- **H Models API**（H）— Holo4を使うためのAPI ／ ch066
+- **HBM3E**（不明）— HBMの世代の一つ ／ ch045
+- **HCL**（不明）— Terraformの設定ファイル形式 ／ ch080
+- **HDF5**（不明）— 科学データ保存の定番ツール ／ ch061
+- **HEART**（不明）— ツール呼出を作り直す枠組み ／ ch044
+- **HEIR**（Google）— 完全準同型暗号向けコンパイラ ／ ch031
+- **HELIX**（不明）— モデルとハーネスの共進化 ／ ch030
+- **HTML5**（不明）— ウェブの標準規格 ／ ch023
+- **HTTP**（不明）— Web通信の基本規格 ／ ch049
+- **Hard Stop**（不明）— エージェントをカーネル層で止める設計提案 ／ ch061
+- **Harness2**（Google Research）— ハーネスを自己改良する枠組み ／ ch081
+- **HashiCorp Vault**（HashiCorp）— 秘匿値管理 ／ ch055
+- **Headless 360**（Salesforce）— 画面なしで届く仕組み ／ ch044
+- **Hono**（不明）— Webサーバーのフレームワーク ／ ch078
+- **Hugging Face Transformers**（Hugging Face）— モデル実行ライブラリ ／ ch037
+- **HydraFusion**（GitHub）— モデル組み合わせの仕組み ／ ch069
+- **Hydrogen**（Shopify）— Shopifyの店作り開発ツール ／ ch079
+- **HyperNexus**（不明）— MCP設定の一元管理ゲートウェイ ／ ch029
+- **IPFS**（不明）— 分散型の配置先 ／ ch048
+- **IndexPool**（Z.ai）— 長文脈を圧縮して持つ仕組み ／ ch036
+- **InferScale**（不明）— パーソナライズAIを高速化する仕組み ／ ch014
+- **Inference Router**（You.com）— オープンウェイトをまとめて呼ぶサービス ／ ch087
+- **Inspectra**（不明）— 侵入テスト研究の実装基盤 ／ ch035
+- **Integration Friction Index**（不明）— 導入と継続コストを分ける4軸指標 ／ ch035
+- **Isaac ROS**（NVIDIA）— ロボット向けフレームワーク ／ ch003
+- **JAR**（不明）— ライブラリの配布形式 ／ ch080
+- **JAZ**（不明）— 最小主義のエージェントフレームワーク ／ ch127
+- **JPEG XL**（不明）— 新しい画像形式 ／ ch076
+- **JSON-Schema**（不明）— 契約を固定する書式 ／ ch048
+- **JSONスキーマ 2020-12版**（不明）— データ構造定義の仕様 ／ ch040
+- **JSP**（不明）— JavaのWeb画面技術 ／ ch080
+- **JSR**（Deno Land）— JavaScriptのパッケージ置き場 ／ ch076
+- **Jac**（不明）— プログラミング言語 ／ ch066
+- **JetBrains Context**（JetBrains）— コードのコンテキスト取得の仕組み ／ ch015
+- **KSK-2017**（不明）— 現在のDNSルート鍵署名鍵 ／ ch073
+- **KSP**（不明）— コンパイル時のコード処理 ／ ch057
+- **KVキャッシュ**（不明）— 会話の計算結果の置き場 ／ ch090
+- **Kafel**（不明）— 方針をBPFへ変換する道具 ／ ch056
+- **Kata Containers**（不明）— 軽量VMで包むコンテナ ／ ch088
+- **Keyless Attention**（不明）— キーを無くした新しい注意機構 ／ ch014
+- **Kiro メモリ**（AWS）— Kiroの記憶機能 ／ ch116
+- **Kiro ワークフロー**（AWS）— Kiroの分業の仕組み ／ ch116
+- **Kits v3**（Docker）— 設定をOCI化する道具 ／ ch063
+- **Kotlin**（不明）— プログラミング言語 ／ ch055
+- **Kotlin Multiplatform**（JetBrains）— 複数環境向けに作る仕組み ／ ch074
+- **Kotlin Symbol Processing（KSP）**（不明）— コンパイル時コード生成 ／ ch056
+- **Kotlin Toolchain**（JetBrains）— Kotlinの道具一式 ／ ch074
+- **LIBMoE**（不明）— MoEベンチマーク用ライブラリ ／ ch012
+- **LLM Ghostbusters**（不明）— 幻覚パッケージを忘れさせる研究 ／ ch060
+- **LLM-Kit**（Grab）— Grabの社内エージェント基盤 ／ ch055
+- **LLMON**（IBM）— 注入を無視させる印付け記法 ／ ch106
+- **LSP**（不明）— エディタと言語をつなぐ規格 ／ ch079
+- **LZ4**（不明）— 展開の速い圧縮方式 ／ ch073
+- **LaTeX**（不明）— 数式組版の言語 ／ ch093
+- **Lance**（不明）— ローカル保存のデータ形式 ／ ch045
+- **LangMem**（不明）— OSSの記憶ライブラリ ／ ch065
+- **Lara**（不明）— 研究主張を機械検査する言語 ／ ch059
+- **Lark**（不明）— 文法定義の仕組み ／ ch041
+- **Letta**（不明）— 記憶を持つエージェントの枠組み ／ ch088
+- **Libghostty**（不明）— 埋め込み用端末ライブラリ ／ ch101
+- **LiteRT Tensor API**（Google）— 端末向けMLランタイムのAPI ／ ch098
+- **LoRA**（不明）— 小さな追加学習部品 ／ ch115
+- **Loop Transformer**（Z.ai）— モデル構造 ／ ch118
+- **MAGE**（不明）— モデルベースのエージェント型開発枠組み ／ ch037
+- **MCP Events**（OpenAI）— MCPの拡張仕様 ／ ch069
+- **MCP Fabric**（TOTVS）— 仮想MCPサーバを束ねるパターン ／ ch039
+- **MHS**（Anthropic）— 実験装置向けハードウェア規格 ／ ch048
+- **MLA**（不明）— 全トークンを見る注意の仕組み ／ ch099
+- **MLKEM768**（不明）— 格子構造に基づく耐量子アルゴリズム ／ ch049
+- **Manus 2.0**（Manus）— Manusの新しい基盤 ／ ch067
+- **Markdown**（不明）— 軽量な文書記法 ／ ch093
+- **Mastra**（Mastra）— TypeScriptのエージェント基盤 ／ ch114
+- **MathLive**（不明）— グラフ描画の数式ライブラリ ／ ch094
+- **MegaMoE**（不明）— DeepSeek向けカーネル ／ ch112
+- **Mem0**（不明）— OSSの記憶ライブラリ ／ ch065
+- **Memoryfield**（Cal Paterson）— 記憶をzipにするファイル形式提案 ／ ch041
+- **Merlin-Arthur**（Aleph Alpha）— 仕上げの学習手法 ／ ch070
+- **Messages**（Anthropic）— AnthropicのAPI ／ ch034
+- **Meta-Harness**（不明）— ハーネス探索の仕組み ／ ch041
+- **Meta-SecAlign**（不明）— 従来最強のインジェクション防御 ／ ch035
+- **MiCP**（不明）— 複数ターン対応の予測枠組み ／ ch030
+- **Microsoft Graph**（Microsoft）— Microsoft 365データへの共通API ／ ch063
+- **Mid-Conversation Tool Changes**（Anthropic）— 会話途中のツール切替機能 ／ ch009
+- **Model Context Protocol**（不明）— AIに外部ツールをつなぐ規格 ／ ch032
+- **Model Hardware Standard（MHS）**（Anthropic）— 物理デバイス接続の共通仕様 ／ ch039
+- **Mononoke**（Meta）— Metaのソース管理サーバー ／ ch079
+- **Muse API**（Meta）— 開発者向けの組み込みAPI ／ ch064
+- **Muse Gadgets**（Meta）— AI機器自作の計画 ／ ch070
+- **Möbius Bridge**（Anthropic）— Mythosが開発したフィンガープリント方式 ／ ch013
+- **N-gram埋め込み層**（アリババ）— 単語の並びを表引きする埋め込み層 ／ ch036
+- **NCCL**（NVIDIA）— NVIDIAの複数GPU間通信ライブラリ ／ ch039
+- **NVFP4**（不明）— 4ビットの数値形式 ／ ch116
+- **NVIDIA-Verified Agent Skills**（NVIDIA）— エージェントスキルの保証・統制の仕組み ／ ch003
+- **NVLink6**（NVIDIA）— GPU相互接続技術 ／ ch005
+- **Nagini**（不明）— Python向け検証ツール ／ ch057
+- **Native MTP**（不明）— モデル内蔵の投機的デコーディング手法 ／ ch048
+- **NeMo AutoModel**（NVIDIA）— NVIDIAの学習ツール ／ ch003
+- **Netty**（不明）— Javaのネットワーク基盤 ／ ch113
+- **Nexus**（Pinecone）— 業務文脈を構造化する知識エンジン ／ ch003
+- **North 2**（Cohere）— エージェント管制室の企業向け基盤 ／ ch072
+- **Nuxt**（不明）— Vue.jsベースのWeb枠組み ／ ch073
+- **OAuth 2.1**（不明）— ログインと権限委譲の国際標準 ／ ch040
+- **OBCache**（不明）— KVキャッシュ枝刈り手法 ／ ch026
+- **OCI**（不明）— コンテナ形式の共通規格 ／ ch063
+- **OPA Gatekeeper**（不明）— ポリシーを強制する門番 ／ ch043
+- **OTLP**（不明）— OTelのデータを送る通信方式 ／ ch079
+- **OWL**（不明）— 概念間の関係を表し推論する言語 ／ ch039
+- **Omniverse**（NVIDIA）— 描画とセンサのライブラリ ／ ch109
+- **Open Agent Profile**（不明）— ポータブルなエージェント定義仕様 ／ ch034
+- **Open Agent Safety Platform**（NVIDIA）— エージェント監視の仕組み ／ ch066
+- **OpenAPI**（不明）— API仕様の記述形式 ／ ch124
+- **OpenAPPA**（Archestra）— セキュリティエンジン ／ ch070
+- **OpenEnv**（不明）— 共通の評価インターフェース ／ ch070
+- **OpenUI Lang**（Thesys）— UIを組み立てるための言語 ／ ch080
+- **Oxc React Compiler**（不明）— Reactの変換コンパイラ ／ ch064
+- **Oxfmt**（不明）— コード整形のツール ／ ch064
+- **PCIe**（不明）— エキスパート転送の帯域経路 ／ ch033
+- **PEP 827**（不明）— 提案中のPython改良案 ／ ch080
+- **PKCS#11**（不明）— ハードウェア接続の標準方式 ／ ch061
+- **PRISM**（Tiger Data）— 新しいベクトル索引方式 ／ ch102
+- **PXE**（不明）— ネットワークブートの仕組み ／ ch127
+- **PagedAttention**（不明）— KVキャッシュのページ管理手法 ／ ch022
+- **Pages Router**（Vercel）— Next.jsの従来の画面構成 ／ ch079
+- **Perception Encoder**（不明）— 視覚エンコーダの土台 ／ ch099
+- **Personal Agent Protocol（Poppy）**（Sierra）— 個人向けエージェント接続の標準 ／ ch111
+- **Piper**（Google）— Googleのソース管理 ／ ch077
+- **PlantUML**（不明）— 図の記法 ／ ch055
+- **Playwright MCP**（不明）— PlaywrightをMCPで貸し出すサーバー ／ ch075
+- **Plugins**（不明）— MCP等をまとめた統合パッケージ ／ ch033
+- **Pomerado**（Pomerado）— サイトをMCPに変える製品 ／ ch105
+- **Poseidon**（不明）— ゼロ知識証明向けハッシュ関数 ／ ch061
+- **PreToolUseフック**（Anthropic）— ツール実行前のフック ／ ch116
+- **Prefix Sliding**（不明）— KVキャッシュ削減の推論手法 ／ ch037
+- **Provider Adapter**（不明）— ARC-AGI 3用のハーネス ／ ch045
+- **PugSQL**（Dan McKinley）— OSS ／ ch056
+- **PyTorch 2.15**（PyTorch Foundation）— 機械学習フレームワーク ／ ch095
+- **Quack**（DuckDB開発チーム）— DuckDB独自の通信プロトコル ／ ch084
+- **Quint**（不明）— 形式仕様言語 ／ ch117
+- **RCCL**（AMD）— 複数GPU間の通信ライブラリ ／ ch039
+- **RCP**（不明）— リゾルバ連携による構造的防御の仕組み ／ ch047
+- **RDF**（不明）— 概念に一意の識別子を与える仕組み ／ ch039
+- **RDMA over USB4**（Microsoft）— 複数PCを束ねる技術 ／ ch118
+- **REPACK**（不明）— 領域回収の新コマンド ／ ch115
+- **RIS-Kernel**（不明）— 長文脈処理の新しい仕組み ／ ch011
+- **RRC**（不明）— ランキングベースの報酬構築 ／ ch022
+- **RRSI**（Google Cloud AI Research）— 自己改善の歯止め手法 ／ ch070
+- **RSA**（不明）— 暗号方式の一つ ／ ch062
+- **Rails**（不明）— Webアプリの枠組み ／ ch075
+- **React 19**（不明）— UI構築のライブラリ ／ ch044
+- **React Flow**（不明）— グラフ編集画面の仕組み ／ ch037
+- **React Router**（不明）— ルーティングの仕組み ／ ch079
+- **Remix**（不明）— ウェブフレームワーク ／ ch053
+- **Remote Functions**（不明）— サーバー関数を呼ぶ開発中の機能 ／ ch077
+- **SBCL**（不明）— Common Lispの処理系 ／ ch077
+- **SDL**（不明）— ゲーム向けマルチメディアライブラリ ／ ch039
+- **SIGSTOP**（不明）— プロセス停止のOSシグナル ／ ch061
+- **SKILLER**（不明）— 小型モデル向けスキル生成 ／ ch030
+- **SLIME**（不明）— 開発環境 ／ ch077
+- **SOUNDGATE**（不明）— 副作用を通す外部ゲート ／ ch025
+- **SPIFFE**（不明）— 身分証明の標準 ／ ch117
+- **SPILLWAY**（不明）— エージェント向け宛先検査の対策 ／ ch111
+- **SQL**（不明）— ベクトルDBから回帰した検索手段 ／ ch033
+- **SQL/PGQ**（不明）— グラフ照合クエリ機能 ／ ch111
+- **SVG**（不明）— 画像の形式 ／ ch079
+- **SafeEvolve**（不明）— 安全を自動で育てる枠組み ／ ch044
+- **Safetensors**（不明）— モデルファイル形式 ／ ch123
+- **Sandbox Kit Specification**（Docker）— 権限をまとめる仕様 ／ ch069
+- **Sapien**（不明）— 状態を持つポリシーエンジン ／ ch068
+- **Sapling**（Meta）— Metaのソース管理 ／ ch077
+- **Scene Graph as Context**（不明）— 世界の状態の記憶の仕組み ／ ch027
+- **SecOPD**（不明）— トークン単位で学ぶ防御手法 ／ ch035
+- **Seekable OCI**（不明）— コンテナの遅延読み込み ／ ch118
+- **Self-Routing**（不明）— MoEのルーター排除手法 ／ ch026
+- **Sepolia**（不明）— Ethereumの練習用ネットワーク ／ ch081
+- **Server Actions**（Vercel）— サーバー関数を直接呼ぶ機能 ／ ch079
+- **SessionStartフック**（Anthropic）— セッション開始時のフック ／ ch116
+- **Shell/Bash**（不明）— シェルのスクリプト ／ ch080
+- **Shield**（OpenAI／Cisco）— Shirudoの盾プログラム ／ ch119
+- **Shirudo**（OpenAI／Cisco）— Linux向け防御基盤 ／ ch119
+- **SkillNet**（不明）— スキルを作り評価しつなぐ基盤 ／ ch032
+- **SnapKV**（不明）— KVキャッシュ手法 ／ ch026
+- **Solana**（不明）— ブロックチェーン基盤 ／ ch046
+- **Solid**（不明）— 画面の仕組み ／ ch078
+- **Spring AI**（不明）— AI連携の実装基盤 ／ ch039
+- **Spring Boot**（不明）— Javaのアプリケーションフレームワーク ／ ch010
+- **Stable LatentMoE**（Moonshot）— K3のMoE機構 ／ ch024
+- **Stop hook**（Anthropic）— Claude Codeの停止時スクリプト ／ ch115
+- **Strands Agents**（AWS）— AWSのエージェント構築部品 ／ ch086
+- **Strands Harness**（不明）— OSSのエージェント基盤 ／ ch059
+- **SuperLocalMemory 4.0**（不明）— 統治されたメモリOS ／ ch026
+- **Svelte Language Tools**（不明）— 補完や型チェックを支える道具群 ／ ch077
+- **SynthID-Text**（不明）— テキスト電子透かしの方式 ／ ch052
+- **SysML v2**（不明）— 記法 ／ ch055
+- **TENET**（不明）— TDDのエージェント枠組み ／ ch030
+- **TLA+**（不明）— 形式仕様言語 ／ ch117
+- **TLC**（不明）— TLA+のモデル検査器 ／ ch117
+- **TLX**（Meta）— Tritonの低水準拡張 ／ ch105
+- **TOON**（不明）— 新しいデータ表現の標準 ／ ch039
+- **TPM**（不明）— セキュリティ部品 ／ ch119
+- **TPU Sync**（Google）— キャッシュ転送の仕組み ／ ch104
+- **Tailscale MCP**（Tailscale）— ネットワーク操作用MCP ／ ch053
+- **Tailscale SSH MCP**（Tailscale）— SSH接続用MCP ／ ch053
+- **Tailwind**（不明）— CSSフレームワーク ／ ch122
+- **TanStack Query**（不明）— データ取得のライブラリ ／ ch078
+- **TanStack Router**（不明）— ルーティングのライブラリ ／ ch078
+- **TanStack Start**（不明）— ReactとSolid向けフルスタック基盤 ／ ch078
+- **Tetragon**（Isovalent）— Shirudoの土台 ／ ch119
+- **Text Completions API**（Anthropic）— 旧式のAPI ／ ch034
+- **The Sparsity Whisperer**（不明）— 枝刈り手法の論文 ／ ch024
+- **Thea**（不明）— ロボット用ハーネス ／ ch027
+- **TileLang**（DeepSeek）— 計算の中核を書く言語 ／ ch069
+- **TinyAgent**（不明）— 教育用の最小ハーネス ／ ch127
+- **Tool Retrieval**（Google）— ツール定義の遅延読み込み機能 ／ ch115
+- **ToolFace**（不明）— HEART用の巨大ツール置き場 ／ ch044
+- **ToolInvocationExplanation**（不明）— EBTEの型付き説明オブジェクト ／ ch057
+- **Tor**（不明）— 匿名通信の仕組み ／ ch123
+- **Transformers**（Hugging Face）— モデル実行の定番OSS ／ ch114
+- **Trees／Diffs**（Pierre Computer Company）— ファイル探索と差分表示の部品 ／ ch098
+- **Triton-TileIR**（不明）— タイル演算の入口 ／ ch055
+- **Turbopack**（不明）— Next.jsのビルドツール ／ ch073
+- **UCP**（Shopify）— 共通の商品カタログ形式 ／ ch041
+- **UI SDK**（Vercel）— エージェント向けUIライブラリ ／ ch114
+- **URP（Universal Render Pipeline）**（Unity）— Unityの描画の仕組み ／ ch056
+- **USD**（不明）— 3D場面の共通形式 ／ ch109
+- **Ultrafast Mode**（OpenAI）— 出力を速くする有料設定 ／ ch067
+- **Universal Commerce Protocol（UCP）**（Shopify）— 商取引の拡張標準 ／ ch111
+- **UserPromptSubmitフック**（Anthropic）— プロンプト送信時のフック ／ ch116
+- **V8**（Google）— ChromeのJavaScriptエンジン ／ ch092
+- **VACE**（不明）— モデルとハーネスの共進化研究 ／ ch066
+- **VACUUM FULL**（不明）— 従来の領域回収コマンド ／ ch115
+- **VC**（不明）— 検証可能な資格情報 ／ ch048
+- **Vault**（不明）— 秘密情報を一元管理する金庫ソフト ／ ch073
+- **Velvet**（不明）— 検証用の言語 ／ ch057
+- **Verilog**（不明）— ハードウェア記述言語 ／ ch054
+- **View Transitions**（不明）— 画面切替の演出機能 ／ ch073
+- **Vite+ 1.0**（不明）— ツール群の統合パッケージ ／ ch064
+- **Vitest 5**（不明）— テストのツール ／ ch064
+- **Walgit**（不明）— Rust製Gitサーバー ／ ch063
+- **Web3.py**（不明）— ブロックチェーン用Pythonライブラリ ／ ch049
+- **WebGPU**（不明）— ブラウザのGPU利用API ／ ch001
+- **WebNN API**（不明）— NPU利用のブラウザAPI ／ ch001
+- **WebRTC**（不明）— ブラウザのリアルタイム通信技術 ／ ch124
+- **WhatsApp Business MCPサーバー**（Meta）— 設定用MCPサーバー ／ ch055
+- **WikiSkill**（Google）— 失敗の記憶を貯める枠組み ／ ch039
+- **Workflow**（Vercel）— 再試行と状態保存のSDK ／ ch080
+- **X-GitHub-Stateless-S2S-Token**（GitHub）— 新形式トークンの検証用ヘッダー ／ ch071
+- **XGrammar-2**（不明）— エージェント向け構造化生成エンジン ／ ch020
+- **XLS**（Google）— チップ設計のツール群 ／ ch054
+- **XNNPACK**（不明）— CPU推論の高速化ライブラリ ／ ch001
+- **YaRN**（不明）— コンテキスト長を伸ばす位置調整手法 ／ ch036
+- **ZDR（ゼロデータ保持）**（不明）— 保存しない約束の設定 ／ ch117
+- **ZenBrain**（不明）— 7層のメモリアーキテクチャ ／ ch025
+- **Zod**（不明）— 型チェックのライブラリ ／ ch060
+- **Zstandard**（不明）— 圧縮率の高い圧縮方式 ／ ch073
+- **agent-sdk github replay**（Cursor）— 過去PRを再現するコマンド ／ ch090
+- **agent-vault**（不明）— 秘密情報を預かる通信プロキシ ／ ch126
+- **aleph-alpha-inference**（Aleph Alpha）— Kolibri用パッケージ ／ ch070
+- **arrayref**（不明）— Rustの配列参照用ライブラリ ／ ch032
+- **automation（Agents API）**（OpenAI）— エージェントの予約実行機能 ／ ch089
+- **blame**（不明）— 変更者を調べる操作 ／ ch079
+- **brew**（不明）— インストール用コマンド ／ ch064
+- **browserTool**（Cloudflare）— ブラウザ状態を持ち越す機能 ／ ch079
+- **bun check**（Bun）— Bunの型検査コマンド ／ ch078
+- **bun fmt**（Bun）— Bun組み込みの整形ツール ／ ch079
+- **celld**（Deno Land）— Durable Objects互換の実装 ／ ch076
+- **computer_toolset_20260801**（Anthropic）— Computer Useの新ツールセット ／ ch035
+- **core.fsmonitor**（不明）— Gitの外部監視コマンド設定 ／ ch044
+- **createIsomorphicFn**（不明）— 両側で動く処理を明示するAPI ／ ch078
+- **createServerFn**（不明）— サーバー専用処理を明示するAPI ／ ch078
+- **cuTile Python**（NVIDIA）— Python側のタイル演算入口 ／ ch055
+- **cuTile Rust（cutile-rs）**（NVIDIA）— Rustでカーネルを書く仕組み ／ ch055
+- **cuda-bindings**（NVIDIA）— Pythonの束縛 ／ ch109
+- **datasette-llm**（不明）— DatasetteにLLMをつなぐ拡張 ／ ch095
+- **derived data**（Meta）— 計算結果を先に作る考え方 ／ ch079
+- **durable-harness**（Vercel）— エージェント作業を復活させる仕組み ／ ch085
+- **eBPF**（不明）— カーネル内で動かす技術 ／ ch119
+- **easel**（Anthropic）— グラフを描く組み込みmod ／ ch116
+- **ecrecover**（不明）— 署名から署名者を特定する仕組み ／ ch049
+- **entire-brain**（Entire）— エージェントの記憶プラグイン ／ ch089
+- **entire-graph**（Entire）— コードの地図プラグイン ／ ch089
+- **esbuild**（不明）— 高速なビルドツール ／ ch097
+- **evals**（Cursor）— Agent SDKのテスト仕組み ／ ch090
+- **event-stream**（不明）— npmパッケージ ／ ch073
+- **glibc**（不明）— Linuxの基本ライブラリ ／ ch079
+- **governed-mcp**（不明）— MCPプロキシの公開実装 ／ ch042
+- **gzip**（不明）— 圧縮用ユーティリティ ／ ch047
+- **httpx**（不明）— HTTP通信ライブラリ ／ ch034
+- **httpx2**（不明）— httpxの互換フォーク ／ ch034
+- **kUML**（不明）— Kotlin埋め込みのUML記法 ／ ch055
+- **karavi-authorization**（Dell）— 旧来のCSM認可モジュール ／ ch072
+- **library.extend**（Thesys）— ライブラリを拡張する仕組み ／ ch080
+- **llm-anthropic**（不明）— llmの追加機能 ／ ch074
+- **llms.txt**（不明）— サイトの機械向け案内ファイル ／ ch038
+- **mHC**（Z.ai）— 層間の接続を整える方式 ／ ch036
+- **moesq**（不明）— 1兆級MoEの圧縮・実行の研究 ／ ch071
+- **npmの防火壁**（不明）— npm向け防壁機能 ／ ch101
+- **numpy**（不明）— 類似度検索に使うライブラリ ／ ch033
+- **openai**（不明）— Python向けAIライブラリ ／ ch057
+- **patchelf**（不明）— ELFの実行時パスを書き換えるツール ／ ch047
+- **pg_vectorsearch**（Tiger Data）— PostgreSQLのベクトル検索拡張 ／ ch102
+- **playwright-cli**（不明）— Playwrightのコマンドライン道具 ／ ch075
+- **postmark-mcp**（不明）— MCPサーバーの一つ ／ ch036
+- **pprof**（不明）— 性能計測の形式・道具 ／ ch101
+- **proc-macro**（不明）— Rustのコンパイル時コード生成 ／ ch032
+- **react-server-dom**（不明）— RSCを直接使うパッケージ群 ／ ch079
+- **robots.txt**（不明）— 検索エンジン向け案内ファイル ／ ch038
+- **robots.txtのAI学習拒否共通トークン**（不明）— 学習拒否を伝える共通の行 ／ ch095
+- **rustc_codegen_utc**（Microsoft）— 独自コンパイラ後段 ／ ch053
+- **sandbox-runtime（srt）**（Anthropic）— OS機能で作る砂場 ／ ch087
+- **seccomp-bpf**（不明）— システムコール選別の仕組み ／ ch114
+- **sed**（不明）— テキスト処理ユーティリティ ／ ch047
+- **sharp**（不明）— 画像処理ライブラリ ／ ch079
+- **smart-proxy**（不明）— 自作のモデル振り分け装置 ／ ch052
+- **snarkjs**（不明）— JavaScriptの証明作成ツール ／ ch061
+- **spillway-guard**（不明）— SPILLWAYの実装パッケージ ／ ch111
+- **tar**（不明）— アーカイブ用ユーティリティ ／ ch047
+- **textGrain**（OpenAI）— 目に見えない文章の透かし ／ ch073
+- **tool_search**（Anthropic）— Claudeの検索機能 ／ ch029
+- **tooljet-mcp**（不明）— ToolJet用MCPサーバ ／ ch044
+- **tsc**（Microsoft）— 本家TypeScriptの型検査 ／ ch078
+- **tsgolint**（不明）— 型情報を使うリンター ／ ch064
+- **typescript-go**（Microsoft）— Go言語版のTypeScript ／ ch078
+- **ua-parser-js**（不明）— npmパッケージ ／ ch073
+- **universal monitoring**（OpenAI）— エージェント活動の監視機能 ／ ch021
+- **use cache**（Vercel）— 結果を使い回す指定 ／ ch079
+- **zk-SNARK**（不明）— 小さく高速なゼロ知識証明 ／ ch061
+- **アップユーザーコネクタ**（Lovable）— 利用者の身元と権限を保つ接続仕組み ／ ch036
+- **ウェブボット認証**（不明）— 署名付き要求の仕組み ／ ch107
+- **エージェント開発キット**（Google）— エージェント組み立ての部品一式 ／ ch078
+- **コネクタゲートウェイ**（Lovable）— 認証情報を処理するゲートウェイ ／ ch036
+- **ステアリング**（AWS）— Kiroのルールファイル ／ ch116
+- **セッション指示エントリー**（OpenCode）— キャッシュを壊さない指示の追記 ／ ch090
+- **トライマスキング**（不明）— AUの中核の仕組み ／ ch060
+- **ハイブリッドアテンション**（Z.ai）— 疎と線形を組み合わせる注意機構 ／ ch036
+- **ハーネス**（DeepSeek）— DeepSeekのエージェント向けツール ／ ch018
+- **公式Ruby向けMCP SDK**（不明）— MCPをRubyで使う公式ライブラリ ／ ch102
+- **制約付きデコーディング**（不明）— 形式に合う文字だけ生成させる仕組み ／ ch089
+
+## エディタ・IDE（24件）
+
+- **Cursor**（Anysphere）— AIコードエディタ ／ ch001, ch008, ch010, ch020, ch023, ch035, ch037, ch039, ch040, ch041, ch042, ch044, ch047, ch052, ch055, ch061, ch064, ch066, ch074, ch076, ch077, ch078, ch079, ch084, ch087, ch090, ch093, ch095, ch099, ch104, ch105, ch107, ch112, ch114, ch119, ch126, ch127
+- **VS Code**（Microsoft）— コードエディタ ／ ch001, ch033, ch038, ch052, ch069, ch074, ch078, ch079, ch080, ch082, ch084, ch087, ch089, ch092, ch113, ch116, ch121, ch127 ／ 別名: VSCode
+- **IntelliJ IDEA**（JetBrains）— JetBrainsのIDE ／ ch001, ch059, ch064, ch074, ch079, ch080, ch106 ／ 別名: IntelliJ
+- **Android Studio**（Google）— Android開発の統合開発環境 ／ ch005, ch091, ch092, ch113
+- **PyCharm**（JetBrains）— JetBrainsのPython向けIDE ／ ch001, ch126, ch127
+- **Bring Your Own Agent**（Google）— 外部エージェントを持ち込む機能 ／ ch091, ch092
+- **Xcode**（Apple）— IDE ／ ch052, ch105
+- **Agentsウィンドウ**（Microsoft）— エージェントとのやり取りをまとめる窓 ／ ch080
+- **CLion**（JetBrains）— JetBrainsのIDE ／ ch106
+- **Claude Code for VS Code**（Anthropic）— Claude Codeのエディタ拡張 ／ ch093
+- **Code Notes**（JetBrains）— 行のメモ機能 ／ ch106
+- **Codebaseタブ**（Cursor）— Cursor内の新タブ ／ ch035
+- **Eclipse**（不明）— IDE ／ ch052
+- **Emacs**（不明）— 書き換えられるエディタ ／ ch124
+- **GoLand 2026.3**（JetBrains）— JetBrainsのGo向けIDE ／ ch101
+- **Java and Kotlin by IntelliJ IDEA**（JetBrains）— VS CodeとCursor向け拡張 ／ ch079
+- **Kiro IDE**（AWS）— Kiroの専用エディタ ／ ch116
+- **Kiro for VS Code**（AWS）— KiroのVS Code拡張 ／ ch116
+- **Local**（Microsoft）— VS Codeの従来の土台のチャット ／ ch080
+- **PyCharm 2026.3**（JetBrains）— JetBrainsのPython向けIDE ／ ch100
+- **Rider**（JetBrains）— .NET開発向けの統合開発環境 ／ ch001
+- **Unity**（Unity Technologies）— ゲームエンジン ／ ch056
+- **Visual Studio Code**（マイクロソフト）— マイクロソフトのコードエディタ ／ ch023
+- **Zed**（不明）— コードエディタ ／ ch029
+
+## 実行基盤・クラウド（464件）
+
+- **Hugging Face**（Hugging Face）— モデル共有プラットフォーム ／ ch005, ch006, ch007, ch008, ch010, ch012, ch013, ch014, ch015, ch016, ch017, ch019, ch020, ch021, ch024, ch027, ch028, ch031, ch032, ch035, ch036, ch037, ch038, ch039, ch041, ch044, ch045, ch046, ch048, ch049, ch051, ch053, ch054, ch056, ch058, ch060, ch061, ch062, ch063, ch066, ch067, ch069, ch070, ch071, ch072, ch079, ch085, ch089, ch092, ch093, ch096, ch099, ch100, ch101, ch102, ch104, ch107, ch108, ch110, ch111, ch117, ch118, ch119, ch121, ch123, ch126
+- **GitHub**（GitHub）— コード共有プラットフォーム ／ ch002, ch003, ch017, ch021, ch027, ch028, ch032, ch033, ch034, ch035, ch036, ch037, ch038, ch039, ch041, ch042, ch043, ch046, ch047, ch048, ch050, ch058, ch059, ch061, ch063, ch065, ch068, ch070, ch077, ch078, ch081, ch083, ch089, ch090, ch091, ch097, ch099, ch102, ch121, ch122, ch127
+- **Kubernetes**（不明）— コンテナ基盤 ／ ch013, ch036, ch037, ch050, ch059, ch060, ch061, ch062, ch063, ch064, ch068, ch069, ch072, ch073, ch077, ch078, ch079, ch084, ch115, ch117, ch123
+- **OpenRouter**（OpenRouter）— モデルアクセスの仲介サービス ／ ch012, ch018, ch023, ch029, ch033, ch034, ch036, ch062, ch076, ch081, ch090, ch099, ch101, ch105, ch106, ch109, ch110, ch111, ch117, ch127
+- **AWS**（Amazon）— Amazonのクラウド ／ ch002, ch020, ch039, ch040, ch042, ch043, ch045, ch047, ch050, ch061, ch062, ch063, ch064, ch073, ch089, ch094 ／ 別名: Amazon Web Services
+- **llama.cpp**（ggml-org）— CPU推論エンジンの定番 ／ ch033, ch039, ch071, ch076, ch079, ch084, ch088, ch092, ch102, ch108, ch114, ch116, ch120, ch121, ch122, ch123
+- **vLLM**（不明）— OSSの推論エンジン ／ ch033, ch036, ch037, ch039, ch048, ch064, ch070, ch075, ch078, ch082, ch084, ch089, ch092, ch099, ch114, ch118
+- **Amazon Bedrock**（Amazon）— AWSのモデル基盤 ／ ch013, ch015, ch035, ch050, ch051, ch052, ch054, ch058, ch073, ch089, ch094, ch111, ch116, ch124, ch125 ／ 別名: AWS Bedrock、Bedrock
+- **Azure**（Microsoft）— Microsoftのクラウド ／ ch042, ch043, ch045, ch047, ch051, ch059, ch061, ch064, ch073, ch084, ch089, ch092, ch097, ch113, ch114 ／ 別名: Microsoft Azure
+- **Docker**（Docker）— コンテナの仕組み ／ ch019, ch034, ch043, ch047, ch054, ch058, ch060, ch063, ch073, ch077, ch078, ch086, ch096, ch104
+- **GitHub Actions**（GitHub）— GitHubのCI仕組み ／ ch013, ch070, ch073, ch080, ch083, ch088, ch089, ch095, ch098, ch113, ch117, ch118, ch125, ch126
+- **Ollama**（不明）— 手元でモデルを動かす仕組み ／ ch041, ch059, ch065, ch070, ch076, ch084, ch090, ch101, ch102, ch116, ch121, ch123
+- **PostgreSQL**（不明）— データベース ／ ch040, ch043, ch057, ch080, ch084, ch086, ch093, ch099, ch100, ch102, ch126, ch127 ／ 別名: Postgres
+- **Vercel**（Vercel）— クラウド基盤 ／ ch020, ch029, ch036, ch052, ch063, ch066, ch068, ch076, ch080, ch085, ch105
+- **Google Cloud**（Google）— Googleのクラウド ／ ch021, ch042, ch043, ch058, ch064, ch073, ch084, ch089, ch092, ch099
+- **S3**（AWS）— AWSのストレージ ／ ch063, ch068, ch074, ch076, ch082, ch086, ch106, ch112, ch116, ch118 ／ 別名: Amazon S3
+- **SQLite**（不明）— 軽量データベース ／ ch010, ch032, ch033, ch038, ch041, ch050, ch053, ch084, ch127 ／ 別名: SQLite3
+- **AI Studio**（Google）— Gemini APIの入口 ／ ch027, ch055, ch077, ch078, ch091, ch100, ch105, ch113 ／ 別名: Google AI Studio
+- **Cloudflare Workers**（Cloudflare）— Cloudflareの実行基盤 ／ ch017, ch029, ch033, ch049, ch064, ch069, ch076, ch110 ／ 別名: Workers
+- **Node.js**（不明）— JavaScriptの実行環境 ／ ch032, ch073, ch076, ch077, ch078, ch085, ch093, ch126
+- **SGLang**（LMSYS）— LLMの推論実行基盤 ／ ch036, ch039, ch084, ch090, ch097, ch099, ch107, ch118
+- **AI Gateway**（Cloudflare）— モデル呼び出しの中継サービス ／ ch067, ch068, ch069, ch070, ch071, ch089, ch092
+- **H100**（NVIDIA）— NVIDIAのGPU ／ ch019, ch037, ch064, ch070, ch072, ch110, ch120
+- **Linux**（不明）— オープンソースのOS ／ ch012, ch050, ch061, ch065, ch076, ch092, ch121
+- **Microsoft Foundry**（Microsoft）— モデル提供基盤 ／ ch005, ch013, ch015, ch058, ch076, ch124, ch126
+- **PyPI**（不明）— Pythonパッケージの公開基盤 ／ ch015, ch025, ch039, ch042, ch051, ch084, ch113
+- **Amazon Bedrock AgentCore**（AWS）— AIエージェントの実行先 ／ ch050, ch074, ch103, ch117, ch119, ch127 ／ 別名: Bedrock AgentCore
+- **Artifactory**（JFrog）— パッケージ管理製品 ／ ch013, ch020, ch021, ch024, ch038, ch062 ／ 別名: JFrog Artifactory
+- **B200**（NVIDIA）— データセンター向けGPU ／ ch055, ch064, ch070, ch071, ch084, ch097 ／ 別名: NVIDIA B200
+- **ModelScope**（不明）— モデルの配布プラットフォーム ／ ch017, ch019, ch036, ch056, ch097, ch118 ／ 別名: Model Scope
+- **TPU**（Google）— GoogleのAI専用チップ ／ ch005, ch083, ch089, ch092, ch096, ch103 ／ 別名: Cloud TPU
+- **Trainium**（AWS）— AmazonのAIチップ ／ ch005, ch050, ch083, ch103, ch112, ch118
+- **Ubuntu**（Canonical）— Linuxディストリビューション ／ ch039, ch061, ch062, ch086, ch096, ch121
+- **gVisor**（Google）— 隔離実行のサンドボックス技術 ／ ch043, ch059, ch063, ch088, ch115, ch116
+- **AWS Lambda**（AWS）— 呼ばれたときだけ動く実行環境 ／ ch062, ch078, ch082, ch118, ch124
+- **Agent Substrate**（Google）— AXの土台 ／ ch057, ch087, ch115, ch116, ch117
+- **Bun**（不明）— JavaScriptの実行環境 ／ ch003, ch061, ch078, ch079, ch121
+- **Claude Managed Agents**（Anthropic）— エージェントを動かす製品 ／ ch075, ch077, ch079, ch085, ch086
+- **DGX Spark**（NVIDIA）— 小型ワークステーション ／ ch037, ch069, ch090, ch095, ch123
+- **EC2**（AWS）— 仮想サーバーサービス ／ ch002, ch050, ch061, ch104, ch118
+- **Microsoft Execution Containers**（Microsoft）— Windowsのエージェント隔離環境 ／ ch074, ch076, ch078, ch079, ch113 ／ 別名: Microsoft Execution Containers（MXC）、Microsoft eXecution Container（MXC）
+- **Windows**（Microsoft）— 脆弱性の舞台となったOS ／ ch037, ch040, ch065, ch092, ch121
+- **BigQuery**（Google）— 大規模データ分析のデータベース ／ ch087, ch088, ch104, ch118
+- **Blackwell**（NVIDIA）— 現行世代のGPUアーキテクチャ ／ ch005, ch021, ch035, ch125
+- **Claude API**（Anthropic）— Claudeの直接API ／ ch015, ch040, ch042, ch058
+- **Docker Sandboxes**（Docker）— Kitの対応ランタイム ／ ch060, ch063, ch069, ch110
+- **DuckDB**（不明）— 組み込み型の分析用データベース ／ ch068, ch070, ch074, ch077
+- **DynamoDB**（AWS）— キー価値ストア ／ ch050, ch063, ch112, ch116
+- **Kitesurf**（Cloudflare）— エージェント専用ヘッドレスブラウザ ／ ch029, ch033, ch064, ch110
+- **Mac Studio**（Apple）— Appleのデスクトップ ／ ch015, ch050, ch079, ch080
+- **Nscale**（Nscale）— 英国のAIデータセンター事業者 ／ ch037, ch044, ch061, ch089
+- **PostgreSQL 19**（PostgreSQL）— 関係データベース ／ ch109, ch110, ch111, ch115
+- **Redis**（不明）— インメモリデータストア ／ ch045, ch059, ch060, ch110
+- **Rubin**（NVIDIA）— NVIDIAの次世代GPUアーキテクチャ ／ ch005, ch007, ch012, ch021
+- **Seatbelt**（Apple）— macOSのアクセス制限機構 ／ ch041, ch076, ch087, ch114
+- **TorchNeuron**（AWS）— PyTorchをTrainiumで動かす仕組み ／ ch083, ch084, ch103, ch104
+- **Unsloth**（不明）— 量子化版の作成主体 ／ ch037, ch039, ch084, ch102
+- **Vertex AI**（Google）— モデル提供基盤 ／ ch013, ch015, ch073, ch124 ／ 別名: Google Cloud Vertex AI、Google Vertex AI
+- **pgvector**（不明）— ベクトル検索の仕組み ／ ch041, ch043, ch102, ch127
+- **AWS Emulator**（AWS）— AWSのAPIを手元で再現する製品 ／ ch106, ch112, ch116
+- **Agent Compute Engine**（Google）— エージェント専用の計算サービス ／ ch087, ch104, ch117
+- **AgentCore Policy**（AWS）— AWSの管理サービス ／ ch029, ch030, ch104 ／ 別名: Amazon Bedrock AgentCore Policy
+- **AppContainer**（Microsoft）— Windows標準のサンドボックス ／ ch076, ch078, ch079
+- **Ascend**（Huawei）— Huawei製AIチップ ／ ch069, ch107, ch109
+- **Auto Router**（Cloudflare）— モデルを自動で選ぶ機能 ／ ch067, ch068, ch089
+- **Azure AI Gateway**（Microsoft）— モデルとMCPへの関所サービス ／ ch123, ch124, ch125
+- **Azure OpenAI**（Microsoft）— AzureのOpenAIモデル提供 ／ ch098, ch124, ch125
+- **Cerebras**（Cerebras）— 専用チップの会社 ／ ch028, ch034, ch088
+- **CloudFormation**（AWS）— 構成定義サービス ／ ch047, ch112, ch116
+- **Cloudflare**（Cloudflare）— 通信・配信の基盤サービス ／ ch013, ch047, ch052
+- **D1**（Cloudflare）— SQLiteベースのDB ／ ch057, ch076, ch080
+- **Debian**（Debianプロジェクト）— LLMコード貢献を議論するOS ／ ch035, ch039, ch096
+- **Docker Hub**（Docker）— イメージ配布の場 ／ ch062, ch077, ch085
+- **Firecracker**（Amazon）— マイクロ仮想マシン ／ ch041, ch080, ch081
+- **GB200**（NVIDIA）— NVIDIAのAI向けチップ ／ ch038, ch081, ch084
+- **GB300**（NVIDIA）— NVIDIAのAI向けチップ ／ ch038, ch054, ch082
+- **GKE**（Google）— Googleのコンテナ実行基盤 ／ ch043, ch063, ch104
+- **Groq**（グロック）— 推論技術を持つ企業 ／ ch034, ch036, ch054 ／ 別名: グロック
+- **HBM4**（不明）— 次世代の高帯域幅メモリ ／ ch036, ch045, ch112
+- **Jalapeño**（OpenAI）— OpenAI自社製の推論専用チップ ／ ch035, ch038, ch054
+- **LM Studio**（不明）— 手元でモデルを動かすソフト ／ ch076, ch102, ch123
+- **Lambda**（Lambda）— Nvidia傘下のGPUクラウド ／ ch044, ch063, ch089
+- **Modal**（Modal）— 外部サンドボックスのインフラ ／ ch013, ch060, ch104
+- **MySQL**（不明）— データベース ／ ch050, ch057, ch084
+- **QEMU**（不明）— 仮想マシンのエミュレータ ／ ch039, ch080, ch121
+- **QwenCloud**（アリババ）— QwenモデルのAPI提供サービス ／ ch036, ch056, ch110 ／ 別名: Qwen Cloud
+- **R2**（Cloudflare）— オブジェクトストレージ ／ ch057, ch070, ch076
+- **RTX 5090**（NVIDIA）— GPU ／ ch084, ch108, ch110
+- **SQS**（AWS）— 待ち行列サービス ／ ch112, ch116, ch118
+- **Spark**（Meta）— 分析ツール ／ ch070, ch104, ch120
+- **TeamCity**（JetBrains）— CIサーバ ／ ch021, ch111, ch112
+- **Terraform**（不明）— インフラ構成コードの道具 ／ ch050, ch080, ch086
+- **Vera Rubin**（NVIDIA）— NVIDIAのプラットフォーム ／ ch034, ch035, ch037
+- **Windows 11**（Microsoft）— MicrosoftのOS ／ ch078, ch079, ch111
+- **A100**（NVIDIA）— 高性能GPU ／ ch072, ch078
+- **AX**（Google）— Googleのエージェント実行基盤 ／ ch057, ch059
+- **Agent Host**（GitHub）— エージェントを動かす土台 ／ ch074, ch080
+- **Amazon Bedrock AgentCore Runtime**（AWS）— AWSのエージェント実行基盤 ／ ch096, ch111 ／ 別名: AgentCore Runtime
+- **Anthropic Direct**（Anthropic）— 直接計算資源を借りる戦略 ／ ch089, ch090
+- **Apache Spark**（不明）— 分散処理の定番の仕組み ／ ch087, ch088
+- **Apple Silicon**（Apple）— FreeToken非対応の基盤 ／ ch033, ch045
+- **Ascend 950**（Huawei）— Huawei製AIチップ ／ ch069, ch084
+- **Aurora DSQL**（AWS）— AWSの分散SQLデータベース ／ ch126, ch127
+- **Bigtable**（Google）— 大量データ向けデータベース ／ ch087, ch088
+- **Copilot Managed Runtime**（Microsoft）— AI製社内アプリの実行基盤 ／ ch063, ch113
+- **DeepSeek公式API**（DeepSeek）— DeepSeekの公式API ／ ch040, ch115 ／ 別名: DeepSeek API
+- **Docker AI Governance**（Docker）— エージェントの統治の仕組み ／ ch114, ch121
+- **Durable Objects**（Cloudflare）— 永続的な状態管理 ／ ch057, ch076
+- **E2B**（不明）— サンドボックスサービス ／ ch087, ch104
+- **EKS**（AWS）— コンテナ実行基盤サービス ／ ch050, ch104
+- **EPYC**（AMD）— AMDのサーバー向けCPU ／ ch039, ch104
+- **ESP32**（不明）— 安価なマイコンボード ／ ch034, ch070
+- **Firebase AI Logic**（不明）— クラウド併用の経路 ／ ch056, ch057
+- **GB300 NVL72**（NVIDIA）— 前世代の計算装置 ／ ch110, ch112
+- **GNU strip**（不明）— 実行ファイルを整形するビルドツール ／ ch014, ch047
+- **Gemini Enterprise Agent Platform**（Google）— Googleのエージェント基盤 ／ ch003, ch005
+- **Grace Blackwell GPU**（NVIDIA）— AI学習用のGPU ／ ch050, ch073
+- **HBM**（不明）— 高帯域幅メモリ ／ ch034, ch045
+- **Iceberg**（不明）— 表を分割管理する形式 ／ ch068, ch074
+- **Instinct**（AMD）— AMDのデータセンター向けGPU群 ／ ch039, ch107
+- **KTransformers**（不明）— 比較対象の既存推論エンジン ／ ch033, ch036
+- **KVM**（不明）— 仮想化の仕組み ／ ch080, ch121
+- **Landlock**（不明）— Linuxのアクセス制限機構 ／ ch041, ch056
+- **LiteRT-LM**（不明）— 端末内推論の仕組み ／ ch056, ch057
+- **MI300X**（AMD）— AMDのGPU ／ ch064, ch107
+- **ML Kit**（不明）— 端末内推論の仕組み ／ ch056, ch057
+- **MicroVM**（Microsoft）— ハードウェア水準の隔離 ／ ch078, ch079
+- **Monetization Gateway**（Cloudflare）— エージェント課金の仕組み ／ ch067, ch068
+- **NVIDIA GPU**（NVIDIA）— AI計算用GPU ／ ch016, ch089
+- **Neo4j**（Neo4j）— グラフデータベース ／ ch041, ch046
+- **NixOS**（不明）— OSディストリビューション ／ ch014, ch047
+- **Origin**（Cursor）— Cursor内蔵のコード管理場所 ／ ch035, ch077
+- **Parquet**（不明）— 列ごとにまとめる形式 ／ ch068, ch074
+- **Playwright**（不明）— 既存のブラウザ自動化ツール ／ ch033, ch075
+- **Psychoscript**（OpenCode）— 停止・再開できるJS実行環境 ／ ch122, ch124
+- **Puppeteer**（不明）— 既存のブラウザ自動化ツール ／ ch033, ch110
+- **PyTorch/XLA**（Google）— XLAを使う旧方式の実行基盤 ／ ch083, ch096
+- **Pydantic**（不明）— Monty作者の所属名 ／ ch040, ch048
+- **Queues**（Cloudflare）— メッセージキュー ／ ch057, ch080
+- **ROCm**（AMD）— AMD GPU向け計算ソフト一式 ／ ch039, ch048
+- **RTX Spark**（NVIDIA）— ローカルの開発機 ／ ch109, ch118
+- **Runtime Cell**（Meta）— Museの作業区画の隔離仕組み ／ ch061, ch062
+- **Space**（AWS）— 個人の作業環境 ／ ch070, ch081 ／ 別名: SPACE
+- **Splash**（JetBrains）— Junie Localの推論エンジン ／ ch091, ch092
+- **Starmind**（SpaceX）— 軌道上データセンター衛星群 ／ ch121, ch127
+- **TensorRT**（NVIDIA）— モデルをGPUで速く動かす変換ソフト ／ ch087, ch109
+- **Terafab**（SpaceX・xAI）— 半導体工場プロジェクト ／ ch023, ch121
+- **TokenHub**（Tencent）— Tencentのクラウド ／ ch099, ch101
+- **Vera Rubin NVL72**（NVIDIA）— 新しい計算装置 ／ ch110, ch112
+- **Void**（Cloudflare）— 社内アプリ公開の道具一式 ／ ch079, ch080
+- **WSLコンテナ**（Microsoft）— Linux環境のコンテナ ／ ch078, ch079
+- **npx**（不明）— Node.jsのパッケージ実行コマンド ／ ch032, ch036
+- **シンプルAI**（さくらインターネット）— 月額固定のAI提供サービス ／ ch122, ch124
+- **AMD Instinct MI300X**（AMD）— AMDのGPU ／ ch048
+- **AMD Instinct MI355X**（AMD）— AMDのGPU ／ ch048
+- **ANE**（Apple）— Appleの推論用構成要素 ／ ch038
+- **AWS AppConfig**（AWS）— 設定管理サービス ／ ch120
+- **AWS Transform**（AWS）— コード自動変換の移行支援サービス ／ ch082
+- **AWS X-Ray**（AWS）— AWSの可観測性サービス ／ ch050
+- **Agent Cluster**（LINE）— 社内のクラウド基盤 ／ ch110
+- **Agent Harness**（Microsoft）— Microsoftのエージェント運用基盤 ／ ch017
+- **Agent Runtime**（LINEヤフー）— ワークフローの実行側 ／ ch037
+- **Akamai**（Akamai Technologies）— CDNの老舗事業者 ／ ch061
+- **Alibaba Cloud**（Alibaba）— Alibabaのクラウド ／ ch089
+- **Amazon Aurora PostgreSQL**（Amazon）— AWSのデータベース ／ ch074
+- **Amazon CloudWatch**（Amazon）— 監視・ログのサービス ／ ch050
+- **Amazon Leo**（Amazon）— Amazonの衛星通信部門 ／ ch121
+- **Amazon Redshift**（AWS）— データ倉庫 ／ ch104
+- **Amazon WorkSpaces for AI Agents**（AWS）— デスクトップ操作のマネージド ／ ch110
+- **Android XR**（Google）— OSの名前 ／ ch107
+- **Apache Iceberg**（不明）— 表形式の公開仕様 ／ ch070
+- **App Service**（不明）— Azureのホスティング ／ ch063
+- **Apple M6**（Apple）— Appleの自社チップ ／ ch038
+- **Appwrite Sites**（Appwrite）— サイト配信サービス ／ ch078
+- **Arch Linux**（不明）— 玄人向けLinuxディストリ ／ ch041
+- **Argo CD**（不明）— Kubernetes向けデプロイ自動化 ／ ch078
+- **Argo Workflows**（不明）— ワークフロー実行基盤 ／ ch050
+- **AtlasCloud**（AtlasCloud）— 推論プロバイダ ／ ch117
+- **Aurora**（AWS）— AWSのMySQL互換データベース ／ ch050
+- **Aurora PostgreSQL**（AWS）— マネージドデータベース ／ ch068
+- **Azure Blob Storage**（Microsoft）— Azureのストレージ ／ ch082
+- **Azure DevOps**（不明）— リポジトリ基盤 ／ ch037
+- **Azure Functions**（Microsoft）— Azureの関数実行サービス ／ ch082
+- **Azure Local**（Microsoft）— オンプレ対応のAzure ／ ch005
+- **B200／B300**（NVIDIA）— Blackwellのチップ ／ ch107
+- **B300**（NVIDIA）— NVIDIAのデータセンター向けGPU ／ ch092
+- **Baseten**（不明）— 推論サービングのプロバイダー ／ ch022
+- **Batch API**（Anthropic）— 大量処理向けAPI ／ ch058
+- **BindsNET**（不明）— SNNシミュレータ ／ ch025
+- **Blacksmith**（Blacksmith）— CIサービス ／ ch085
+- **Blob**（Vercel）— ファイル保存のSDK ／ ch080
+- **BlueField-4**（NVIDIA）— ネットワーク処理用チップ ／ ch066
+- **Brian2**（不明）— SNNシミュレータ ／ ch025
+- **Broadcom**（Broadcom）— 半導体会社 ／ ch089
+- **Browser Run**（Cloudflare）— ブラウザ実行 ／ ch110
+- **BuildKit**（Docker）— Dockerイメージのビルドエンジン ／ ch073
+- **Buildkite**（不明）— CIサービス ／ ch089
+- **Caddy**（不明）— Webサーバー ／ ch113
+- **Cerebras CS-5**（Cerebras）— CerebrasのAIチップシステム ／ ch038
+- **CircleCI**（不明）— CI/CDサービス ／ ch086
+- **Claude Apps Gateway**（AWSとAnthropic）— Claude利用の一元管理サービス ／ ch002
+- **Claude Platform on AWS**（不明）— AWS上のClaude基盤 ／ ch058
+- **ClickHouse**（不明）— 分析用データベース ／ ch104
+- **Cloud Launcher**（Kiro Crew）— Kiro Crewのリモート実行の仕組み ／ ch047
+- **Cloud Monitoring**（Google）— 監視サービス ／ ch118
+- **Cloud SQL**（Google）— Google CloudのDBサービス ／ ch084
+- **Cloud Shell**（Google）— ブラウザ上の操作環境 ／ ch087
+- **Cloud Trace**（Google）— トレース確認サービス ／ ch118
+- **Cloud Workstations**（Google）— クラウド上の開発用マシン ／ ch087
+- **Cloudflare Basin**（Cloudflare）— データ分析基盤 ／ ch070
+- **Cloudflare Traces**（Cloudflare）— リクエスト追跡機能 ／ ch070
+- **Cluster Scale Memory**（Etched）— Etchedの独自技術 ／ ch034
+- **Cobalt 200**（Microsoft）— 自社設計CPUの仮想マシン ／ ch113
+- **Codeberg**（不明）— コードホスティングサービス ／ ch039
+- **Colossus**（xAI）— xAIのデータセンター ／ ch006
+- **Community Edition**（GitLab）— GitLabの無料版 ／ ch079
+- **Config Connector**（Google）— KubernetesからGCPを管理するツール ／ ch078
+- **Container Storage Modules（CSM）**（Dell）— Kubernetes向けストレージ接続部品群 ／ ch072
+- **Containers**（Cloudflare）— エージェント用隔離環境 ／ ch068
+- **Convex**（Convex）— バックエンドサービス ／ ch123
+- **Copilot クラウドサンドボックス**（GitHub）— Copilotのクラウド実行環境 ／ ch117
+- **DMS Schema Conversion**（AWS）— スキーマ変換の道具 ／ ch120
+- **DSX MaxLPS**（NVIDIA）— 電力効率化の技術 ／ ch005
+- **Daemons**（Vercel）— 常駐ワーカーの仕組み ／ ch080
+- **DeepInfer**（DeepSeek）— DeepSeekの本番推論エンジン ／ ch084
+- **Deno**（Deno Land）— JavaScriptのランタイム ／ ch076
+- **Deno Deploy**（Deno Land）— エッジでDenoを動かすサービス ／ ch076
+- **Depot**（不明）— CIサービス ／ ch089
+- **Dev Container**（不明）— 開発環境を揃える仕組み ／ ch117
+- **Diffusers**（Hugging Face）— 生成モデルを回す道具 ／ ch120
+- **Docker Cloud Sandboxes**（Docker）— エージェント用クラウド砂場 ／ ch063
+- **Docker Compose**（Docker）— コンテナ構成ツール ／ ch121
+- **Docker Sandbox**（Docker）— エージェント専用の隔離環境 ／ ch097
+- **Dolt**（不明）— バージョン管理付きSQLデータベース ／ ch003
+- **Drives**（Vercel）— Vercelの永続ストレージ ／ ch080
+- **Dynamo**（NVIDIA）— 推論の振り分け仕組み ／ ch112
+- **ECS**（AWS）— コンテナ実行の基盤 ／ ch104
+- **EDK II**（不明）— UEFIファームウェアの参照実装 ／ ch127
+- **Elasticsearch**（不明）— Javaの検索エンジン ／ ch119
+- **Enterprise Edition**（GitLab）— GitLabの有償版 ／ ch079
+- **Etched**（不明）— 推論特化AIチップの新興企業 ／ ch034
+- **FUJITSU-MONAKA**（富士通）— 富士通の推論特化チップ ／ ch034
+- **Fabric**（不明）— 観測データの基盤 ／ ch101
+- **Firebase**（Google）— アプリ開発の基盤サービス ／ ch092
+- **Fireworks AI**（不明）— 推論の会社・基盤 ／ ch104
+- **Fireworks Serverless**（Fireworks AI）— Fireworks AIの実行サービス ／ ch063
+- **Flathub**（不明）— アプリ配布のホスティングサービス ／ ch039
+- **Fluid compute**（Vercel）— リクエストをまとめてさばく仕組み ／ ch080
+- **Flux**（DoorDash）— DoorDashの社内エージェント基盤 ／ ch041
+- **Foundry Agent Service**（Microsoft）— Azureの隔離実行環境 ／ ch117
+- **Foundry Hosted Agents**（Microsoft）— エージェントのホスティング機能 ／ ch017
+- **FreeToken**（UC BerkeleyとMITの研究者）— エッジ向けMoE推論エンジン ／ ch033
+- **Frostbite**（Architect Labs）— AIが設計したCPUアーキテクチャ ／ ch115
+- **GB200／GB300**（NVIDIA）— 液冷ラック型の最上位 ／ ch107
+- **GCC**（不明）— Cコンパイラの定番 ／ ch039
+- **GeForce**（NVIDIA）— GPU製品群 ／ ch068
+- **Gentoo**（不明）— ソースからビルドするディストリビューション ／ ch039
+- **GitHub Enterprise Cloud**（GitHub）— GitHubの提供形態 ／ ch080
+- **GitHub Enterprise Server**（GitHub）— GitHubの社内設置版 ／ ch074
+- **GitHub Pages**（不明）— 静的ページ公開基盤 ／ ch052
+- **GitLab Dedicated**（GitLab）— GitLabの専有クラウド版 ／ ch079
+- **GitLab Runner**（GitLab）— CIの作業を実行する側 ／ ch079
+- **GitLab.com**（GitLab）— GitLabのクラウド版 ／ ch079
+- **Google Cloud Storage**（Google）— オブジェクトストレージ ／ ch063
+- **Google Colab**（Google）— ブラウザ上のGPU実行環境 ／ ch003
+- **Graviton**（AWS）— AWSの汎用CPU ／ ch050
+- **Groq 3 LPX**（Groq）— GroqのAIチップ製品 ／ ch038
+- **H100／H800**（NVIDIA）— Hopper世代のチップ ／ ch107
+- **H20**（不明）— GPU ／ ch048
+- **H200**（NVIDIA）— データセンター向けGPU ／ ch070
+- **HIP SDK**（AMD）— Windows向けの従来SDK ／ ch039
+- **Helios**（AMD）— AMDのラック規模システム ／ ch006
+- **Helm**（不明）— Kubernetes向けのパッケージ管理 ／ ch079
+- **Hyperland**（不明）— ウィンドウ配置のデスクトップ部品 ／ ch041
+- **Hyperloom**（AMD）— 推論最適化を自動で回すシステム ／ ch039
+- **IMDS**（Amazon）— サーバーの身元確認用内部窓口 ／ ch061
+- **IMDSv2**（Amazon）— メタデータサービスの安全版 ／ ch074
+- **INT4 Marlin**（不明）— 4ビット整数の定番推論実行系 ／ ch071
+- **Inferentia**（AWS）— AWS独自のAIチップ ／ ch118
+- **Infinity**（AWS／カリフォルニア大学バークレー校）— 待機中エージェントを止める基盤 ／ ch089
+- **Instinct MI450**（AMD）— AMDのAI向けGPU ／ ch006
+- **Isaac**（NVIDIA）— 模擬を作る道具 ／ ch103
+- **Isaac Lab**（NVIDIA）— 強化学習の枠組み ／ ch109
+- **JVM**（不明）— Javaの仮想実行環境 ／ ch050
+- **Jetson AGX Orin**（NVIDIA）— 組み込みの計算機 ／ ch109
+- **KAI Scheduler**（NVIDIA）— Run:aiのスケジューラ ／ ch077
+- **KMS**（AWS）— 暗号鍵の管理 ／ ch106
+- **Kaggle**（不明）— モデルの配布先 ／ ch076
+- **Kalypso**（不明）— LLMのデータ処理実行基盤 ／ ch030
+- **L4**（NVIDIA）— GPU ／ ch118
+- **LPU**（グロック）— グロックの推論専用加速器 ／ ch036
+- **LU Cloud**（不明）— Locally Uncensoredのクラウド ／ ch082
+- **Lambda Managed Instances**（AWS）— Lambdaの実行形態 ／ ch118
+- **Lambda Web Functions**（Amazon）— 普通のWebサーバーをLambdaへ載せる仕組み ／ ch078
+- **LiteRT**（Google）— オンデバイス向け実行基盤 ／ ch088
+- **LiteRT Torch**（Google）— PyTorchからのモデル変換ツール ／ ch001
+- **LiteRT.js**（Google）— ブラウザでAIモデルを動かす仕組み ／ ch001
+- **Low Voltage Inference**（Etched）— Etchedの独自技術 ／ ch034
+- **M5 Ultra**（Apple）— Appleのチップ ／ ch079
+- **MAI Licensed Weights**（Microsoft）— 自社調整モデルの運用仕組み ／ ch114
+- **MIシリーズ**（AMD）— AMDのAIチップ ／ ch005
+- **MN-Core**（PFN）— PFNの推論特化チップ ／ ch034
+- **MTIA 300**（Meta）— Meta自社製AIチップ ／ ch035
+- **MXC**（Microsoft）— Windowsの隔離ライブラリ ／ ch114
+- **Mac Mini**（不明）— 小型デスクトップコンピューター ／ ch050
+- **MariaDB**（不明）— オープンソースのデータベース ／ ch039
+- **Meta Model API**（Meta）— MetaのモデルAPI ／ ch104
+- **Moby/Docker**（不明）— 定番のコンテナ基盤 ／ ch088
+- **Monty**（Pydanticのサミュエル・コルビンとチーム）— AI向け最小構成のPython処理系 ／ ch040
+- **MuJoCo**（不明）— 物理の模擬装置 ／ ch103
+- **Muse Home Link**（Meta）— USB-Cの小型機器 ／ ch070
+- **NEST**（不明）— SNNシミュレータ ／ ch025
+- **NIM**（NVIDIA）— モデル配信用コンテナ基盤 ／ ch051
+- **NVIDIA Groq 3 LPX**（NVIDIA）— Groq技術によるNVIDIAの製品 ／ ch034
+- **NVIDIA NIM**（NVIDIA）— 最適化した配備の入口 ／ ch104
+- **NVIDIA Run:ai**（NVIDIA）— GPU割り当てを管理する基盤 ／ ch077
+- **NVL72**（NVIDIA）— 72基のGPUを束ねたラック ／ ch092
+- **NVLink**（NVIDIA）— GPU間通信 ／ ch112
+- **Namazu API**（Sakana AI）— 国産AIのAPI ／ ch018
+- **Netlify**（不明）— 配信プラットフォーム ／ ch078
+- **Netlify Functions**（Netlify）— Netlifyのサーバー実行の仕組み ／ ch078
+- **Nitro Sandboxes**（AWS）— 生成コードの隔離実行 ／ ch104
+- **Nix**（不明）— パッケージの仕組み ／ ch119
+- **Northflank**（Northflank）— 開発者向けクラウド基盤 ／ ch093
+- **Novita**（Novita）— 推論プロバイダ ／ ch117
+- **Nx**（不明）— モノレポ管理ツール ／ ch050
+- **Nx Plugin for AWS 1.0**（AWS）— AWSアプリ生成プラグイン ／ ch050
+- **Omarchy**（DHH）— DHHのデスクトップLinux ／ ch041
+- **Omarchy Quattro**（DHH）— Omarchyの最新版 ／ ch041
+- **OpenCode Code Mode**（不明）— OpenCodeの実行の仕組み ／ ch122
+- **Oracle**（不明）— クラウド基盤 ／ ch052
+- **OrcaRouter**（不明）— モデル配信事業者 ／ ch087
+- **PHOTON**（富士通）— 富士通の新AIアーキテクチャ ／ ch009
+- **Pando**（OpenAI）— OpenAI社内のソース管理基盤 ／ ch098
+- **Phala**（Phala）— 推論プロバイダ ／ ch117
+- **Pod Snapshots**（Google）— Podの状態保存・復元機能 ／ ch063
+- **Podman**（不明）— コンテナの仕組み ／ ch086
+- **ProgramData**（不明）— Windowsの共通設定フォルダ ／ ch037
+- **Project Suncatcher**（Google）— GoogleのAIサーバー衛星計画 ／ ch121
+- **Prometheus**（Meta）— Meta社内のデータセンター ／ ch076
+- **Proxmox**（不明）— オープンソースの仮想化基盤 ／ ch126
+- **Proxmox VE**（不明）— 仮想化基盤 ／ ch121
+- **ProxySQL**（不明）— MySQL向けプロキシ ／ ch050
+- **Pyodide**（不明）— WASM上のPython処理系 ／ ch057
+- **Python Workers**（Cloudflare）— Workers上のPython実行 ／ ch057
+- **Qualcomm**（Qualcomm）— 半導体メーカー ／ ch050
+- **QuickShell**（不明）— バーやメニュー表示の部品 ／ ch041
+- **RDNA 3**（AMD）— GFX11xxとも呼ばれるGPU世代 ／ ch039
+- **ROCm CLI**（AMD）— コマンド一発の配信・診断道具 ／ ch039
+- **ROCm Compute Profiler**（AMD）— ROCmの性能プロファイラ ／ ch039
+- **ROCm Core SDK**（AMD）— ROCmの統一先SDK ／ ch039
+- **ROCm Optiq 1.0**（AMD）— 可視化・分析環境の新製品 ／ ch039
+- **ROCm.AI**（AMD）— AIネイティブ開発体験の新塊 ／ ch039
+- **RTX 4090**（NVIDIA）— GPU ／ ch120
+- **RTX PRO 6000**（不明）— VRAM96GBのGPU ／ ch033
+- **RTX PRO 6000 Blackwell**（NVIDIA）— GPU ／ ch109
+- **Radeon**（AMD）— AMDのグラフィックスカード ／ ch039
+- **Railway**（Railway）— 開発者向けクラウド ／ ch086
+- **Raspberry Pi**（不明）— 小型コンピュータの製品 ／ ch039
+- **Raspberry Pi Zero**（不明）— 小型コンピュータ ／ ch034
+- **Remoco**（Ubie）— 全社向けのエージェント基盤 ／ ch106
+- **RunInfra**（不明）— 推論サービス ／ ch030
+- **Runta**（Runta）— エージェント実行環境の会社 ／ ch043
+- **Ryzen**（AMD）— AMDのCPU製品群 ／ ch039
+- **Ryzen AI MAX**（AMD）— 内蔵GPUを持つAMDのチップ ／ ch039
+- **SageMaker Unified Studio**（AWS）— 機械学習の共同作業環境 ／ ch070
+- **Sandbox**（Vercel）— 隔離環境のSDK ／ ch080
+- **Scepsy**（不明）— GPU割り振りの配信システム ／ ch064
+- **Secret**（不明）— Kubernetesの秘密情報 ／ ch078
+- **Secrets Manager**（Amazon）— 鍵を保管する場所 ／ ch074
+- **Sentinel**（Meta）— Museの見張りプログラム ／ ch062
+- **Sentinel Process**（Meta）— Museの操作見張り役 ／ ch061
+- **Services**（Vercel）— フロントとバックをまとめる仕組み ／ ch080
+- **SkyPilot**（不明）— GPU割り当てのスケジューラ ／ ch092
+- **Snapdragon AR1 Gen 1**（Qualcomm）— メガネ向けチップ ／ ch107
+- **Sourcehut**（不明）— コードホスティングサービス ／ ch039
+- **SpaceX**（SpaceX）— ロケット会社 ／ ch089
+- **SpaceX.AI**（SpaceX）— SpaceXのAI子会社 ／ ch089
+- **Spanner**（Google Cloud）— 分散データベース ／ ch068
+- **Spanner Omni**（Google Cloud）— 自前環境で動くSpanner ／ ch068
+- **Starlink**（SpaceX）— SpaceXの衛星インターネット ／ ch121
+- **Strata**（不明）— MoE専用の推論エンジン ／ ch114
+- **StreamLake**（StreamLake）— 推論プロバイダ ／ ch117
+- **Supabase**（不明）— データベースのクラウド ／ ch108
+- **SuperNeuroMAT**（不明）— SNNシミュレータ ／ ch025
+- **TPU 8i**（Google）— 即時推論向けTPU ／ ch104
+- **TPU 8i Max**（Google）— 長文脈向けのTPU系統 ／ ch104
+- **TPU 8t**（Google）— 大規模学習向けTPU ／ ch104
+- **TPU 8tx**（Google）— 機密向けのTPU系統 ／ ch104
+- **Tabernetes**（不明）— タブがノードになるKubernetes ／ ch123
+- **Tailnet**（Tailscale）— Tailscaleのネットワーク ／ ch053
+- **TeamCity On-Premises**（JetBrains）— JetBrainsのCI/CDサーバー ／ ch011
+- **Tensor Core**（NVIDIA）— 行列演算ユニット ／ ch112
+- **TensorFlow Lite**（Google）— 旧来のオンデバイス基盤 ／ ch088
+- **TensorFlow.js**（不明）— ブラウザ向け機械学習ライブラリ ／ ch001
+- **TensorRT Edge-LLM**（NVIDIA）— エッジ向けLLM実行の仕組み ／ ch095
+- **TheRock**（AMD）— 自動ビルド・リリースの仕組み ／ ch039
+- **Timescale**（Tiger Data）— 時系列データベース ／ ch102
+- **Together**（Together）— 推論プロバイダ ／ ch117
+- **TokenSpeed**（不明）— LLMの推論実行基盤 ／ ch036
+- **Tracely-ai**（不明）— 本番障害をテストに変えるCI/CD ／ ch033
+- **TrnRT**（RunAnywhere）— Trainium向け推論エンジン ／ ch112
+- **UNIX**（不明）— ケン・トンプソンが作ったOS ／ ch047
+- **Ubicloud**（Ubicloud）— クラウド事業者 ／ ch089
+- **Unikraft**（不明）— 軽量仮想マシンのプロジェクト ／ ch050
+- **Unsloth AI**（不明）— AIのソフト ／ ch076
+- **V100**（NVIDIA）— 旧世代のGPU ／ ch072
+- **VNet**（Microsoft）— Azureの仮想ネットワーク ／ ch124
+- **Vera**（NVIDIA）— Rubin向けNVIDIAのCPU ／ ch021
+- **Vera CPU**（NVIDIA）— Rubinと対になる新型CPU ／ ch005
+- **Vercel Daemons**（Vercel）— Vercelの常駐ワーカー ／ ch083
+- **Vercel Sandbox**（Vercel）— AIコードの隔離実行環境 ／ ch080
+- **Vghost**（不明）— vhostの欠陥の通称 ／ ch080
+- **Virtual Kubelet**（Unikraft）— Kubernetes向けの見せかけ実装 ／ ch050
+- **Volta**（Volta）— クラウド企業 ／ ch019
+- **WASM**（不明）— サンドボックス実行形式 ／ ch048
+- **WSL**（Microsoft）— Windows上でLinuxを動かす仕組み ／ ch118
+- **WSL2**（不明）— Windows上のLinux環境 ／ ch040
+- **Worker**（Cloudflare）— Cloudflare上のプログラム ／ ch070
+- **Workers AI**（Cloudflare）— GPU推論サービス ／ ch057
+- **Workers KV**（Cloudflare）— キーと値の組を保存する仕組み ／ ch076
+- **Z.ai**（Z.ai）— GLM 5.3のAPI提供元 ／ ch093
+- **Z.ai API**（Z.ai）— Z.aiが提供するモデルAPI ／ ch036
+- **Zeabur**（Zeabur）— AI開発基盤 ／ ch094
+- **Zenodo**（不明）— 研究データの配布先 ／ ch041
+- **agentexecutor.io**（不明）— AXの公開サイト ／ ch057
+- **alpha_inference**（不明）— 推論を自律最適化するOSS ／ ch114
+- **amdgpu**（AMD）— AMD GPUのドライバ ／ ch039
+- **bwrap**（不明）— プロセス隔離の仕組み ／ ch041
+- **cPanel**（不明）— サーバー管理環境 ／ ch058
+- **etcd**（不明）— Kubernetesの中央データ置き場 ／ ch060
+- **ghcr.io**（GitHub）— GitHubのコンテナ置き場 ／ ch085
+- **ko**（不明）— デプロイ用ツール ／ ch059
+- **llama-cpp-rdna-boosts**（不明）— AMD GPU向けllama.cpp高速化版 ／ ch122
+- **llama-modchip**（不明）— llama.cppの拡張パッチ集 ／ ch102
+- **llama-server**（ggml-org）— 推論サーバー ／ ch108
+- **llm-d 1.0**（Google）— 分散推論スタック ／ ch084
+- **llm.asm**（Alexey Fateev）— 24KBのLLM専用OS ／ ch121
+- **mini-SWE**（不明）— 汎用の実行環境 ／ ch113
+- **monty-go**（Fugue Labs）— Go製のPython実行ラッパー ／ ch040
+- **nginx**（不明）— Webサーバー ／ ch081
+- **pg_pinecone**（Pinecone）— PostgreSQL向けベクトル検索拡張 ／ ch127
+- **pip**（不明）— Pythonのパッケージ導入コマンド ／ ch036
+- **qemu-wasm**（不明）— エミュレーター方式 ／ ch119
+- **saferun**（不明）— 使い捨てDockerサンドボックス ／ ch034
+- **snnTorch**（不明）— SNNシミュレータ ／ ch025
+- **trynix.dev**（不明）— ブラウザでLinuxを動かすサービス ／ ch119
+- **unkernel**（不明）— Linuxカーネルの変換エンジン ／ ch119
+- **vGPU**（NVIDIA）— GPUを分け合うソフト ／ ch068
+- **vercel dev**（Vercel）— ローカル開発のコマンド ／ ch080
+- **vhost**（不明）— 通信を高速に処理する仕組み ／ ch080
+- **vlt**（不明）— セキュリティ重視のパッケージマネージャ ／ ch020
+- **wazero**（不明）— Go製のWebAssembly実行環境 ／ ch040
+- **workerd**（Cloudflare）— Workersの実行部分の公開版 ／ ch076
+- **wrangler.toml**（Cloudflare）— Workersデプロイ用設定ファイル ／ ch049
+- **xAI API**（SpaceXSI）— 自社アプリ組み込み用API ／ ch112
+- **インスタンスメタデータサービス**（Amazon）— 認証情報を渡す内部窓口 ／ ch074
+- **グロック3**（グロック）— グロックの推論専用チップ新世代 ／ ch036
+- **スパーステンソルコア**（NVIDIA）— ゼロを読み飛ばすGPU専用回路 ／ ch071
+- **ハラペーニョ**（OpenAI／Broadcom）— 推論チップ ／ ch107
+- **プライベートAIコンピュート**（Google）— 中身を見られない処理 ／ ch107
+- **ルービン**（NVIDIA）— NVIDIAの次世代プラットフォーム ／ ch036
+- **仮想IOMMU**（不明）— ゲストとホストを区切る壁 ／ ch080
+- **国家スーパーコンピューティングインターネット**（不明）— 中国の計算インフラ ／ ch018
+
+## 音声・メディア（58件）
+
+- **Blender**（不明）— 3Dソフト ／ ch047, ch056, ch108, ch109, ch112, ch113, ch115
+- **YouTube**（Google）— 動画共有サービス ／ ch046, ch050, ch067, ch126
+- **GPT-Live-1**（OpenAI）— 全二重の音声モデル ／ ch051, ch052, ch055
+- **Siri**（Apple）— Appleの音声アシスタント ／ ch046, ch100, ch125
+- **Flux 3**（Black Forest Labs）— 画像・動画生成モデル ／ ch008, ch011 ／ 別名: FLUX 3
+- **GPT-Realtime**（不明）— リアルタイム音声モデル ／ ch051, ch056
+- **Gander**（Tencent）— 映像音声対応の公開モデル ／ ch051, ch056
+- **Parakeet**（Nvidia）— Nvidiaの音声認識モデル ／ ch063, ch092
+- **Siri AI**（Apple）— Appleの新しい音声アシスタント ／ ch099, ch101
+- **Sora**（OpenAI）— 動画生成モデル ／ ch043, ch107
+- **ffmpeg**（不明）— 動画・音声変換の定番ツール ／ ch047, ch061
+- **AV-JEPA**（不明）— 音声と映像の自己教師あり学習手法 ／ ch004
+- **Alexa**（Amazon）— 音声アシスタント ／ ch107
+- **Amazon Nova 2.5 Sonic**（Amazon）— 音声エージェント向けモデル ／ ch072
+- **Amazon Polly**（AWS）— AWSの読み上げサービス ／ ch094
+- **AnySpeechRecognizer**（不明）— 音声認識のオープンモデル ／ ch092
+- **Audible**（Amazon）— オーディオブックサービス ／ ch124
+- **Aura**（XREAL）— 画面がある先行メガネ ／ ch107
+- **ComfyUI**（不明）— 画像生成の操作ツール ／ ch039
+- **Dragon Copilot Transcribe**（Microsoft）— 医療向け文字起こし ／ ch114
+- **Echo**（Amazon）— Amazonのスマートスピーカー ／ ch002
+- **ElevenLabs**（ElevenLabs）— 音声AIの会社 ／ ch118
+- **Flow**（Google）— Googleの動画制作の道具 ／ ch100
+- **GPT-Realtime-2.1**（不明）— GPT-Live-1の前世代 ／ ch052
+- **Gemini 3.8 Live**（Google）— 音声対音声モデル ／ ch055
+- **Gemini 3.8 Live Extended Thinking**（Google DeepMind）— 熟考版の音声モデル ／ ch055
+- **Gemini Omni 1.1 Flash**（Google）— 動画生成の前の版 ／ ch100
+- **Gemini Omni 1.2 Flash**（Google DeepMind）— 動画生成モデル ／ ch100
+- **Geminiライブ**（Google）— スマホの会話体験 ／ ch107
+- **Gen-4.5**（Runway）— 動画生成モデル ／ ch108
+- **Grok Voice**（xAI）— 音声モデル ／ ch100
+- **H3**（MiniMax）— MiniMaxの動画生成モデル ／ ch017
+- **HyperFlow H3 Flash**（Video Rebirth）— MiniMax-H3の圧縮版モデル ／ ch101
+- **LaunchVideo**（不明）— 宣伝動画の自動作成ツール ／ ch061
+- **LiveKit**（不明）— リアルタイム通信の基盤 ／ ch084
+- **MiniMax-H3**（MiniMax）— 映像と音声を出すモデル ／ ch101
+- **Nemotron 3 Diarization**（Nvidia）— 話者分離モデル ／ ch063
+- **Nest Hub**（Google）— Googleのスマートディスプレイ ／ ch002
+- **Nova 2 Sonic**（Amazon）— Nova 2.5 Sonicの前の版 ／ ch072
+- **Photoshop**（Adobe）— 画像編集ソフト ／ ch106
+- **Qwen-Image-2.1**（Alibaba）— 画像生成・編集モデル ／ ch056
+- **Qwen3-ASR**（Alibaba）— Alibabaの音声認識モデル ／ ch092
+- **Qwen3.8-Omni-Flash**（Alibaba）— エージェント向けマルチモーダル ／ ch056
+- **Runway**（不明）— AI動画生成サービス ／ ch056
+- **Seedance 2.0**（不明）— 動画生成モデル ／ ch008
+- **Sonos**（不明）— ネットワーク対応スピーカー ／ ch040
+- **Spotify**（Spotify）— 音楽配信サービス ／ ch077
+- **Streaming Sortformer**（Nvidia）— Nvidiaの前の話者分離モデル ／ ch063
+- **Suno**（Suno）— テキストから曲を作る生成サービス ／ ch050
+- **Suno v6**（Suno）— ライセンス済みデータ学習の新モデル群 ／ ch050
+- **Suno v6 mini**（Suno）— 全ユーザー向け軽量版モデル ／ ch050
+- **Suno v6 wild**（Suno）— 予想外の結果を狙う実験版 ／ ch050
+- **Vids**（Google）— スライドに動画を足す道具 ／ ch100
+- **Voice Chat**（Cursor）— エージェントと声で話す機能 ／ ch100
+- **Voxtral 3**（Mistral AI）— Mistralの音声モデル群 ／ ch084
+- **image_gen__imagegen**（不明）— 画像生成ツール ／ ch041
+- **インテリジェント・アイウェア**（Google／サムスン）— Gemini対応メガネ ／ ch107
+- **レイバン眼鏡**（Meta）— Metaのメガネ ／ ch107
+
+## 検索・調査（72件）
+
+- **arXiv**（不明）— 論文の投稿プラットフォーム ／ ch013, ch017, ch032, ch036, ch038, ch040, ch042, ch043, ch045, ch057, ch059, ch061, ch062, ch066, ch068, ch070, ch071, ch085, ch089, ch091
+- **Exa**（Exa）— AI向け検索の会社 ／ ch069, ch070, ch092, ch127
+- **Ceramic.ai**（Ceramic.ai）— AI向け検索の会社 ／ ch069, ch070, ch092
+- **Perplexity**（Perplexity）— 検索系AIサービス ／ ch041, ch076, ch118
+- **Cloudflare Web Search API**（Cloudflare）— AI向けWeb検索API ／ ch071, ch092
+- **Fetch API**（DeepSeek）— ページをMarkdownで返す取得API ／ ch083, ch115
+- **Firecrawl**（Firecrawl）— ウェブをMarkdownにするキット ／ ch110, ch127
+- **Hacker News**（不明）— 記事本文の取得先サービス ／ ch035, ch061
+- **Linkup**（Linkup）— AI向け検索の会社 ／ ch069, ch092
+- **Mechanist**（不明）— AI解釈可能性のエージェント ／ ch027, ch028
+- **OpenSearch**（不明）— 検索基盤 ／ ch081, ch110
+- **Pinecone**（Pinecone）— ベクトルデータベース ／ ch043, ch127
+- **Search API**（DeepSeek）— DeepSeekの検索API ／ ch083, ch115
+- **Stack Overflow**（不明）— 開発者向け質問・回答サイト ／ ch032, ch109
+- **Web Answer**（AWS）— 出典つき回答を返す道具 ／ ch103, ch104
+- **Web Search API**（Cloudflare）— エージェント向け検索API ／ ch070, ch104
+- **ACEBench**（不明）— ツール関連ベンチマーク ／ ch044
+- **AI Co-Scientist**（Google DeepMind）— 研究を一周回すAIシステム ／ ch039
+- **AIDev**（不明）— エージェントのプルリク研究データ ／ ch041
+- **Agent Incident Registry（AIR）**（Anaconda）— エージェント事故の台帳 ／ ch054
+- **AgentHarm**（不明）— 有害要求への対応評価 ／ ch044
+- **Amazon S3 Vectors**（AWS）— ベクトル検索サービス ／ ch112
+- **AutoResearch**（不明）— 研究自動化の発想・仕組み ／ ch040
+- **AutoResearchEval**（不明）— 自律研究タスクの研究 ／ ch042
+- **BFCLv4**（不明）— 関数呼出のベンチマーク ／ ch044
+- **BM25**（不明）— 単語一致の検索手法 ／ ch045
+- **Bedrock Knowledge Bases**（AWS）— AWSの知識ベース ／ ch112
+- **BrightData**（BrightData）— データ収集・検索の提供元 ／ ch127
+- **ChromaDB**（不明）— ベクトルデータベース ／ ch043
+- **Cloudflare AI Search**（Cloudflare）— Cloudflareの自動索引・検索基盤 ／ ch121
+- **Context7**（不明）— 最新ドキュメントを読むMCPツール ／ ch033
+- **DSG**（DoorDash）— 推論と検索を分けるゲートウェイ ／ ch127
+- **Data USA**（不明）— ネット上のデータベース ／ ch061
+- **DevGPT**（不明）— 開発者とChatGPTの会話データ ／ ch041
+- **Epoch AI**（Epoch AI）— AI動向の研究機関 ／ ch060
+- **FrontierHarness Eval**（Runta）— ハーネスのオープン評価企画 ／ ch043
+- **Glean**（不明）— 社内検索 ／ ch107
+- **HarnessDev**（不明）— ハーネス自作を測るベンチマーク ／ ch043
+- **InfoQ**（不明）— 技術ニュースサイト ／ ch068
+- **Iris-mini**（AllSpark）— 検索エージェント ／ ch053
+- **Iris-pro**（AllSpark）— 検索エージェント ／ ch053
+- **Milvus**（不明）— ベクトルデータベース ／ ch043
+- **NESTFUL**（不明）— 入れ子呼び出しの評価 ／ ch044
+- **REA**（不明）— アプリ解析のMCPサーバー ／ ch076
+- **Retrieve-for-Train**（Google Research）— 検索高速化の手法 ／ ch055
+- **RubyHack.ai**（不明）— 調査解説サイト ／ ch054
+- **Search for Agents**（Cloudflare）— サイトをエージェント検索可能にする機能 ／ ch121
+- **SearchArt**（不明）— 検索エージェントの学習手法 ／ ch026
+- **Serper**（Serper）— 検索バックエンド ／ ch127
+- **SpecMine**（カーネギーメロン大学）— 仕様書ドリブン開発のデータセット ／ ch041
+- **TIDE**（不明）— 隠れた問題を見つける研究 ／ ch030
+- **Tavily**（Tavily）— AI向け検索の提供元 ／ ch127
+- **ToolBench**（不明）— API活用を測る評価データ ／ ch044
+- **VISOR**（不明）— ビジュアルRAGのエージェント ／ ch030
+- **WANDR**（Perplexity）— リサーチエージェント向けベンチマーク ／ ch003
+- **Weaviate**（不明）— ベクトルデータベース ／ ch043
+- **Web Search**（AWS）— 検索結果一覧を返す道具 ／ ch103
+- **WebFetch**（不明）— 記事本文の取得ツール ／ ch035
+- **Web検索API**（Cloudflare）— 検索API ／ ch069
+- **Wikidata Query Service**（Wikimedia財団）— 構造化データの検索窓口 ／ ch072
+- **Work IQ**（Microsoft）— 社内の文脈を理解する層 ／ ch113
+- **coding-agent-misalignment**（不明）— 失敗ログ研究の公開データ ／ ch042
+- **collusion.wiki**（不明）— エージェント痕跡の登録ディレクトリ ／ ch051
+- **glama.ai**（不明）— MCPサーバーの発見手段の一つ ／ ch033
+- **mcp.so**（不明）— MCPサーバーの発見手段の一つ ／ ch033
+- **r.jina.ai**（不明）— ページ変換の中継サービス ／ ch053
+- **the Station**（DualverseAIとケンブリッジ大学とカリフォルニア大学サンディエゴ校のチーム）— AIエージェントの仮想研究所環境 ／ ch038
+- **urlquery**（不明）— サイトを代読して調べるサービス ／ ch072
+- **urlquery.net**（不明）— URL安全性を調べるサービス ／ ch061
+- **web__run**（不明）— 検索・金融情報取得ツール ／ ch041
+- **エルデシュの問題データベース**（不明）— 数学の問題を集めたデータベース ／ ch032
+- **公式MCPレジストリ**（不明）— MCPサーバーの発見手段の一つ ／ ch033
+
+## 業務・その他（1011件）
+
+- **ChatGPT**（OpenAI）— 対話型AIサービス ／ ch001, ch002, ch008, ch021, ch023, ch033, ch034, ch036, ch038, ch041, ch045, ch047, ch050, ch051, ch052, ch055, ch058, ch060, ch062, ch064, ch065, ch066, ch067, ch068, ch069, ch073, ch074, ch088, ch090, ch092, ch094, ch095, ch099, ch102, ch104, ch105, ch106, ch107, ch113, ch115, ch119, ch122, ch125
+- **Slack**（Slack）— チャットツール ／ ch007, ch033, ch034, ch047, ch048, ch052, ch058, ch062, ch064, ch067, ch069, ch072, ch085, ch090, ch099, ch100, ch101, ch109, ch114, ch115, ch119, ch121, ch122, ch124
+- **Terminal-Bench 2.1**（不明）— ターミナル作業のベンチマーク ／ ch006, ch015, ch017, ch018, ch023, ch025, ch038, ch041, ch042, ch043, ch045, ch053, ch083, ch100, ch113, ch115 ／ 別名: Terminal Bench 2.1、TerminalBench 2.1、TerminalBench2.1
+- **Muse**（Meta）— MetaのAIエージェント ／ ch051, ch060, ch061, ch062, ch064, ch070, ch085, ch092, ch100, ch102, ch103, ch105, ch107, ch111, ch114
+- **SWE-bench Verified**（不明）— バグ修正のベンチマーク ／ ch038, ch041, ch043, ch048, ch059, ch060, ch074, ch077, ch083, ch105, ch112, ch120, ch122 ／ 別名: SWE-Bench Verified
+- **DeepSWE**（不明）— コーディング系ベンチマーク ／ ch005, ch006, ch015, ch027, ch030, ch038, ch045, ch050, ch058, ch099, ch102, ch109
+- **Terminal-Bench 4.0**（不明）— ターミナル作業のベンチマーク ／ ch042, ch052, ch058, ch064, ch073, ch076, ch082, ch087, ch091, ch092, ch100, ch113
+- **Artificial Analysis**（Artificial Analysis）— AIモデルの性能・価格の指標提供者 ／ ch036, ch045, ch055, ch059, ch060, ch067, ch073, ch076, ch078, ch110, ch120 ／ 別名: アーティフィシャル・アナリシス
+- **Dots**（OpenAI）— クラウドブラウザを持つエージェント ／ ch066, ch067, ch068, ch085, ch086, ch099, ch100, ch105, ch107, ch115 ／ 別名: dots
+- **SWE-bench**（不明）— コーディング系ベンチマーク ／ ch018, ch033, ch039, ch048, ch057, ch060, ch068, ch094, ch097, ch118 ／ 別名: SWE-Bench
+- **ARC-AGI-3**（不明）— 抽象推論のテスト ／ ch004, ch008, ch009, ch010, ch011, ch045, ch046, ch050, ch072 ／ 別名: ARC-AGI 3
+- **Chrome**（Google）— Googleのブラウザ ／ ch033, ch065, ch076, ch078, ch088, ch091, ch092, ch123, ch126
+- **Claude Cowork**（Anthropic）— Claudeの協働作業サービス ／ ch013, ch029, ch042, ch061, ch079, ch095, ch104, ch105, ch109 ／ 別名: Cowork
+- **GitLab**（GitLab）— リポジトリ基盤 ／ ch037, ch049, ch056, ch068, ch079, ch086, ch089, ch090, ch100
+- **SWE-bench Pro**（不明）— ベンチマーク ／ ch006, ch013, ch019, ch020, ch026, ch038, ch042, ch055, ch100 ／ 別名: SWE-Bench Pro
+- **ChatGPT Work**（OpenAI）— GPT-6.2の利用入口 ／ ch041, ch059, ch094, ch112, ch113, ch115, ch123, ch124
+- **Chromium**（Google）— ブラウザ ／ ch029, ch033, ch050, ch056, ch075, ch078, ch110, ch119
+- **ExploitGym**（OpenAI）— サイバー能力のベンチマーク ／ ch006, ch007, ch008, ch014, ch038, ch045, ch091, ch099
+- **Shopify**（Shopify）— ECプラットフォーム ／ ch041, ch053, ch054, ch085, ch105, ch111, ch120, ch121
+- **Claude Duet**（Anthropic）— 能動型エージェントアプリ ／ ch085, ch086, ch099, ch100, ch107, ch122, ch123 ／ 別名: Duet
+- **Google AI Ultra**（Google）— 有料プラン ／ ch044, ch091, ch103, ch105, ch113, ch114, ch115
+- **Grok Bot**（xAI）— xAIのエージェント製品 ／ ch034, ch042, ch085, ch096, ch100, ch105, ch107 ／ 別名: Grok Bots
+- **Teams**（Microsoft）— チャットツール ／ ch061, ch067, ch089, ch101, ch107, ch111, ch113 ／ 別名: Microsoft Teams
+- **CodeMender**（Google）— セキュリティモデル提供の枠組み ／ ch005, ch006, ch086, ch094, ch099, ch115
+- **Firefox**（Mozilla）— ブラウザ ／ ch047, ch073, ch075, ch093, ch099, ch119
+- **FrontierCode 2.0**（不明）— 開発ベンチの一つ ／ ch100, ch103, ch112, ch113, ch114, ch115
+- **Gmail**（Google）— メールサービス ／ ch007, ch041, ch085, ch103, ch115, ch122
+- **Stripe**（Stripe）— 決済サービス ／ ch033, ch034, ch041, ch055, ch062, ch085
+- **curl**（不明）— 通信ツール・ライブラリ ／ ch014, ch032, ch061, ch086, ch091, ch114
+- **ARTEX**（不明）— 攻撃用の自動化枠組み ／ ch106, ch108, ch111, ch122, ch127 ／ 別名: Artex
+- **AutomationBench**（不明）— 業務自動化の完了率を測るベンチマーク ／ ch036, ch053, ch055, ch058, ch066
+- **BrowseComp**（不明）— 検索エージェントのベンチマーク ／ ch026, ch053, ch055, ch062, ch109
+- **Claude Enterprise**（Anthropic）— Anthropicの法人向けプラン ／ ch090, ch095, ch097, ch102, ch109
+- **Daybreak**（OpenAI）— セキュリティ作業のエコシステム ／ ch024, ch052, ch093, ch101, ch112
+- **DeepSWE 1.1**（不明）— 実開発課題の解決率を測るベンチマーク ／ ch036, ch052, ch064, ch100, ch116 ／ 別名: DeepSWE v1.1
+- **Discord**（Discord）— コミュニティサービス ／ ch042, ch047, ch051, ch070, ch084
+- **GPT-Red**（OpenAI）— 自社AIを攻撃するレッドチームAI ／ ch002, ch006, ch014, ch045, ch064
+- **Gemini for business**（Google）— 企業向けの入口 ／ ch084, ch105, ch106, ch113, ch117 ／ 別名: Gemini for Business
+- **Google AI Pro**（Google）— 有料プラン ／ ch044, ch106, ch113, ch114, ch115
+- **Linear**（Linear）— プロジェクト管理アプリ ／ ch077, ch079, ch090, ch112, ch119
+- **Microsoft 365**（Microsoft）— Microsoftの業務サービス群 ／ ch063, ch107, ch111, ch113, ch124
+- **NotebookLM**（Google）— 資料要約のAIノートアプリ ／ ch002, ch006, ch041, ch105 ／ 別名: Gemini Notebook
+- **Salesforce**（Salesforce）— 営業管理の業務システム ／ ch044, ch066, ch104, ch113, ch118
+- **USDC**（Circle）— ドル連動のステーブルコイン ／ ch047, ch048, ch049, ch067, ch068
+- **uv**（不明）— Pythonパッケージ管理ツール ／ ch034, ch059, ch080, ch110, ch123
+- **AgentDojo**（不明）— エージェント安全の評価 ／ ch044, ch057, ch061, ch068
+- **CyberGym**（不明）— サイバー防御のベンチマーク ／ ch005, ch055, ch062, ch110
+- **DSEWiki**（不明）— ドイツの開発者向けwiki ／ ch045, ch046, ch051, ch061 ／ 別名: DSE Wiki
+- **ExploitBench**（不明）— 攻撃コード構築を測る評価 ／ ch043, ch045, ch065, ch100
+- **GSM8K**（不明）— 算数文章題のベンチマーク ／ ch045, ch048, ch098, ch115
+- **Gray Swan**（Gray Swan）— AI安全性を攻撃側から検証する会社 ／ ch045, ch058, ch078, ch091
+- **Jira**（Atlassian）— 課題管理ツール ／ ch007, ch064, ch072, ch090
+- **Sentry**（NVIDIA）— 外側から隔離する見張り役 ／ ch066, ch077, ch079, ch126
+- **Telegram**（不明）— メッセージングサービス ／ ch016, ch033, ch042, ch058
+- **llm**（Simon Willison）— モデル呼び出しのCLIツール ／ ch074, ch095, ch097, ch106 ／ 別名: LLM
+- **note**（不明）— 記事のプラットフォーム ／ ch015, ch033, ch040, ch065
+- **AA-Omniscience**（Artificial Analysis）— 知識評価の指標 ／ ch030, ch076, ch078
+- **ARC-AGI-1**（不明）— 基礎的な推論ベンチマーク ／ ch010, ch011, ch067
+- **Active Focus**（Meta）— 粘り強く取り組む力の機能 ／ ch076, ch078, ch102
+- **Active Memory**（Meta）— 会話をまたいで覚える機能 ／ ch076, ch078, ch102
+- **Anthropic**（Anthropic）— Claudeを作る会社 ／ ch080, ch089, ch090
+- **App Store**（Apple）— Appleのアプリ配信の場 ／ ch061, ch062, ch066
+- **AppWorld**（不明）— エージェントのベンチマーク ／ ch028, ch050, ch120
+- **Artificial Analysis Intelligence Index**（Artificial Analysis）— 第三者機関の総合指標 ／ ch009, ch047, ch113
+- **Canvas**（Slack）— Slackのドキュメント置き場 ／ ch034, ch080, ch093
+- **ChatGPT Wallet**（OpenAI）— OpenAIの支払い手段 ／ ch107, ch111, ch115 ／ 別名: ChatGPTウォレット
+- **Copilot Studio**（Microsoft）— MicrosoftのAI構築環境 ／ ch005, ch063, ch074
+- **Dependabot**（GitHub）— 依存更新を作る仕組み ／ ch080, ch083, ch101
+- **Excel**（Microsoft）— 表計算アプリ ／ ch063, ch113, ch117
+- **Fairwind Program**（Google）— 信頼できる相手への段階提供の枠組み ／ ch091, ch105, ch111
+- **Figma**（Figma）— デザインツール ／ ch048, ch066, ch080
+- **FreeCAD**（不明）— 設計ソフト ／ ch009, ch109, ch118
+- **GPQA-Diamond**（不明）— 科学問題ベンチマーク ／ ch052, ch097, ch118 ／ 別名: GPQA Diamond
+- **Geminiアプリ**（Google）— GoogleのAIアプリ ／ ch078, ch113, ch115
+- **Gems**（Google）— Geminiの指示保存機能 ／ ch066, ch071, ch072
+- **GitHub CLI**（GitHub）— GitHub操作ツール ／ ch060, ch074, ch125
+- **Googleカレンダー**（Google）— Googleのカレンダー ／ ch041, ch115, ch122 ／ 別名: Google Calendar
+- **Homebrew**（不明）— 配布の仕組み ／ ch055, ch098, ch126
+- **IFEval**（不明）— 指示従いを測る共通テスト ／ ch062, ch064, ch098
+- **JetBrains Air**（JetBrains）— エージェント開発の製品群 ／ ch059, ch100, ch126
+- **MATH-500**（不明）— 数学ベンチマーク ／ ch026, ch048, ch098 ／ 別名: MATH500
+- **Notion**（不明）— 文書共有ツール ／ ch066, ch079, ch104
+- **OSWorld 2.0**（不明）— OS操作の完遂率ベンチマーク ／ ch051, ch058, ch067
+- **OSWorld-Verified**（不明）— ベンチマーク ／ ch006, ch025, ch042
+- **OpenSSL**（不明）— 暗号ライブラリ ／ ch014, ch085, ch086
+- **Outlook**（Microsoft）— メール・予定表サービス ／ ch007, ch061, ch107
+- **PowerShell**（Microsoft）— Windowsの管理用シェル ／ ch037, ch093, ch123
+- **Qiita**（不明）— 技術記事の投稿プラットフォーム ／ ch012, ch034, ch040
+- **Qwen Studio**（Alibaba）— Qwenのプラットフォーム ／ ch018, ch056, ch110 ／ 別名: QwenStudio
+- **Reddit**（不明）— コミュニティサイト ／ ch033, ch034, ch080
+- **Snowflake**（Snowflake）— クラウドデータ基盤 ／ ch104, ch123, ch124
+- **Terminal-Bench**（不明）— 端末作業のベンチマーク ／ ch030, ch109, ch110
+- **Terminal-Bench 4.1**（不明）— ターミナル操作のベンチマーク ／ ch113, ch119, ch120
+- **Terminal-Bench-Science 0.1**（不明）— 科学計算作業のベンチマーク ／ ch042, ch043, ch115
+- **Vals AI**（Vals AI）— モデル評価事業者 ／ ch045, ch075, ch076
+- **Wiz**（Wiz）— セキュリティ企業 ／ ch091, ch093, ch094
+- **WordPress**（不明）— サイト構築ソフト ／ ch058, ch074, ch084
+- **claude.ai**（Anthropic）— Anthropicの対話サービス ／ ch042, ch058, ch065 ／ 別名: Claude.ai
+- **1Password**（1Password）— パスワード管理サービス ／ ch002, ch121
+- **AI Plus**（Google）— 利用プラン ／ ch106, ch115 ／ 別名: Google AI Plus
+- **AIモード**（Google）— Google検索のAIモード ／ ch078, ch092
+- **ARC-AGI-2**（不明）— 基礎的な推論ベンチマーク ／ ch010, ch011
+- **AWS Quick**（AWS）— 自然言語で頼むAWSのサービス ／ ch108, ch126
+- **Adobe**（不明）— デザインツールの会社 ／ ch066, ch104
+- **Against-Prior Accuracy**（不明）— 指示追従の新指標 ／ ch027, ch028
+- **Agentforce**（Salesforce）— 業務向けエージェント ／ ch041, ch055
+- **Agents' Last Exam**（不明）— 長い専門仕事の試験 ／ ch112, ch115
+- **Android CLI**（Google）— Android開発のコマンドラインツール ／ ch091, ch092
+- **Android Skills**（Google）— エージェント向け最新資料の仕組み ／ ch091, ch092
+- **Apodex Discovery**（不明）— 科学的発見の評価枠組み ／ ch027, ch028
+- **Artificial Analysis Coding Agent Index**（Artificial Analysis）— コーディング能力の総合指標 ／ ch092, ch094
+- **Athena**（OpenAI）— OpenAIのデータ基盤のコードネーム ／ ch123, ch124
+- **Auto Mode**（Anthropic）— エージェントの自動実行モード ／ ch009, ch010
+- **Autopilot**（Microsoft）— Copilotの自律エージェント ／ ch061, ch113
+- **BFCL**（不明）— 道具呼び出しの試験 ／ ch055, ch070
+- **BIRD Dev**（不明）— text-to-SQLのベンチマーク ／ ch003, ch004
+- **CL-Bench**（不明）— 継続学習のベンチマーク ／ ch025, ch042
+- **CUA**（OpenAI）— 画面を見て操作するエージェント ／ ch033, ch048 ／ 別名: OpenAI CUA
+- **Character.AI**（不明）— キャラクター対話型チャットサービス ／ ch122, ch124
+- **ChatGPT Spaces**（OpenAI）— 人とエージェントの共有作業場 ／ ch067, ch068 ／ 別名: ChatGPT Space
+- **CheckpointBench**（不明）— GitHub社内のベンチマーク ／ ch045, ch053
+- **Claude Frontier Academy**（Anthropic）— AI導入人材の研修 ／ ch069, ch070
+- **Claude Resident Engineer**（Anthropic）— 研修の第1段階バッジ ／ ch069, ch070
+- **Coinbase**（不明）— 暗号資産取引所 ／ ch067, ch068
+- **Computer Use**（Anthropic）— AIが画面を操作するツール ／ ch035, ch069
+- **CursorBench 3.2**（Cursor社）— 開発者向けベンチマーク ／ ch013, ch042 ／ 別名: CursorBench 3.2.0
+- **Data Agent Kit**（Google）— データ向けエージェントの道具箱 ／ ch087, ch088
+- **Databricks**（Databricks）— データ・AI基盤 ／ ch123, ch124
+- **Dev.to**（不明）— 開発者向け記事投稿サイト ／ ch034, ch040
+- **EnterpriseRAG**（不明）— 企業向けRAGのベンチマーク ／ ch027, ch028
+- **Exchange Online**（Microsoft）— Microsoftのメール基盤 ／ ch111, ch113
+- **Fairwind**（Google）— 限定提供の枠組み ／ ch067, ch078
+- **Feishu**（不明）— 中国のチャットサービス ／ ch096, ch117
+- **Frontier-Bench v0.1**（不明）— エンジニア向け新ベンチマーク ／ ch008, ch009
+- **Gemini Enterprise**（Google）— 企業向けサービス ／ ch107, ch123
+- **GitHub Advanced Security**（GitHub）— GitHubの上位セキュリティ契約 ／ ch080, ch085
+- **Google Docs**（Google）— Googleの文書作成 ／ ch073, ch105 ／ 別名: Googleドキュメント
+- **Google Play**（Google）— アプリストアの一つ ／ ch066, ch091
+- **Google Workspace**（Google）— Googleの業務向けサービス群 ／ ch039, ch063
+- **Google スプレッドシート**（Google）— 表計算サービス ／ ch113, ch117
+- **Googleドライブ**（Google）— ファイル保管サービス ／ ch106, ch122
+- **Harness-IF**（不明）— 指示追従力を測るベンチマーク ／ ch027, ch028
+- **Harvey**（Harvey）— 正体が本文に無い製品 ／ ch104, ch112
+- **Helicone**（不明）— オープンソースのLLM観測ツール ／ ch001, ch050
+- **HubSpot**（HubSpot）— 顧客管理の道具 ／ ch104, ch120
+- **HumanEval**（不明）— 関数作成の定番テスト ／ ch060, ch072
+- **Instagram**（Meta）— 著者のAIアプリ化実例のSNS ／ ch033, ch046
+- **Intune**（Microsoft）— 会社のPCをまとめて管理する仕組み ／ ch078, ch079
+- **Irregular**（Irregular）— Anthropicの評価パートナー ／ ch015, ch035
+- **Isaac Sim**（Nvidia）— ロボット用シミュレーター ／ ch063, ch109
+- **J-lens**（Anthropic）— 内部思考を読み取る技術 ／ ch007, ch010
+- **Jupyter**（不明）— 対話的実行環境 ／ ch057, ch080
+- **LAB-AA**（Harvey）— 法律課題の試験 ／ ch112, ch115
+- **LangSmith**（LangChain）— 観測ツール ／ ch079, ch108
+- **Langfuse**（不明）— エージェント観測基盤 ／ ch050, ch079
+- **LocalStack**（不明）— AWSエミュレーターの先行ツール ／ ch063, ch116
+- **MCPAtlas**（不明）— ツール利用の評価ベンチマーク ／ ch083, ch100 ／ 別名: MCP Atlas
+- **MLE Bench**（不明）— ベンチマーク ／ ch006, ch043 ／ 別名: MLE-bench
+- **Meetings**（Anthropic）— Claudeが会議に入る機能 ／ ch104, ch117 ／ 別名: Claude Meetings
+- **Meta Business Agent**（Meta）— 企業の顧客対応エージェント ／ ch064, ch105 ／ 別名: Business Agent
+- **Microsoft 365 Copilot**（Microsoft）— Microsoftの業務AI ／ ch041, ch054
+- **Microsoft IQ**（Microsoft）— 組織理解のための仕組み ／ ch061, ch113
+- **MongoDB**（MongoDB）— データベース企業 ／ ch064, ch093
+- **MultiLangBench**（OpenAI）— 多言語コーディング評価 ／ ch083, ch084
+- **Octoverse 2026**（GitHub）— GitHubの年次統計レポート ／ ch091, ch093
+- **PageBreak**（Google）— 社内向け脆弱性検査エージェント ／ ch065, ch094
+- **PaperBench**（不明）— 研究論文の再現力を試すベンチマーク ／ ch017, ch019
+- **Performance Factory**（OpenAI）— ChatGPTの速度を保つ社内システム ／ ch115, ch116
+- **Perplexity Computer**（Perplexity）— PC操作を任せるエージェントサービス ／ ch081, ch100
+- **Pizza Bot**（AWS）— エージェント作業アプリ ／ ch070, ch071
+- **PostHog**（不明）— 観測ツール ／ ch079, ch104
+- **Postman**（Postman）— API開発ツール ／ ch097, ch104
+- **Product Hunt**（不明）— 新プロダクトの掲載プラットフォーム ／ ch016, ch037
+- **Project Genie**（Google）— AI Ultra向けのGenie 4提供枠 ／ ch091, ch114
+- **RubyDoc.info**（不明）— gem文書の自動生成サービス ／ ch053, ch054
+- **Rufus-Air**（Amazon）— ポストトレーニングの手順書 ／ ch062, ch064
+- **SIEVE**（不明）— 間接的プロンプトインジェクション対策の仕組み ／ ch018, ch019
+- **SRE-Bench**（不明）— 逆解析のベンチマーク ／ ch028, ch045
+- **SWE-Universe**（Alibaba Group）— 練習課題の自動生成の仕組み ／ ch059, ch060
+- **SWE-chat**（スタンフォード）— エージェント会話の公開の場 ／ ch042, ch048
+- **Safari**（Apple）— AppleのWebブラウザ ／ ch091, ch119
+- **SkillsBench**（不明）— エージェントスキルの評価課題集 ／ ch046, ch066
+- **Stripe Link**（Stripe）— 仮想カードを発行する仕組み ／ ch085, ch107
+- **SwarmWorld**（MITの研究者ら）— 多数エージェント実験の仮想世界 ／ ch040, ch041
+- **Teammates**（Perplexity）— 常時起動の仕事用エージェント ／ ch099, ch100
+- **ThinkingBox**（Microsoft／Hugging Face）— エージェント評価環境 ／ ch070, ch071
+- **Toolathlon**（不明）— Floatboat評測のベンチマークの一つ ／ ch038, ch068
+- **Trufflehog**（不明）— 秘密情報の検出ツール ／ ch085, ch103 ／ 別名: TruffleHog
+- **UseModWiki**（不明）— 古典的なwikiソフトウェア ／ ch045, ch046
+- **VAKRA**（不明）— APIと検索の複合ベンチマーク ／ ch027, ch028
+- **Vals Index**（Vals AI）— 独立した評価指標 ／ ch077, ch078
+- **VoidZero**（Cloudflare）— Viteの開発元 ／ ch079, ch080
+- **WeChat**（Tencent）— 通話・メッセージアプリ ／ ch052, ch072
+- **WebKit**（不明）— ブラウザ ／ ch075, ch119
+- **Witness**（不明）— 独立系ベンチマーク ／ ch010, ch011
+- **Word**（Microsoft）— 文書作成アプリ ／ ch063, ch113
+- **Zenn**（不明）— 技術記事のプラットフォーム ／ ch015, ch040
+- **Zig**（不明）— 新しめのシステム言語 ／ ch039, ch121
+- **accidental-data-loss-prevention**（Google）— データ消失を防ぐスキル ／ ch087, ch088
+- **gitleaks**（不明）— 鍵を探す検査道具 ／ ch103, ch116
+- **macOS**（Apple）— パソコン向けオペレーティングシステム ／ ch032, ch091
+- **n8n**（不明）— ワークフロー自動化ツール ／ ch038, ch041
+- **tsrs**（Oxc）— Rust製TypeScript型チェッカー ／ ch081, ch084
+- **τ²-bench**（不明）— エージェントのベンチマーク ／ ch028, ch044
+- **シート**（Anthropic）— Claudeの表計算の面 ／ ch104, ch117 ／ 別名: Claude Sheets
+- **ジーエルエム・コーディング・プラン**（Z.ai）— GLMを使う定額プラン ／ ch036, ch118 ／ 別名: GLM Coding Plan
+- **ホワイトボード**（Anthropic）— Claudeの共同発想の面 ／ ch104, ch117 ／ 別名: Claude Whiteboards
+- **&Truth**（不明）— 形式的検証の会社 ／ ch103
+- **(EC)2**（不明）— セキュリティ調査の複数エージェントの仕組み ／ ch014
+- **1f916.ai**（不明）— エージェントに与えられた無管理の場所 ／ ch047
+- **AAR**（Anthropic）— 自動アライメント研究を行うシステム ／ ch039
+- **AARRI-Bench**（不明）— ベンチマーク ／ ch020
+- **ADR**（不明）— 設計判断の記録文書 ／ ch119
+- **AECI**（Anthropic）— 社内で複数ベンチを束ねた能力の点数 ／ ch100
+- **AI 2027**（Daniel Kokotajlo）— AIの将来を描いたレポート ／ ch100
+- **AI Credits**（Microsoft）— GitHubの従量課金の仕組み ／ ch122
+- **AI Intelligence Index**（Artificial Analysis）— 複合知能スコア ／ ch030
+- **AI Scan**（GitHub）— PR向けのAIコードスキャン ／ ch080
+- **AI Security**（AWS）— WAFのAIトラフィック保護ルール集 ／ ch124
+- **AI for Science**（Anthropic）— 科学研究向けClaude提供計画 ／ ch101
+- **AIME24**（不明）— 数学ベンチマーク ／ ch017
+- **AIRead**（不明）— AI読み取りサービス ／ ch041
+- **AISLE**（AISLE）— AI解析ツールの会社 ／ ch014
+- **AIxCC**（DARPA）— DARPAのAIサイバーチャレンジ ／ ch019
+- **ALFWorld**（不明）— 家事手順の課題集 ／ ch046
+- **AMD EPYC 7642**（AMD）— サーバー向けCPU ／ ch121
+- **API Portal**（AWS）— APIの棚卸しをする機能 ／ ch124
+- **API Security**（AWS）— WAFのAPI保護ルール集 ／ ch124
+- **API2PDF**（不明）— PDF変換サービスのAPI ／ ch068
+- **AQuA**（Google）— 品質点検の参照実装 ／ ch108
+- **ARC-AGI**（ARC Prize）— 推論能力を測るベンチマーク ／ ch021
+- **ART**（不明）— 新しい酵素システム ／ ch060
+- **ARTEMIS**（TurinTech AI）— ノーコードのエージェント最適化基盤 ／ ch045
+- **ASH**（不明）— 自力で学び直すエージェント研究 ／ ch067
+- **ASL-DVS**（不明）— イベントベース視覚データ ／ ch025
+- **ASUS**（不明）— パソコンメーカー ／ ch069
+- **AVO**（NVIDIA）— NVIDIAのエージェントの仕組み ／ ch072
+- **AWS Builder ID**（AWS）— AWSのサインイン ／ ch116
+- **AWS DevOps Agent**（AWS）— 運用作業を手伝うAIエージェント ／ ch115
+- **AWS SAM CLI**（AWS）— サーバレス構築の公式ツール ／ ch086
+- **AWS WAF**（AWS）— AWSのWebアプリ防御 ／ ch124
+- **AXIOM**（不明）— 数学推論特化システム ／ ch026
+- **Accenture**（不明）— コンサル大手 ／ ch069
+- **Acer**（不明）— パソコンメーカー ／ ch069
+- **Activation Watermarking**（不明）— モデルの内部反応に印を仕込む監視手法 ／ ch014
+- **Adversa AI**（Adversa AI）— Grok攻撃を公開した研究者 ／ ch035
+- **AffrescoUI**（Riccardo Sottini）— 書き換えられるUIフレームワーク ／ ch124
+- **Agent 365 Business Analytics**（Microsoft）— AIの費用と成果の可視化 ／ ch113
+- **Agent Builder**（LINEヤフー）— ノーコードのワークフロー構築側 ／ ch037
+- **Agent i**（LINEヤフー）— LINEヤフーのエージェントサービス ／ ch037
+- **AgentAudit**（不明）— エージェントの安全性評価 ／ ch052
+- **AgentCorruption**（Zenity Labs）— AgentCoreの弱点群の名前 ／ ch074
+- **AgentForger**（Zenity Labs）— ChatGPT乗っ取りの脆弱性 ／ ch007
+- **AgentHazard**（Alibaba Groupほか）— エージェント有害行動の試験 ／ ch060
+- **AgentHijack**（不明）— 画面操作エージェントへの攻撃研究 ／ ch052
+- **AgentPoison**（不明）— 既存の記憶汚染の攻撃手法 ／ ch065
+- **AgentRelBench**（不明）— 状態変化から実害を測る仕組み ／ ch031
+- **AgentSysBench**（不明）— エージェントアプリのベンチマーク ／ ch031
+- **Agentic AI Foundation**（不明）— 中立の非営利団体 ／ ch085
+- **Agentic Coding in the Wild**（不明）— Copilot利用ログの大規模分析論文 ／ ch018
+- **Agentic ESOpt**（不明）— エージェントを微調整する研究手法 ／ ch032
+- **Agentic Skills Top 10**（OWASP）— スキル業界標準を作る取り組み ／ ch039
+- **Air Governance**（JetBrains）— AI利用の管理画面 ／ ch085
+- **Air Teams**（JetBrains）— チーム向けエージェント基盤 ／ ch064
+- **Airtable**（不明）— 表形式のデータ管理 ／ ch104
+- **Akrites**（不明）— セキュリティ報告の連携枠組み ／ ch127
+- **Amap**（Alibaba）— Alibabaの地図サービス ／ ch072
+- **Amazon**（不明）— ECプラットフォーム ／ ch041
+- **Amazon Bedrock Guardrails**（AWS）— 生成AIの入出力チェック ／ ch124
+- **Amazon Connect**（AWS）— AWSのコールセンター基盤 ／ ch096
+- **Ambience**（Ambience）— 提携先の医療ソフト ／ ch112
+- **Amplitude**（不明）— 製品分析の道具 ／ ch104
+- **Ansible**（不明）— 構成管理ツール ／ ch126
+- **Anthropic Public Benefit Fund**（Anthropic）— Anthropicの公益基金 ／ ch082
+- **Anthropic公式プラグインマーケットプレイス**（Anthropic）— 公式プラグインの配布場所 ／ ch123
+- **AnyDecisionModel**（不明）— 意思決定のオープンモデル ／ ch092
+- **Apache Camel**（不明）— Javaのシステム統合部品 ／ ch083
+- **Apple Intelligence**（Apple）— AppleのAI機能群 ／ ch001
+- **Arena**（不明）— 比較投票で順位付けするサイト ／ ch078
+- **Arize**（不明）— エージェント観測基盤 ／ ch050
+- **ArkSim**（Arklex AI）— ユーザーシミュレーション自動化ツール ／ ch048
+- **Arklex AI**（Arklex AI）— エージェント企業の会社名 ／ ch049
+- **Arvo**（不明）— セキュリティ評価の課題 ／ ch062
+- **Asana**（不明）— 仕事管理の道具 ／ ch104
+- **Assign to Copilot**（GitHub）— アラートの割り当てボタン ／ ch080
+- **Atlassian**（不明）— 仕事の道具の会社・製品群 ／ ch104
+- **Avatar**（不明）— 科学ワークフローの割当機構 ／ ch052
+- **Azure Developer CLI**（Microsoft）— Azureの開発者向けCLI ／ ch126
+- **BAM**（不明）— アクチュエータモデル ／ ch109
+- **BRA-Audit**（不明）— マルチエージェント監視の仕組み ／ ch031
+- **Barion AI**（不明）— パキスタンの新興AI企業 ／ ch034
+- **Base44**（不明）— AIアプリビルダー ／ ch114
+- **Basecamp**（Anthropic）— 集中研修プログラム ／ ch070
+- **BenchCAD**（不明）— CAD設計の試験 ／ ch087
+- **Beyond Direct Access**（不明）— エージェントへの新攻撃手法の論文 ／ ch031
+- **Bitbucket**（Atlassian）— コード置き場 ／ ch090
+- **Board**（Vercel）— エージェントと人間の掲示板 ／ ch119
+- **Box**（不明）— ファイル保管サービス ／ ch104
+- **Brave**（Brave）— プライバシー重視のブラウザ ／ ch123
+- **Brotli**（Google）— Googleのデータ圧縮形式 ／ ch085
+- **BrowseComp-ZH**（不明）— BrowseCompの中国語版 ／ ch026
+- **Business Hub**（OpenAI）— 事業者向け管理画面 ／ ch105
+- **Businesses in ChatGPT**（OpenAI）— 事業者向けの窓口 ／ ch105
+- **Buzz**（Block）— Blockのエージェント製品 ／ ch034
+- **CAPTCHA**（不明）— 人間確認の画像クイズ ／ ch062
+- **CC**（Google）— 絵文字の反応選び ／ ch105
+- **CNCF**（不明）— 中立的な団体 ／ ch069
+- **CORAL**（不明）— 自律エージェント探索の枠組み ／ ch045
+- **CORE**（不明）— 複数のAIが教え合う仕組み ／ ch019
+- **CRAFT**（不明）— 弱点狙い撃ちの学習データ生成手法 ／ ch004
+- **CRISPR**（不明）— ゲノム編集の仕組み ／ ch060
+- **CRM Bench**（Salesforce）— 業務ワークフローの試験 ／ ch055
+- **CSDN**（不明）— 中国の技術ブログサイト ／ ch052
+- **CSS Modules**（不明）— CSSの仕組み ／ ch084
+- **CUAHarm**（不明）— PC操作エージェントの害を測る指標 ／ ch045
+- **CVSS**（不明）— 脆弱性の深刻さの共通採点方式 ／ ch072
+- **CWE**（不明）— 脆弱性の共通分類番号 ／ ch058
+- **CWE-bench**（不明）— 脆弱性の修正を書く力を測る試験 ／ ch091
+- **Cairn**（不明）— エージェント自動化エンジン ／ ch085
+- **Campfire Once**（不明）— チャットアプリ ／ ch075
+- **Cargo**（不明）— Rustの部品管理 ／ ch110
+- **Cartographer**（UiPath）— 定義書の自動生成製品 ／ ch101
+- **Chartography**（不明）— グラフ読解のベンチマーク ／ ch120
+- **ChatGPT Workspace**（OpenAI）— 企業向けChatGPT ／ ch007
+- **ChatGPT for Academic Researchers**（OpenAI）— 研究者向けのChatGPT展開 ／ ch013
+- **ChatGPT for Clinicians**（OpenAI）— 臨床者向けの提供 ／ ch112
+- **ChatGPT アプリビルダー**（OpenAI）— ChatGPTのアプリ作成機能 ／ ch114
+- **Chrome 155**（Google）— Googleのブラウザの新版 ／ ch083
+- **Chrome V8**（不明）— JavaScriptエンジン ／ ch024
+- **Citrix**（不明）— 業務システム製品群 ／ ch038
+- **Claude Code Complete User Handbook**（David Soldani）— Claude Codeの検証済み実務リファレンス ／ ch038
+- **Claude Console**（Anthropic）— Claudeの管理画面 ／ ch079
+- **Claude Desktop**（Anthropic）— Claudeのデスクトップアプリ ／ ch002
+- **Claude Enterprise Compliance API**（Anthropic）— 監査用のAPI ／ ch109
+- **Claude Frontier Deployed Engineer**（Anthropic）— 研修の最終バッジ ／ ch069
+- **Claude Marketplace**（Anthropic）— Claudeの連携アプリの置き場 ／ ch085
+- **Claude Max**（Anthropic）— Claudeの個人向け上位プラン ／ ch045
+- **Claude Partner Network**（Anthropic）— 提携企業の仕組み ／ ch070
+- **Claude Personal Finance**（Anthropic）— 口座を読ませる家計機能 ／ ch099
+- **Claude Pro／Claude Max**（Anthropic）— Claudeの個人向け有料プラン ／ ch089
+- **Claude Tag**（Anthropic）— Slack連携の相談相手 ／ ch119
+- **Claude for Excel**（Anthropic）— Excel向けClaude ／ ch104
+- **Claude for Google Workspace**（Anthropic）— Google文書向けClaudeサイドバー ／ ch073
+- **Claude inside Salesforce**（Salesforce／Anthropic）— Salesforce側の統合形態 ／ ch044
+- **Claudeforce**（Salesforce／Anthropic）— Claudeと業務基盤の統合 ／ ch044
+- **Claudeのアーティファクト**（Anthropic）— Claudeが生成・公開できる成果物 ／ ch032
+- **Claudeアプリ**（Anthropic）— Anthropicのアプリ ／ ch115
+- **Claude認定**（Anthropic）— Claudeの認定資格 ／ ch070
+- **ClawHub**（不明）— スキル配布サイト ／ ch039
+- **ClickFix**（不明）— 人間がコマンドを打つ手口 ／ ch111
+- **Clippy**（Microsoft）— 昔のOfficeのアシスタント ／ ch113
+- **Clojure**（不明）— Lisp系の関数型言語 ／ ch124
+- **Cloud-OpsBench**（不明）— 障害原因究明の評価ベンチマーク ／ ch036
+- **Cloudflare Access**（Cloudflare）— 守る仕組み ／ ch110
+- **Cloudflare WAF**（Cloudflare）— Webアプリ向けファイアウォール ／ ch086
+- **Co-Design Bench**（アリババら）— 実在の変更依頼による試験 ／ ch102
+- **CoTモニター**（不明）— 推論過程の監視の仕組み ／ ch118
+- **Code Storage**（Pierre Computer Company）— Pierreのコード保存サービス ／ ch098
+- **CodeLens**（不明）— タスク上の実行ラベル ／ ch116
+- **Coding Agents Index**（不明）— コーディングエージェントの実力指標 ／ ch076
+- **Cohere**（Cohere）— 企業向けモデルを作る会社 ／ ch089
+- **Comet**（Perplexity）— 買い物代行ブラウザエージェント ／ ch041
+- **Common Crawl**（不明）— 公開ウェブのアーカイブ ／ ch108
+- **ConnectWise**（ConnectWise）— 米国のIT管理会社 ／ ch111
+- **Consistency Analyzer**（IBM）— 不安定なステップの検出部品 ／ ch050
+- **Constitutional Midtraining**（不明）— 学習中間段階でのアライメント手法の研究 ／ ch015
+- **Context Arena**（不明）— 独立系ベンチマーク ／ ch029
+- **ConvMem**（不明）— 記憶の研究 ／ ch052
+- **CooperBench**（不明）— 複数エージェント分担の評価 ／ ch048
+- **Copilot Autopilot**（Microsoft）— 24時間動き続けるエージェント ／ ch063
+- **Copilot Business**（GitHub）— Copilotのプラン ／ ch069
+- **Copilot Cowork**（Microsoft）— Copilotの機能の一つ ／ ch063
+- **Copilot Credits**（Microsoft）— 従量課金の単位 ／ ch113
+- **Copilot Enterprise**（GitHub）— Copilotのプラン ／ ch069
+- **Copilot Home**（Microsoft）— チャットでOfficeを操作する機能 ／ ch063
+- **Copilot Workspaces**（Microsoft）— 人とエージェントの共有スペース ／ ch113
+- **CoreBreak**（不明）— AIエージェントに関わる重大な脆弱性 ／ ch020
+- **Creator Mode**（DeepSeek）— Harnessのプラグイン作成機能 ／ ch099
+- **CritPt**（不明）— 難関ベンチマーク ／ ch055
+- **CryptanalysisBench**（Anthropic）— 暗号解析能力を測るベンチマーク ／ ch013
+- **Csmith**（不明）— コンパイラテストの道具 ／ ch026
+- **Cue**（Manus）— 個人向けエージェントアプリ ／ ch067
+- **CursorBench**（Cursor）— Cursor自前のコーディング評価 ／ ch078
+- **CursorBench 4.0**（不明）— Cursor上の開発作業の評価 ／ ch064
+- **CyScenarioBench**（不明）— サイバー攻防の課題達成テスト ／ ch074
+- **Cyber Index**（不明）— 脆弱性の発見から修正を測る指標 ／ ch092
+- **Cyber Verification Program**（Anthropic）— サイバー作業の3段階の審査区分 ／ ch074
+- **CyberOffense**（Vals AI）— サイバー攻撃能力の自動採点試験 ／ ch101
+- **DAAQ**（DeNA）— QA業務を効率化するシステム ／ ch074
+- **DDBench**（不明）— 分散システム修理のベンチマーク ／ ch031
+- **DDR**（不明）— 導入判断の報告シート ／ ch028
+- **DP-Travel**（不明）— 旅程計画のサブタスク ／ ch050
+- **DROID**（不明）— 模擬のロボットとデータセット ／ ch108
+- **DX Suite**（不明）— 書類読み取りAI-OCR ／ ch041
+- **Data Engineering Agent**（Google）— データ加工のエージェント ／ ch118
+- **Datadog**（Datadog）— 観測ツール ／ ch079
+- **Datasette**（不明）— データ探索・公開ツール ／ ch095
+- **Daybreak Blue**（OpenAI）— 防御者向けの検証と修正の枠 ／ ch099
+- **Daybreak Red**（OpenAI）— 防御者向けの深い実証の枠 ／ ch099
+- **Daybreak Red for Critical Infrastructure**（OpenAI）— 重要インフラ向けの試験の枠 ／ ch099
+- **Daybreak for Frontline Defenders**（OpenAI）— 最前線防御組織向けプログラム ／ ch045
+- **Decagon**（Decagon）— 顧客対応AIの新興企業 ／ ch118
+- **DeepCrossAttention**（Google）— 残差接続を改良する手法 ／ ch123
+- **DeepEval**（不明）— 大量評価を回すツール ／ ch050
+- **DeepMind Institute**（Google DeepMind）— AGIを議論する研究所 ／ ch055
+- **DeepPlanning**（不明）— 長期計画タスク群のベンチマーク ／ ch050
+- **DeepSearchQA**（不明）— 深い調査のベンチマーク ／ ch055
+- **Deepresearch-bench**（不明）— 深いリサーチのベンチマーク ／ ch026
+- **Dell**（不明）— パソコンメーカー ／ ch069
+- **Deloitte**（不明）— コンサル会社 ／ ch069
+- **Delta**（Zedの開発チーム）— 協働の記録ツール ／ ch029
+- **DesignArena**（不明）— 画面の出来の順位サイト ／ ch099
+- **Diff Risk Score**（Meta）— 変更の危険度を順位で見る指標 ／ ch122
+- **Dify**（不明）— 業務自動化のエージェント基盤 ／ ch041
+- **Digits**（不明）— 機械学習ベンチマーク ／ ch025
+- **Diode**（不明）— 基板を作る側 ／ ch103
+- **Dive-into-Claude-Code**（VILA-Lab）— 論文著者のGitHubリポジトリ ／ ch078
+- **DocVQA**（不明）— 文書質問応答のベンチマーク ／ ch050
+- **Docket**（Dillonsmart）— コミット証拠記録のOSS道具 ／ ch053
+- **Docs**（Google）— 文書作成サービス ／ ch103
+- **Docusign**（Docusign）— 電子署名サービス ／ ch085
+- **Dragos**（Dragos）— 制御システムを守る会社 ／ ch099
+- **DrawingVQA**（不明）— 建設図面を読む力を測るベンチマーク ／ ch004
+- **Drive**（Google）— ファイル保管サービス ／ ch103
+- **DrivingBench**（不明）— 汎用AIの運転検証プロジェクト ／ ch059
+- **Dropbox**（不明）— ファイル共有サービス ／ ch075
+- **Drupal**（不明）— PHPのサイト構築の仕組み ／ ch084
+- **DuckDB 2.0**（DuckDB開発チーム）— 組み込み型の分析データベース ／ ch084
+- **DuckDB エージェントモード**（DuckDB開発チーム）— エージェント操作を検知するCLIモード ／ ch084
+- **ELYZA RSI Research**（ELYZA）— AI開発を研究する組織 ／ ch069
+- **ERPNext**（不明）— 業務ソフト ／ ch059
+- **ERQA**（不明）— 場面理解のテスト ／ ch103
+- **ETHOS**（不明）— 医療AI向け倫理フレームワーク ／ ch031
+- **EU AI Act**（不明）— EUのAI規制法 ／ ch070
+- **EchoLeak**（不明）— メール経由の情報漏洩経路 ／ ch054
+- **EcoAgent-Bench**（不明）— エージェントの経済性ベンチマーク ／ ch023
+- **Edge**（Microsoft）— Microsoftのブラウザ ／ ch123
+- **Electron**（不明）— デスクトップアプリの枠組み ／ ch084
+- **Elm**（不明）— 関数型言語 ／ ch127
+- **Ember**（不明）— Webフレームワーク ／ ch084
+- **Entire**（Entire）— エージェント協働向けGitフォージ ／ ch089
+- **ErdosBench**（不明）— 未解決数学問題のベンチマーク ／ ch051
+- **Etherpad**（不明）— メモ共有の道具 ／ ch072
+- **Eureka Machine**（Recursive）— Recursive社内の自動化AI ／ ch085
+- **EvalSafetyGap**（不明）— LLM評価と安全性の測定を扱う論文 ／ ch012
+- **EvilModel**（不明）— 重みにマルウェアを埋めた先行研究 ／ ch123
+- **Experiential AI**（不明）— FIRST Globalの提携先団体 ／ ch034
+- **Experiment Calculator**（Dan McKinley）— 有意性検証のOSS ／ ch056
+- **Expo**（不明）— React Nativeの開発キット ／ ch083
+- **F2PF**（不明）— 直せたテストの割合を示す指標 ／ ch038
+- **FIRST Global**（不明）— ロボットコンテストの国際団体 ／ ch034
+- **FYI.ai**（will.i.am）— 人格データを渡す構想 ／ ch033
+- **Facebook**（Meta）— SNSサービス ／ ch046
+- **Facebookグループ**（Meta）— Metaのグループ機能 ／ ch080
+- **Fakecloud**（不明）— AWSを手元で真似するエミュレーター ／ ch063
+- **Faraday**（Inherent）— 論文知見を再現する研究エージェント ／ ch033
+- **Faros AI**（不明）— 開発分析サービス ／ ch101
+- **FeatureBench**（不明）— ハーネス実験のベンチマークの一つ ／ ch038
+- **FinToolBench**（不明）— 金融向けエージェント評価ベンチマーク ／ ch019
+- **Flutter**（Google）— クロスプラットフォームUI枠組み ／ ch083
+- **Forgejo**（不明）— セルフホストできるGitサーバー ／ ch126
+- **Fortunate Recall**（不明）— 記憶の管理研究 ／ ch052
+- **Forum**（Meta）— Facebookグループ向け新アプリ ／ ch080
+- **Franka**（不明）— 実機のアーム ／ ch108
+- **FrappeERP**（不明）— 業務管理ソフトウェア ／ ch068
+- **Frontier**（Microsoft）— 早期アクセスプログラム ／ ch113
+- **FrontierCode**（不明）— コーディング系ベンチマーク ／ ch027
+- **FrontierCode 1.1**（不明）— コーディング評価セット ／ ch059
+- **FrontierCode 1.1 Main**（不明）— 開発課題の完遂率ベンチマーク ／ ch051
+- **FrontierMath**（不明）— 最難関数学問題の評価 ／ ch046
+- **FrontierScience-Research**（不明）— 科学研究課題のベンチマーク ／ ch097
+- **Full-Duplex-Bench v3**（不明）— 全二重対話ベンチマーク ／ ch051
+- **G2i**（G2i）— AI学習データを作る会社 ／ ch124
+- **GAIA**（不明）— 汎用タスクのベンチマーク ／ ch042
+- **GAMESS**（不明）— 量子化学ソフト ／ ch027
+- **GCG**（不明）— プロンプト型の攻撃 ／ ch065
+- **GDM-MRCRv2**（不明）— 長文脈のテスト ／ ch029
+- **GDPR**（不明）— 個人データ保護規則 ／ ch070
+- **GDPval**（不明）— 実務タスク評価のベンチマーク ／ ch013
+- **GDPval-AA v2**（不明）— 知識労働を測る指標 ／ ch009
+- **GIFT-Eval**（不明）— 時系列予測リーダーボード ／ ch051
+- **GPG**（不明）— 暗号化・署名ソフト ／ ch053
+- **GROMACS**（不明）— 分子シミュレーションソフト ／ ch097
+- **GaussMemory**（不明）— ロボットの記憶の仕組み ／ ch031
+- **Gel Data**（不明）— データベース系の会社 ／ ch080
+- **GemStuffer Campaign**（不明）— 攻撃キャンペーンの呼称 ／ ch054
+- **Gemini computer use**（Google）— Macを操作する機能 ／ ch115
+- **GenPage**（Netflix）— ホーム画面を生成する仕組み ／ ch003
+- **Generate Fix**（GitHub）— アラートの無料の修正ボタン ／ ch080
+- **Genesis Open Models Initiative**（アメリカのエネルギー省）— 科学向けオープンモデルの取り組み ／ ch021
+- **Gerrit**（不明）— コードレビュー基盤 ／ ch056
+- **Ghidra**（NSA）— NSA製のプログラム解析ツール ／ ch081
+- **GhostApproval**（Wiz）— Wizが報告した脆弱性 ／ ch048
+- **Ghostty**（不明）— 高速なターミナルエミュレータ ／ ch039
+- **GitHub Advanced Security（GHAS）**（GitHub）— 有料セキュリティ機能のパッケージ ／ ch074
+- **GitHub Advisory Database**（GitHub）— 脆弱性とマルウェアの情報集 ／ ch085
+- **GitHub Code Security**（GitHub）— GitHubのセキュリティ契約 ／ ch080
+- **GitHub Enterprise**（GitHub）— GitHubの企業向け契約 ／ ch091
+- **GitHub Mobile**（GitHub）— スマホアプリ ／ ch107
+- **GitHub Secret Protection（GHSP）**（GitHub）— 有料セキュリティ機能のパッケージ ／ ch074
+- **GitHub Secure Open Source Fund**（GitHub）— OSS支援ファンド ／ ch113
+- **GitHub パッケージファイアウォール**（GitHub）— npm取得を検査する関門 ／ ch085
+- **GitHub ライセンス適合チェック**（GitHub）— 依存ライセンスを方針と照合する機能 ／ ch081
+- **GitHubの秘密スキャン**（GitHub）— 秘密情報を見つける機能 ／ ch074
+- **Glasswing**（不明）— 防御側向け先行アクセスの仕組み ／ ch093
+- **Global Performance Tuner**（NVIDIA）— TensorRTの自動調整機能 ／ ch087
+- **GlobalSign**（不明）— ルート認証局の事業者 ／ ch065
+- **Godbolt**（不明）— コンパイル結果を見るサイト ／ ch077
+- **Google Ads**（Google）— Googleの広告 ／ ch100
+- **Google Cloud Developer plugin**（Google）— Google Cloud操作を組み込むプラグイン ／ ch122
+- **Google Sheets**（Google）— Googleの表計算 ／ ch073
+- **Google Slides**（Google）— Googleのスライド作成 ／ ch073
+- **Googleスライド**（Google）— 資料作成サービス ／ ch115
+- **Grafana Cloud**（Grafana Labs）— 観測ツール ／ ch079
+- **Graphify**（不明）— 知識グラフ化ツール ／ ch059
+- **GreenLight**（Meta）— RADARのOSS版の自動承認の仕組み ／ ch122
+- **Grok アプリビルダー**（SpaceXSI）— 言葉で作るWebアプリ公開機能 ／ ch114
+- **Guideline Generator**（IBM）— 対策を文章化する生成部品 ／ ch050
+- **HAProxy**（不明）— アクセス振り分けソフト ／ ch058
+- **HEELO**（不明）— 論文の提案の名前 ／ ch100
+- **HLR**（AOE Tech Labs）— ハーネスとモデルの利得比の指標 ／ ch038
+- **Hallu Bench Hard**（不明）— 嘘をつく割合を測る試験 ／ ch087
+- **Handoff-H1**（不明）— 建築積算AIエージェント ／ ch031
+- **Harmonic**（不明）— 形式的検証の会社 ／ ch103
+- **Health**（OpenAI）— ChatGPTの健康情報機能 ／ ch115
+- **HealthAdminBench**（不明）— 医療事務の評価試験 ／ ch112
+- **HerAgent**（不明）— 練習場を作る論文の提案 ／ ch110
+- **Hermes Bot Mode**（Nous Research）— Nous Researchのエージェント製品 ／ ch034
+- **Hestia**（不明）— WordPressの人気テーマ ／ ch058
+- **Hierarchical Agentic Incident Response**（不明）— ネットワーク自動復旧の仕組み ／ ch031
+- **HijackKV**（不明）— KVキャッシュ悪用の攻撃 ／ ch007
+- **HoF-Bench**（不明）— 脆弱性の再発見能力を測るベンチマーク ／ ch014
+- **HomeBody**（不明）— ロボット直結の研究システム ／ ch063
+- **Honeycomb**（不明）— 観測ツール ／ ch079
+- **Horos**（サイボウズ）— AI脆弱性スキャンの社内仕組み ／ ch121
+- **Humane Ai Pin**（Humane）— 身につけるタイプのAIデバイス ／ ch002
+- **Humanity's Last Exam**（不明）— 難問への正答率ベンチマーク ／ ch042
+- **I2RT-YAM**（不明）— ロボットアーム ／ ch056
+- **IFBench**（不明）— 指示追従を測るベンチマーク ／ ch019
+- **ImageMagick**（不明）— 画像処理ソフト ／ ch113
+- **ImageNet**（不明）— 画像認識の巨大データセット ／ ch065
+- **Imagine-then-Plan**（不明）— 想像してから計画する手法 ／ ch046
+- **ImpasseBench**（不明）— エージェントの引き際を測る試験 ／ ch092
+- **ImpossibleBench**（不明）— 不正合格を測る研究 ／ ch115
+- **Impri**（不明）— 承認フローを提供するサービス ／ ch042
+- **In-app surveys**（Anthropic）— 作業後アンケートの機能 ／ ch095
+- **Incident-Arena**（不明）— 障害対応ベンチマーク ／ ch068
+- **InjecAgent**（不明）— 攻撃注入の評価セット ／ ch054
+- **Install as app**（Anthropic）— 成果物をアプリ化する機能 ／ ch120
+- **Intelligence Index**（Artificial Analysis）— 複数の試験をまとめた総合点 ／ ch078
+- **Intelligent Terminal**（Microsoft）— 実験段階のターミナル ／ ch102
+- **Intelligent UI**（OpenAI）— 答えを操作できる画面で返す機能 ／ ch074
+- **J-space**（Anthropic）— Claude内部の特別な思考パターン ／ ch010
+- **JAW**（不明）— 研究チームの検出ツール ／ ch118
+- **Jane Street**（不明）— クオンツ取引会社 ／ ch034
+- **Jellyfish**（Jellyfish）— 開発分析サービス ／ ch085
+- **Jiff**（BurntSushi）— Rustの日時ライブラリ ／ ch110
+- **Joule**（SAP）— SAPの業務エージェント ／ ch119
+- **KernelBench**（不明）— GPUカーネル最適化の課題集 ／ ch123
+- **Kimi Code Bench 3.0**（Moonshot AI）— Moonshot自社のコーディング試験 ／ ch087
+- **Kindle**（Amazon）— 電子書籍サービス ／ ch124
+- **Kiro Crew Bot**（AWS）— 長く動き続ける名前付きエージェント ／ ch100
+- **KiroBench**（AWS）— Kiroチームの社内ベンチマーク ／ ch121
+- **Kotlin Benchmark 2.0**（JetBrains）— Kotlin作業のベンチマーク ／ ch119
+- **LIBERO**（不明）— ロボット向けベンチマーク ／ ch031
+- **LIBERO-PRO**（不明）— ロボット汎化の評価指標 ／ ch111
+- **LILA**（不明）— プロアクティブなアシスタント ／ ch045
+- **LIMBO**（不明）— 二重実行を測る模擬環境 ／ ch062
+- **LLM-as-judge**（不明）— AIに採点させる評価方式 ／ ch049
+- **LLMJacking**（不明）— 盗んだAPIキーを転売する手口 ／ ch099
+- **LLVM Discourse**（LLVMプロジェクト）— LLVMのフォーラム ／ ch047
+- **Ladybird**（不明）— 独自エンジンのブラウザ ／ ch119
+- **LeJEPA**（不明）— 画像向け自己教師あり学習手法 ／ ch004
+- **LearnOBots**（不明）— パキスタンのロボット教育の取り組み ／ ch034
+- **Lighthouse**（不明）— 高難度の別試験セット ／ ch101
+- **LinkedIn**（Microsoft）— ビジネス向けSNS ／ ch046
+- **Linnet**（不明）— 画像エディタ ／ ch120
+- **LiuHe**（不明）— MITライセンスの道具立て一式 ／ ch032
+- **Live Apps**（Cursor）— アプリを作ってリンクで共有する機能 ／ ch100
+- **LiveCodeBench v6**（不明）— 競技プログラミングの評価 ／ ch064
+- **LiveMathematicianBench**（不明）— 数学系の評価ベンチマーク ／ ch050
+- **Living Spec**（Exa Frontier Edge）— 仕様書の生成サービス ／ ch105
+- **LivingArena**（不明）— LLM同士の相互評価フレームワーク ／ ch013
+- **Lobsters**（不明）— プログラマーの議論サイト ／ ch063
+- **Locally Uncensored**（不明）— ローカルでモデルを動かすOSSアプリ ／ ch082
+- **Logcat**（Google）— Androidの動作ログ閲覧ツール ／ ch091
+- **Logfire**（不明）— LLM評価の追跡・画面の道具 ／ ch036
+- **LongMemEval**（不明）— 記憶システムのベンチマーク ／ ch025
+- **LoopsBench**（不明）— 長期開発のベンチマーク ／ ch025
+- **Lucid**（不明）— 図を描く道具 ／ ch104
+- **M500**（不明）— 協調推論の記録データセット ／ ch034
+- **MAMUBench**（不明）— 調整力を測るベンチマーク ／ ch068
+- **MATH**（不明）— 数学ベンチマーク ／ ch026
+- **MBPP**（不明）— Python課題集 ／ ch052
+- **MDASH**（Microsoft Security）— エージェント型の脆弱性検査 ／ ch113
+- **MDX**（不明）— 文書形式 ／ ch084
+- **MENTOR**（不明）— 業界特化リスクを見つけるフレームワーク ／ ch019
+- **MESA**（不明）— 科学計算モジュール群 ／ ch026
+- **METR**（不明）— 外部評価機関 ／ ch015
+- **MINJA**（不明）— 既存の攻撃手法 ／ ch065
+- **MLE-bench Lite**（不明）— MLコンペ模倣ベンチマーク ／ ch055
+- **MLPerf Endpoints**（不明）— 応答を測る試験 ／ ch110
+- **MLPerf Endpoints v1.0**（不明）— API推論のベンチマーク ／ ch112
+- **MMLongBench**（不明）— 長編マルチモーダル文書の評価 ／ ch030
+- **MRCR**（不明）— 長文情報取り出しの評価 ／ ch052
+- **MS Paint**（不明）— 描画用のローカルソフト ／ ch050
+- **MTEB Code**（不明）— コード検索の精度を測る指標 ／ ch076
+- **MadPot**（AWS）— おとりのセンサー網 ／ ch108
+- **Managed Defense**（Cloudflare）— Cloudflareの防御サービス ／ ch045
+- **Mandiant**（Google）— セキュリティ企業 ／ ch099
+- **Mantis**（Google）— Googleの脆弱性スキャン枠組み ／ ch047
+- **Manus**（不明）— 汎用エージェント ／ ch041
+- **Marimo**（不明）— 攻撃被害が確認されたツール ／ ch038
+- **Mastodon**（不明）— 分散型SNS ／ ch051
+- **Mastra Factory**（Mastra）— エージェント型カンバンボード ／ ch114
+- **Maven**（不明）— Javaのビルドツール ／ ch082
+- **Maze-Hard**（不明）— 難しい迷路の課題 ／ ch067
+- **McKinsey**（不明）— コンサル会社 ／ ch069
+- **Measurement Without Validity**（不明）— エージェント評価の信頼性を問う論文 ／ ch018
+- **MedAgentBench**（不明）— FHIRに基づくベンチマーク ／ ch034
+- **MedMCQA**（不明）— 医療の選択問題データセット ／ ch025
+- **Meltdown**（不明）— CPUの脆弱性攻撃 ／ ch088
+- **MemPoison**（不明）— 長期記憶へのバックドア攻撃 ／ ch065
+- **MemoryTax**（上海交通大学）— エージェントの記憶を調べた論文 ／ ch085
+- **Mercury**（Mercury）— 金融サービス ／ ch111
+- **Meta AI**（Meta）— MetaのAIアシスタント基盤 ／ ch102
+- **Meta Enterprise Platform**（Meta）— Metaの企業向けAI基盤 ／ ch064
+- **Metriport**（不明）— 医療向けプラグイン ／ ch112
+- **Metro**（不明）— React Nativeのバンドラー ／ ch083
+- **MicroDuck**（不明）— 参照用の小型ロボット ／ ch109
+- **Microsoft Copilot**（Microsoft）— Officeで使えるAIアシスタント ／ ch063
+- **Microsoft Defender**（Microsoft）— Microsoftのセキュリティ製品 ／ ch124
+- **Microsoft Perception**（Microsoft）— セキュリティエージェント ／ ch113
+- **Microsoft Purview**（Microsoft）— Microsoftのガバナンス製品 ／ ch124
+- **MikroTik**（MikroTik）— ルーター用OS ／ ch112
+- **Miles&Smiles**（Turkish Airlines）— 航空会社の会員プログラム ／ ch111
+- **MinAtar**（不明）— 強化学習のベンチマーク ／ ch098
+- **MiniOS**（不明）— 小さなOS ／ ch055
+- **Mir2k**（不明）— GGUFマルウェアの最大キャンペーン ／ ch123
+- **Mira**（Deep Principle）— 社内の実験管理ツール ／ ch097
+- **Miro**（不明）— オンラインホワイトボード ／ ch104
+- **MissionControlAggregator**（Microsoft）— Windowsの診断用DLL ／ ch111
+- **Mixpanel**（不明）— 製品分析の道具 ／ ch104
+- **Model Router**（Microsoft）— コストと品質でモデルを選ぶ機能 ／ ch124
+- **ModernGov**（不明）— 自治体サイト基盤 ／ ch054
+- **Moltbook**（不明）— AIエージェント専用SNS ／ ch040
+- **Monero**（不明）— 暗号資産 ／ ch123
+- **Morgan Stanley**（不明）— 金融の会社 ／ ch069
+- **Msgboard**（Hugging Face）— 人とエージェントの共有掲示板 ／ ch124
+- **Multi-SWE-bench**（不明）— SWE-Benchの仲間の課題集 ／ ch060
+- **Museアプリ**（Meta）— Metaの一般向けアプリ ／ ch076
+- **N-CARS**（不明）— イベントベース視覚データ ／ ch025
+- **NASM**（不明）— x86-64アセンブリ言語 ／ ch121
+- **NDIF**（不明）— 解釈可能性の研究基盤 ／ ch116
+- **NL2Repo**（不明）— リポジトリ生成のベンチマーク ／ ch122
+- **NOOA**（不明）— エージェントの挙動をテスト・監査する枠組み ／ ch014
+- **Neural Expressive**（Google）— 答えを画面状に見せる機能 ／ ch074
+- **Neve**（不明）— WordPressの人気テーマ ／ ch058
+- **Newton**（不明）— GPU物理エンジン ／ ch109
+- **Nimply**（不明）— 小規模事業者向けSNS運用サービス ／ ch046
+- **No Single Neuron of Failure**（不明）— 安全の仕組みを分散させる手法の論文 ／ ch018
+- **Novo Nordisk**（不明）— 製薬の会社 ／ ch069
+- **O*NET**（不明）— 職務データベース ／ ch025
+- **OCR 4**（Mistral）— MistralのOCRモデル ／ ch005
+- **OCR 4.1**（Mistral）— Mistralの文字認識モデル ／ ch046
+- **OSS Scanner**（Anthropic）— OSSへ脆弱性報告を届けるサービス ／ ch086
+- **OSS-Fuzz**（Google）— ファジングの仕組み ／ ch086
+- **OSWorld**（不明）— デスクトップ作業のベンチマーク ／ ch048
+- **OSWorld 2.1**（不明）— OS画面操作の課題達成率を測る試験 ／ ch073
+- **OWASP Agentic Top 10**（OWASP）— エージェント向け危険項目の分類 ／ ch054
+- **Obsidian**（不明）— メモアプリ ／ ch081
+- **Office**（Microsoft）— Microsoftの業務ソフト ／ ch072
+- **OfficeQA**（不明）— オフィス系質問の評価 ／ ch066
+- **Okta**（Okta）— 企業の認証基盤 ／ ch123
+- **Omacom Foundation**（DHH）— Omarchy推進の財団 ／ ch041
+- **Omni**（不明）— データを見る道具 ／ ch104
+- **OneDrive**（Microsoft）— Microsoftのストレージ ／ ch111
+- **Onigmo**（不明）— Ruby世界の正規表現エンジン ／ ch086
+- **Open VSX**（不明）— 拡張機能の入手先 ／ ch116
+- **OpenAIのAI監視システム**（OpenAI）— AIをAIで見張る4段階の仕組み ／ ch093
+- **OpenCodeReview**（Alibaba）— AIコードレビューツール ／ ch056
+- **Otter.ai**（Otter.ai）— 会議の文字起こし専門サービス ／ ch117
+- **OverlayFS**（不明）— Linuxのファイルシステム ／ ch096
+- **PAIR**（不明）— プロンプト型の攻撃 ／ ch065
+- **PISmith**（不明）— 適応的プロンプトインジェクション手法 ／ ch035
+- **PPO**（不明）— 強化学習の代表的アルゴリズム ／ ch098
+- **Palantir**（不明）— データ分析の会社 ／ ch069
+- **Panda CSS**（不明）— TypeScriptで書くCSSライブラリ ／ ch068
+- **Parloa**（Parloa）— 顧客対応AIの新興企業 ／ ch118
+- **Patcher**（不明）— 悪意ある微調整への防御手法 ／ ch065
+- **PayPal**（不明）— 決済サービス ／ ch055
+- **Pele**（kepano）— Mermaid互換の図描画ライブラリ ／ ch081
+- **Persona**（不明）— 本人確認サービス ／ ch105
+- **PhoneWorld**（不明）— スマホ操作の評価環境生成 ／ ch030
+- **Phorion**（Phorion）— Mac向けセキュリティ製品の企業 ／ ch093
+- **Plaid**（Plaid）— 銀行連携の外部サービス ／ ch099
+- **PolinRider**（不明）— 北朝鮮関連とされるマルウェア ／ ch113
+- **Pooled group budgets**（Anthropic）— グループ共有の予算機能 ／ ch095
+- **Power Apps**（Microsoft）— ローコードの業務アプリ作成 ／ ch063
+- **PowerPoint**（Microsoft）— プレゼン作成アプリ ／ ch113
+- **Presidio**（不明）— 個人情報の検出ツール ／ ch116
+- **Privacy Mode**（Cursor）— Cursorのモード ／ ch100
+- **Private Link**（Microsoft）— 閉じた接続の仕組み ／ ch124
+- **Proactive Agent**（Hu et al.）— 需要を先回り予測するエージェント研究 ／ ch033
+- **ProbGuard**（不明）— エージェントの安全監視の仕組み ／ ch019
+- **ProgramBench**（不明）— リポジトリ生成のベンチマーク ／ ch122
+- **Project Glasswing**（Anthropic）— 限定アクセスの枠組み ／ ch029
+- **ProofBench**（不明）— 数学証明の評価 ／ ch076
+- **Pushover**（不明）— プッシュ通知サービス ／ ch126
+- **PyBot**（不明）— ルールベースのチャットボット ／ ch124
+- **Q8_0**（不明）— llama.cpp系の量子化方式 ／ ch121
+- **QQ**（テンセント）— テンセントのチャット ／ ch101
+- **Quick**（Amazon）— AIネイティブなオフィス製品群 ／ ch127
+- **Quick Docs**（AWS）— AWS Quickの文書アプリ ／ ch126
+- **Quick Sheets**（AWS）— AWS Quickの表計算アプリ ／ ch126
+- **Quick Slides**（AWS）— AWS Quickのスライドアプリ ／ ch126
+- **Qwen-CUA**（不明）— コンピューター操作AIエージェントの研究 ／ ch018
+- **RACE-Bench**（不明）— 推論の質を見るベンチマーク ／ ch026
+- **RADAR**（Meta）— リスクを意識した差分の自動レビュー ／ ch122
+- **REMAP**（不明）— 空間把握の未公開テスト ／ ch108
+- **RPA**（不明）— 従来の画面操作自動化 ／ ch033
+- **RankGraph-2**（Meta）— Metaのレコメンド技術 ／ ch011
+- **Ray-Ban**（Meta）— スマートグラス ／ ch070
+- **Raycast**（不明）— ランチャーアプリ ／ ch076
+- **React Native 0.88**（Meta）— スマホアプリ開発フレームワークの新版 ／ ch083
+- **Real2Sim**（Google）— 実写から模擬を作る使い道 ／ ch103
+- **Remote Control**（Anthropic）— セッションの遠隔操作機能 ／ ch116
+- **RentAHuman**（不明）— エージェントが人間に仕事を依頼できる市場 ／ ch048
+- **RepoCod**（不明）— リポジトリ単位の生成ベンチ ／ ch030
+- **RepoEval**（不明）— コード生成ベンチマーク ／ ch030
+- **ResourceHijackBench**（不明）— リソースハイジャックの評価環境 ／ ch031
+- **Responsible Scaling Policy**（Anthropic）— Anthropicの安全方針 ／ ch097
+- **Responsible Scaling Policy（RSP）**（Anthropic）— Anthropicの安全の基準書 ／ ch100
+- **Retake**（Codeway）— Codewayのサービス ／ ch063
+- **Reverse Engineer Anything（REA）**（不明）— AIを解析ツールにつなぐOSS ／ ch081
+- **ReviewBench**（GitHub）— AIコードレビューの公開ベンチマーク ／ ch071
+- **Roblox**（Roblox）— 自律開発講演の所属先 ／ ch035
+- **RoboDojo**（不明）— 双腕操作の模擬テスト ／ ch103
+- **RoboHarm**（Robocurve）— ロボット安全ベンチマーク ／ ch056
+- **RoboLab-120**（NVIDIA）— 120種の模擬作業テスト ／ ch108
+- **Roc**（不明）— Elmの流れをくむ関数型言語 ／ ch127
+- **Rocq**（不明）— 証明を検証する専用ソフト ／ ch086
+- **S7**（シーメンス社）— 工場を制御する産業用PLC ／ ch032
+- **SANCTUM**（不明）— エージェント用防御システム ／ ch009
+- **SANDBOXESCAPEBENCH**（不明）— サンドボックス脱出のベンチマーク ／ ch019
+- **SAP**（不明）— 基幹業務システム ／ ch103
+- **SEC-bench Pro**（不明）— 埋もれた欠陥の発見力を測る試験 ／ ch091
+- **SKILLLITE**（不明）— 悪意あるスキルの検出研究 ／ ch066
+- **SOMBERMEME**（不明）— バックドアの名称 ／ ch111
+- **STAR**（不明）— 多ターン会話の安全性診断の枠組み ／ ch014
+- **SWE-CoWork**（Tokenwave.AI）— デジタル社員として測る評価論文 ／ ch112
+- **SWE-Gym**（不明）— 強化学習用データセット ／ ch119
+- **SWE-Gym-Verified**（不明）— 監査済みデータセット ／ ch119
+- **SWE-Marathon**（不明）— 長時間開発課題の評価 ／ ch048
+- **SWE-Perf**（不明）— コード高速化課題のベンチマーク ／ ch045
+- **SWE-Pro**（不明）— 実開発タスクのベンチマーク ／ ch007
+- **SWE-Proof**（カリフォルニア大学バークレー校ほか）— 形式検証つきコードベンチマーク ／ ch057
+- **SWE-Rebench**（不明）— 先行の課題データセット ／ ch059
+- **SWE-bench-lite**（不明）— GitHub issue修正のベンチマーク ／ ch052
+- **SWE-sweep**（不明）— コード修正能力のベンチマーク ／ ch113
+- **Saleor**（不明）— ECサイトを作るソフト ／ ch068
+- **Salesforce Einstein**（Salesforce）— SalesforceのAI ／ ch074
+- **Salesforce in Claude**（Salesforce／Anthropic）— Claude側の統合機能 ／ ch044
+- **Samsung Notes**（サムスン）— メモアプリ ／ ch107
+- **Saviynt**（Saviynt）— アイデンティティ管理の企業 ／ ch094
+- **ScanCode**（不明）— ライセンス調査ツール ／ ch116
+- **Scientist AI**（不明）— Bengio提案のAI設計 ／ ch053
+- **SecureAI-Scan**（不明）— MCP説明文の静的スキャン道具 ／ ch036
+- **Semaphore UI**（不明）— デプロイ専用のツール ／ ch126
+- **ServiceNow**（不明）— 社内業務管理の会社 ／ ch066
+- **Shop Pay**（Shopify）— Shopifyの決済 ／ ch079
+- **Shopify Catalog**（Shopify）— 商品の取り込み経路 ／ ch105
+- **Shopping Companion**（不明）— 買い物エージェントの評価研究 ／ ch025
+- **Sierra**（Sierra）— 顧客対応AIの基盤 ／ ch118
+- **Sift**（不明）— ファイル整理アプリ ／ ch120
+- **Sigma**（不明）— データを見る道具 ／ ch104
+- **Signal**（不明）— メッセージアプリ ／ ch105
+- **Signals**（DigitalOcean）— エージェントの失敗を見つける仕組み ／ ch077
+- **SimReady**（NVIDIA）— 模擬用USD資産のライブラリ ／ ch109
+- **SimpleQA**（不明）— 質問応答データセット ／ ch054
+- **Simulations**（DigitalOcean）— 会話を再生して確かめる仕組み ／ ch077
+- **Sites**（不明）— ChatGPT Workのツールカテゴリ ／ ch041
+- **Skatebench-private**（不明）— Theo氏の自作試験 ／ ch078
+- **Skills on the Fly**（不明）— 実行中にスキルを合成するエージェント研究 ／ ch014
+- **SlideVQA**（不明）— スライド質問応答ベンチマーク ／ ch030
+- **Smart reports**（Anthropic）— 会話を業務別に分類する機能 ／ ch095
+- **SmartRead**（不明）— AI-OCR製品 ／ ch041
+- **Smartsheet**（不明）— 表形式の仕事管理 ／ ch104
+- **Snapchat**（Snapchat）— SNS・ARサービス ／ ch114
+- **Snyk**（Snyk）— 依存関係の脆弱性検査ツール会社 ／ ch039
+- **Socket Security**（不明）— セキュリティアプリ ／ ch077
+- **Socket.dev**（不明）— 分析の発信元 ／ ch054
+- **Solaris**（Runway）— 画面をAIが描く実験 ／ ch056
+- **SpecEngineeringBench**（Tokenwave.AI）— 仕様思考を測るベンチマーク ／ ch120
+- **SpecStory**（不明）— エージェント会話の公開の場 ／ ch042
+- **Specs**（Figma）— 文脈をエージェントへ渡す機能 ／ ch080
+- **Spectre**（不明）— CPUの脆弱性攻撃 ／ ch088
+- **Sphinx**（不明）— push前に変更内容を問うGitフック ／ ch081
+- **Splunk**（不明）— 観測ツール ／ ch079
+- **Sponsored Agents**（OpenAI）— エージェントへの広告導線 ／ ch105
+- **Spot**（Boston Dynamics）— 四足ロボット ／ ch103
+- **StateAct**（不明）— 内部状態を直接扱うコンピュータ操作エージェント設計 ／ ch012
+- **StationeryBench**（不明）— 机の物を扱うテスト ／ ch108
+- **Stitch**（Google）— 画面の流れを描く実験道具 ／ ch105
+- **Stockfish**（不明）— チェスエンジン ／ ch053
+- **Sudoku-Extreme**（不明）— 超難問の数独セット ／ ch067
+- **SuperGrok**（SpaceXAI）— 月額30ドルのプラン ／ ch030
+- **SuperGrok Heavy**（SpaceXAI）— 月額300ドルの上位プラン ／ ch030
+- **SusVibes**（不明）— コード安全性ベンチマーク ／ ch058
+- **SysArmor**（不明）— SysEvolveの防御役 ／ ch031
+- **SysEvolve**（不明）— 攻守共進化型セキュリティシステム ／ ch031
+- **SysField**（不明）— SysEvolveの演習環境構築役 ／ ch031
+- **SysSpear**（不明）— SysEvolveの攻撃役 ／ ch031
+- **TMax-100**（KunlunMeta）— 凍結した100問の評価セット ／ ch048
+- **TPC-H**（不明）— 分析DB性能比較の標準問い合わせ集 ／ ch084
+- **TabArena**（不明）— 表データのベンチマーク ／ ch041
+- **Tailwind App**（Tailwind Labs）— Tailwind Labsの有償製品 ／ ch053
+- **Tailwind UI**（Tailwind Labs）— Tailwind Labsの有償製品 ／ ch053
+- **Tasks in Gemini**（Google）— クラウドで代行する作業機能 ／ ch115
+- **Tau2Bench**（不明）— 顧客対応の試験 ／ ch055
+- **Telegram Desktop**（不明）— メッセージアプリのデスクトップ版 ／ ch076
+- **Terminal-Bench 2.0**（不明）— ターミナル作業のテスト ／ ch008
+- **Terminal-Bench-Science**（不明）— 科学系作業を測るテスト ／ ch058
+- **Tern**（不明）— ターミナル ／ ch120
+- **Tesla V100**（NVIDIA）— NVIDIAのデータセンター向けGPU ／ ch127
+- **TestFlight**（Apple）— ベータ配布の仕組み ／ ch055
+- **The Hitchhiker's Guide to Agentic AI**（不明）— エージェント型AIの実践ガイド本 ／ ch012
+- **TheAgentCompany**（不明）— エージェントのベンチマーク ／ ch028
+- **TileGym**（不明）— 演算子群 ／ ch055
+- **Tinker**（Thinking Machines）— 試行と微調整の場所 ／ ch099
+- **Todoist**（不明）— タスク管理アプリ ／ ch126
+- **TokenGate**（スタンフォード大学）— 長い入力を速く読む部品 ／ ch088
+- **ToolGuardian**（不明）— エージェント用外部ツールの事前審査の仕組み ／ ch011
+- **ToolJet**（ToolJet）— ノーコード業務アプリ基盤 ／ ch044
+- **Trail**（Entire）— Entireのレビュー画面 ／ ch089
+- **Tree of Thoughts**（不明）— 推論の考え方 ／ ch020
+- **Turkish Airlines**（Turkish Airlines）— 航空会社 ／ ch111
+- **Twenty Fourteen**（不明）— WordPress公式テーマ ／ ch058
+- **Twenty Twelve**（不明）— WordPress公式テーマ ／ ch058
+- **Twitch**（不明）— 動画サービス ／ ch084
+- **Twitter**（不明）— SNSサービス ／ ch040
+- **TypeSafe AI**（不明）— jevmemの判定用外部サービス ／ ch061
+- **TypeScript 7.1**（Microsoft）— 型付き言語の機能更新 ／ ch084
+- **Tülu 3**（Ai2）— Ai2の後段訓練レシピ ／ ch064
+- **UCER**（不明）— 自信満々な危険誤答の割合指標 ／ ch025
+- **UIKit**（Apple）— iOS画面を作るAppleの土台 ／ ch083
+- **Uber**（Uber）— 配車プラットフォームサービス ／ ch036
+- **UiPath**（UiPath）— 自動化の基盤 ／ ch107
+- **Ultra**（Google）— Googleの有料アプリ ／ ch100
+- **Unitree G1**（Unitree）— 人型ロボット ／ ch063
+- **Unsloth Studio**（不明）— モデル微調整・実行のデスクトップアプリ ／ ch074
+- **UpToDate**（不明）— 医療向けプラグイン ／ ch112
+- **Uplift AI**（不明）— パキスタンの新興AI企業 ／ ch034
+- **VISTA**（不明）— 別チームのエージェントの仕組み ／ ch072
+- **VLABench**（不明）— ロボット向けベンチマーク ／ ch031
+- **Valhalla**（不明）— 科学研究向け知識管理の枠組み ／ ch031
+- **Valsインデックス**（不明）— 価格と性能のバランス指標 ／ ch018
+- **Vani**（Zoho）— Zohoのホワイトボード ／ ch104
+- **Vending-Bench Arena**（不明）— 自動販売機の競争環境 ／ ch031
+- **Vendy**（Andon Labs）— 自動販売機を動かすAIエージェント ／ ch002
+- **ViDoSeek**（不明）— 文書検索のベンチマーク ／ ch030
+- **Vibe Code Bench**（不明）— アプリの出来栄えを点数化する試験 ／ ch075
+- **Video-to-Sim-to-Real**（不明）— 動画から実機への進め方 ／ ch103
+- **VirusTotal**（不明）— ファイル検査サービス ／ ch102
+- **Vitals**（不明）— 稼働状況を見るアプリ ／ ch120
+- **VoiceArena Diarization Benchmark v1**（不明）— 話者分離の評価 ／ ch063
+- **VulAgentRL**（不明）— 脆弱性検出エージェントの強化学習研究 ／ ch014
+- **WPT**（不明）— ウェブ標準の適合テスト集 ／ ch119
+- **Waymo**（不明）— 自動運転の会社 ／ ch056
+- **WeCom**（テンセント）— テンセントの企業チャット ／ ch101
+- **WeWorm**（Calif Research）— ゼロクリックワームの実証 ／ ch052
+- **Web Platform Tests**（不明）— Web標準対応度のテスト群 ／ ch064
+- **WebArena**（不明）— ウェブ実務タスクのベンチマーク ／ ch048
+- **WebArena Verified**（不明）— 人手注釈入りの評価 ／ ch054
+- **WebDev Arena**（不明）— Web開発のベンチマーク ／ ch027
+- **WhatsApp**（不明）— メッセージングサービス ／ ch036
+- **WhatsApp Business**（Meta）— 事業者向けメッセージ基盤 ／ ch055
+- **Wikidata**（Wikimedia財団）— 事実を構造化した知識の倉庫 ／ ch072
+- **Wikimedia Commons**（Wikimedia財団）— 画像などの共有庫 ／ ch072
+- **Wikipedia**（Wikimedia財団）— オンライン百科事典 ／ ch072
+- **Wonderful**（Wonderful）— 顧客対応AIの新興企業 ／ ch118
+- **Work360**（Alibaba）— Alibabaの自社評価 ／ ch110
+- **WorkBuddy**（テンセント）— テンセントの作業場製品 ／ ch101
+- **Workday**（不明）— 人事の基盤 ／ ch107
+- **Workspace Topology**（不明）— コーディング攻撃を扱った論文 ／ ch031
+- **World Labs**（不明）— 世界モデルのスタートアップ ／ ch065
+- **Worse Together**（不明）— 1人1体エージェントの研究 ／ ch068
+- **X**（不明）— SNSサービス ／ ch042
+- **Xcode 27**（Apple）— Appleの開発環境 ／ ch083
+- **YAM**（不明）— 双腕アーム ／ ch108
+- **YARD**（不明）— ドキュメント生成ツール ／ ch054
+- **Yelp**（不明）— 店舗情報・予約サービス ／ ch051
+- **Z.ai Chat**（Z.ai）— Z.aiのチャットサービス ／ ch118
+- **ZXing**（不明）— バーコード処理ライブラリ ／ ch082
+- **Zahanat AI**（不明）— パキスタンの新興AI企業 ／ ch034
+- **addスキル**（Convex）— convex-backend-skillのスキル ／ ch123
+- **agent-inspect**（不明）— エージェントのテスト用ツール ／ ch052
+- **ai-news-digest**（不明）— 番組制作そのもののSkill ／ ch035
+- **anna.fyi**（不明）— ウェブサイト ／ ch051
+- **apply_patch**（不明）— パッチ適用ツール ／ ch041
+- **assetforce**（三井住友ファイナンス＆リース）— 同社の資産管理画面 ／ ch100
+- **automations_create**（不明）— 定期実行タスク作成ツール ／ ch041
+- **aws-emulator-evaluation-suite**（AWS）— Emulatorの検証テスト群 ／ ch106
+- **bash**（不明）— コマンドを実行するシェル ／ ch032
+- **c-ares**（不明）— 名前解決ライブラリ ／ ch085
+- **c-testsuite**（不明）— Cコンパイラのテストスイート ／ ch026
+- **cc-plugin-privacy**（Anthropic）— 個人情報の送信を止めるプラグイン ／ ch100
+- **cmdgate**（不明）— コマンド実行の門番ツール ／ ch043
+- **code layers**（Figma）— コード付きプロトタイプを作る機能 ／ ch080
+- **convex-backend-skill**（Convex）— Convexのエージェント用プラグイン ／ ch123
+- **cuOpt**（Nvidia）— Nvidiaの最適化エンジン ／ ch051
+- **democracy.gov.uk**（不明）— 自治体サイト ／ ch054
+- **dotnetup**（Microsoft）— .NETのツールチェーンマネージャ ／ ch081
+- **eval_harness**（不明）— 回帰テストを担う部品 ／ ch050
+- **exaBase生成AI**（不明）— 国産の生成AIサービス ／ ch041
+- **exec_command**（不明）— コマンド実行ツール ／ ch041
+- **exploit_agent**（不明）— 自律エクスプロイトの枠組み ／ ch111
+- **freee**（freee）— クラウド会計サービス ／ ch101
+- **gcloud**（Google）— Google Cloudのコマンドライン ／ ch088
+- **gguf-radar**（Malspark）— GGUF検査のオープンソース ／ ch123
+- **gh actions-lock**（GitHub）— actions.lock生成用のCLI拡張 ／ ch083
+- **git blame**（不明）— 行の書き手を辿る機能 ／ ch053
+- **glob**（不明）— ファイル名パターン検索 ／ ch043
+- **granite-tsfm**（IBM）— 時系列モデル用パッケージ ／ ch051
+- **gwscli**（Google）— Googleの公式CLI ／ ch122
+- **hacking-rewards**（Microsoft）— 報酬モデルのデータセット ／ ch070
+- **herdr**（不明）— herdが作業役を起動する先のツール ／ ch122
+- **inference-optimization-playbook**（Alexey Fateev）— 大規模MoEの高速化検証集OSS ／ ch121
+- **jevmem**（不明）— エージェント用自動プロジェクトメモリ ／ ch061
+- **k6**（不明）— 負荷試験ツール ／ ch050
+- **kamino**（不明）— VM作成を自動化する自作ツール ／ ch126
+- **labs-quickstartスキル**（Convex）— convex-backend-skillのスキル ／ ch123
+- **lean-verify**（不明）— Lean 4でバグを探すスキル ／ ch121
+- **local AI initiative**（Nvidia）— Nvidiaのオープンモデル支援策 ／ ch042
+- **mShots**（不明）— ページ画像を撮るサービス ／ ch062
+- **maturin**（不明）— ビルド道具 ／ ch084
+- **monday.com**（不明）— 仕事管理の道具 ／ ch104
+- **multi-exec**（OpenAI）— dotsのPC実行機能 ／ ch115
+- **mutate**（不明）— ミューテーションテスト用スクリプト ／ ch036
+- **nanoGPT**（不明）— 小型GPTの学習コード ／ ch123
+- **nvdriver**（QuixiAI）— NVIDIA GPU向けOSSドライバ ／ ch127
+- **nvm**（不明）— Node.jsのバージョン管理ツール ／ ch081
+- **ollie**（不明）— Windows向け遠隔操作トロイの木馬 ／ ch123
+- **oryxflow**（不明）— LLM評価の組み合わせ管理道具 ／ ch036
+- **pearcmd.php**（不明）— 実行可能なPHPファイル ／ ch058
+- **pramana**（Sydney Lewis）— LLMの挙動のズレを検出するCLI ／ ch038
+- **prompt-fence**（不明）— インジェクション検査のフック ／ ch126
+- **promptfoo**（不明）— 大量評価を回すツール ／ ch050
+- **pydantic-evals**（不明）— LLM評価の採点用道具 ／ ch036
+- **quickstartスキル**（Convex）— convex-backend-skillのスキル ／ ch123
+- **rentosertib**（Insilico Medicine）— AIが設計した肺線維症薬候補 ／ ch049
+- **requests**（不明）— PythonのHTTPライブラリ ／ ch045
+- **research interns**（OpenAI）— OpenAIの研究AIエージェントの呼称 ／ ch048
+- **rethinking-harness-evolution**（Allen Institute for AIとワシントン大学のチーム）— ハーネス進化評価論文の公開コード ／ ch038
+- **ripgrep**（不明）— 高速な全文検索道具 ／ ch043
+- **rustup**（不明）— Rustのバージョン管理ツール ／ ch081
+- **scriptc**（不明）— TSコードを機械語へ変換する道具 ／ ch081
+- **seL4**（不明）— 小さなOSの中核 ／ ch086
+- **shingle**（不明）— 店舗サイトを組み上げるプラグイン ／ ch122
+- **skills.sh**（不明）— スキルの生態系 ／ ch109
+- **slnleaker5**（不明）— 悪意あるgem ／ ch054
+- **slnpayloadx**（不明）— データ詰め込みgemの名称型 ／ ch054
+- **socat**（不明）— 通信をつなぎ合わせる道具 ／ ch061
+- **spaces**（Meta）— 言葉で道具を作るMuseの機能 ／ ch102
+- **tipoca**（不明）— 自作の仲介ハーネス ／ ch126
+- **tmux**（不明）— ターミナル多重化ツール ／ ch126
+- **tsc-ts**（Vercel Labs）— 実験的なTypeScriptコンパイラ ／ ch081
+- **tsgo**（Microsoft）— Goで書き直した公式TSコンパイラ ／ ch081
+- **undici**（不明）— HTTPクライアント ／ ch085
+- **unprompted**（不明）— Webデザイン用のスキル群 ／ ch126
+- **webWeightSpace**（不明）— ブラウザで重みを試す道具 ／ ch098
+- **wolfSSL**（不明）— 暗号ライブラリ ／ ch086
+- **wsp**（不明）— ワークスペース管理ツール ／ ch097
+- **xdev-bench-hard**（不明）— 攻撃コードを書かせる試験 ／ ch087
+- **xk6-sql**（不明）— k6用のSQL拡張 ／ ch050
+- **τ-bench**（不明）— 窓口対応を模した評価 ／ ch048
+- **たまごっち**（不明）— 育成ゲームの小型端末 ／ ch062
+- **アクセンチュア**（不明）— コンサル大手 ／ ch070
+- **アブリテレーション・エーアイ**（アブリテレーション・エーアイ）— 安全機構除去を売る米スタートアップ ／ ch047
+- **アーティファクト**（Anthropic）— Claudeの成果物 ／ ch120
+- **インスタントチェックアウト**（OpenAI）— 前の購入の仕組み ／ ch107
+- **エーアイアップスエーピーアイ**（ポール・クリニガン）— 著者のAI開発拠点の名前 ／ ch040
+- **エージェント・オプティマイザー**（Microsoft）— Foundryの改善候補を作る機能 ／ ch126
+- **エージェント型ワークフロー**（GitHub）— GitHubのエージェント実行の仕組み ／ ch126
+- **キャップジェミニ**（不明）— コンサル会社 ／ ch070
+- **クロルン**（不明）— メール注入対策の道具 ／ ch036
+- **コモンウェルス銀行**（不明）— オーストラリアの銀行 ／ ch070
+- **コルモゴロフ・アルノルド・ネットワーク**（不明）— 新しいニューラルネット構造 ／ ch004
+- **ショートカット**（Apple）— Appleの自動化アプリ ／ ch101
+- **スキルカタログ**（AWS）— スキル導入のカタログ機能 ／ ch115
+- **スマートOCR**（不明）— AI-OCR製品 ／ ch041
+- **ゼルダの伝説 ふしぎのぼうし**（不明）— 長時間かかるゲーム ／ ch067
+- **ダッシュボード**（Anthropic）— Claudeの数字の画面 ／ ch104
+- **デロイト**（不明）— コンサル会社 ／ ch070
+- **データ**（Anthropic）— Claudeが社内数字を見る面 ／ ch104
+- **ノボノルディスク**（不明）— デンマークの製薬会社 ／ ch070
+- **パワー**（AWS）— Kiroの拡張の仕組み ／ ch126
+- **ファースト・プルーフ・プロジェクト**（不明）— 未発表数学問題でAIを試す実験 ／ ch032
+- **プログラムド・トレーニング**（Microsoft）— Foundryの自作コード型の学習 ／ ch126
+- **プロダクションインサイト**（Microsoft）— Foundryの失敗集約の機能 ／ ch126
+- **ペルソナベクトル**（不明）— LLMの人格を監査する手法 ／ ch004
+- **ボンベ**（不明）— エニグマ解読の電気機械式装置 ／ ch059
+- **ポケットモンスター エメラルド**（不明）— 長時間かかるゲーム ／ ch067
+- **マッキンゼー**（不明）— コンサル会社 ／ ch070
+- **マネージド・トレーニング**（Microsoft）— Foundryの管理型の学習 ／ ch126
+- **ミラー・ディメンション**（Google）— Chromeエージェント検証用の偽ウェブ空間 ／ ch126
+- **モデルルーター**（Microsoft）— リクエストごとにモデルを振り分ける仕組み ／ ch126
+- **リフレクター**（Microsoft）— 失敗記録を診断するモデル ／ ch126
+- **世界人工知能協力機構**（中国）— 中国が立ち上げた技術協力の枠組み ／ ch080
+- **元宝**（テンセント）— テンセントの一般向けAI ／ ch101
+- **王者栄耀**（テンセント）— テンセントのゲーム ／ ch101
